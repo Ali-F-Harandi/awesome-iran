@@ -216,12 +216,6 @@
     "iconFA": "fa-solid fa-unlock"
   },
   {
-    "id": 37,
-    "name": "زیرنویس",
-    "icon": "💬",
-    "iconFA": "fa-solid fa-closed-captioning"
-  },
-  {
     "id": 38,
     "name": "دوبله",
     "icon": "🎙️",
@@ -286,5 +280,59 @@
     "name": "زیرنویس فارسی",
     "icon": "💬",
     "iconFA": "fa-solid fa-closed-captioning"
+  },
+  {
+    "id": 49,
+    "name": "مترجم",
+    "icon": "🌐",
+    "iconFA": "fa-solid fa-language"
+  },
+  {
+    "id": 50,
+    "name": "دولتی",
+    "icon": "🏛️",
+    "iconFA": "fa-solid fa-landmark"
+  },
+  {
+    "id": 51,
+    "name": "آپلود فایل",
+    "icon": "☁️",
+    "iconFA": "fa-solid fa-cloud-arrow-up"
+  },
+  {
+    "id": 52,
+    "name": "موسیقی",
+    "icon": "🎵",
+    "iconFA": "fa-solid fa-music"
+  },
+  {
+    "id": 53,
+    "name": "خدمات",
+    "icon": "🛠️",
+    "iconFA": "fa-solid fa-toolbox"
+  },
+  {
+    "id": 54,
+    "name": "پیام‌رسان",
+    "icon": "💬",
+    "iconFA": "fa-solid fa-message"
+  },
+  {
+    "id": 55,
+    "name": "خبری",
+    "icon": "📰",
+    "iconFA": "fa-solid fa-newspaper"
+  },
+  {
+    "id": 56,
+    "name": "سفر",
+    "icon": "✈️",
+    "iconFA": "fa-solid fa-plane"
+  },
+  {
+    "id": 57,
+    "name": "ورزشی",
+    "icon": "⚽",
+    "iconFA": "fa-solid fa-futbol"
   }
 ]

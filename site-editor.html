@@ -516,6 +516,22 @@ function autoSetTodayDate() {
 }
 
 // ═══════════════════════════════════════════
+// Clean site data: removes unfilteredLink if falsy
+// ═══════════════════════════════════════════
+function cleanSiteForExport(site) {
+    const s = { ...site };
+    if (!s.unfilteredLink) {
+        delete s.unfilteredLink;
+    }
+    return s;
+}
+
+function generateSitesJSON() {
+    const clean = sitesData.map(cleanSiteForExport);
+    return JSON.stringify(clean, null, 2);
+}
+
+// ═══════════════════════════════════════════
 // Tags Management
 // ═══════════════════════════════════════════
 function renderTagsList() {
@@ -650,10 +666,14 @@ function renderSitesList() {
             const t = tagsData.find(t => t.id === tid);
             return t ? t.name.toLowerCase() : '';
         });
-        return site.name.toLowerCase().includes(query) ||
-               site.mainLink.toLowerCase().includes(query) ||
-               (site.description || '').toLowerCase().includes(query) ||
-               tagNames.some(n => n.includes(query));
+        const unfiltered = site.unfilteredLink || '';
+        return (
+            site.name.toLowerCase().includes(query) ||
+            site.mainLink.toLowerCase().includes(query) ||
+            unfiltered.toLowerCase().includes(query) ||
+            (site.description || '').toLowerCase().includes(query) ||
+            tagNames.some(n => n.includes(query))
+        );
     });
 
     if (filtered.length === 0 && sitesData.length > 0) {
@@ -662,6 +682,7 @@ function renderSitesList() {
     }
 
     container.innerHTML = filtered.map(site => {
+        const unfilteredDisplay = site.unfilteredLink || '';
         return `
             <div class="site-card" data-id="${site.id}" ondragover="onDragOver(event)" ondrop="onDrop(event, ${site.id})">
                 <div class="site-card-header" draggable="true" onclick="toggleSiteCard(${site.id})" ondragstart="onDragStart(event, ${site.id})" ondragend="onDragEnd(event)">
@@ -688,6 +709,7 @@ function renderSitesList() {
 }
 
 function renderSiteFields(site) {
+    const unfilteredLink = site.unfilteredLink || '';
     const tagsHtml = site.tags.map((tagId, i) => {
         const tag = tagsData.find(t => t.id === tagId);
         const name = tag ? tag.name : '?';
@@ -702,7 +724,6 @@ function renderSiteFields(site) {
         `;
     }).join('');
 
-    // Social entries with dropdown from socialsData
     const socialEntries = Object.entries(site.social || {}).map(([platform, url], i) => {
         const platformOptions = socialsData.map(s => `<option value="${escapeHtml(s.key)}" ${platform === s.key ? 'selected' : ''}>${escapeHtml(s.label)}</option>`).join('');
         return `
@@ -734,8 +755,8 @@ function renderSiteFields(site) {
                 <input class="field-input" value="${escapeHtml(site.mainLink)}" dir="ltr" onchange="updateSite(${site.id}, 'mainLink', this.value)">
             </div>
             <div class="field-group">
-                <label class="field-label">آدرس فعلی</label>
-                <input class="field-input" value="${escapeHtml(site.unfilteredLink)}" dir="ltr" onchange="updateSite(${site.id}, 'unfilteredLink', this.value)">
+                <label class="field-label">آدرس فعلی (اختیاری)</label>
+                <input class="field-input" value="${escapeHtml(unfilteredLink)}" placeholder="در صورت تفاوت با آدرس اصلی" dir="ltr" onchange="updateSite(${site.id}, 'unfilteredLink', this.value)">
             </div>
         </div>
         <div class="field-group">
@@ -780,6 +801,8 @@ function renderSiteFields(site) {
         </div>
     `;
 }
+
+// ──────── All the other functions (CRUD, drag, etc.) remain unchanged ────────
 
 // ═══════════════════════════════════════════
 // Site Tag Manipulation
@@ -865,7 +888,6 @@ function addSocial(siteId) {
     const site = sitesData.find(s => s.id === siteId);
     if (!site) return;
     if (!site.social) site.social = {};
-    // Use first available social key as default, or empty string
     const defaultKey = socialsData.length > 0 ? socialsData[0].key : '';
     site.social[defaultKey || 'new_' + (Object.keys(site.social).length + 1)] = '';
     refreshSocial(siteId);
@@ -878,7 +900,6 @@ function updateSocial(siteId, idx, type, value) {
     if (type === 'url') {
         site.social[oldKey] = value.trim();
     }
-    // platform change handled by updateSocialKey
 }
 function updateSocialKey(siteId, idx, newKey) {
     const site = sitesData.find(s => s.id === siteId);
@@ -1036,8 +1057,7 @@ function onDragEnd(e) {
     document.querySelectorAll('.site-card').forEach(c => c.classList.remove('dragging', 'drag-over-top', 'drag-over-bottom'));
 }
 
-// Export helpers
-function generateSitesJSON() { return JSON.stringify(sitesData, null, 2); }
+// Export helpers (using cleaned data)
 function updateExport() { document.getElementById('jsonOutput').value = generateSitesJSON(); }
 function copySitesJSON() { copyToClipboard(generateSitesJSON(), 'sites.json'); }
 function downloadSitesJSON() { downloadJSON(generateSitesJSON(), 'sites.json'); }
@@ -1081,6 +1101,7 @@ document.getElementById('sitesFileInput').addEventListener('change', function(e)
             const data = JSON.parse(ev.target.result);
             if (!Array.isArray(data)) throw new Error('آرایه نیست');
             sitesData = data.map(s => ({ ...s, tags: Array.isArray(s.tags) ? s.tags : [] }));
+            // Ensure unfilteredLink is not lost (but it might be missing - that's fine)
             renderSitesList();
             showToast(`✅ ${sitesData.length} سایت بارگذاری شد`);
         } catch (err) { showToast('خطا: ' + err.message, 'error'); }
@@ -1140,8 +1161,8 @@ document.getElementById('metaFileInput').addEventListener('change', function(e) 
 
 function loadSampleData() {
     sitesData = [
-        { id: 1, name: "دانلودها", mainLink: "https://downloadha.com", unfilteredLink: "https://downloadha.com", description: "مرجع دانلود", tags: [1,2,3], recommended: true, social: {telegram:"https://t.me/downloadha"}, donate: null, customLinks: [] },
-        { id: 2, name: "آپارات", mainLink: "https://aparat.com", unfilteredLink: "https://aparat.com", description: "اشتراک ویدیو", tags: [5,6], recommended: true, social: {}, donate: null, customLinks: [] }
+        { id: 1, name: "دانلودها", mainLink: "https://downloadha.com", description: "مرجع دانلود", tags: [1,2,3], recommended: true, social: {telegram:"https://t.me/downloadha"}, donate: null, customLinks: [] },
+        { id: 2, name: "آپارات", mainLink: "https://aparat.com", description: "اشتراک ویدیو", tags: [5,6], recommended: true, social: {}, donate: null, customLinks: [] }
     ];
     tagsData = [
         { id: 1, name: "دانلود", icon: "📥", iconFA: "fa-solid fa-download" },
@@ -1167,7 +1188,7 @@ function renderMetaSection() {
 }
 
 // ═══════════════════════════════════════════
-// Project Sync
+// Project Sync (saveToProject uses clean data)
 // ═══════════════════════════════════════════
 let rootDirHandle = null;
 async function connectToProject() {
@@ -1187,21 +1208,19 @@ async function loadFromConnectedFolder() {
     let sitesLoaded = false;
     try {
         const dataDir = await rootDirHandle.getDirectoryHandle('data');
-        // 1. tags.json
+        // ... (same loading as before)
         try {
             const f = await dataDir.getFileHandle('tags.json');
             const file = await f.getFile();
             tagsData = JSON.parse(await file.text());
             renderTagsList();
         } catch(e) {}
-        // 2. socials.json
         try {
             const f = await dataDir.getFileHandle('socials.json');
             const file = await f.getFile();
             socialsData = JSON.parse(await file.text());
             renderSocialsList();
         } catch(e) {}
-        // 3. sites.json
         try {
             const f = await dataDir.getFileHandle('sites.json');
             const file = await f.getFile();
@@ -1210,7 +1229,6 @@ async function loadFromConnectedFolder() {
             sitesLoaded = true;
             renderSitesList();
         } catch(e) {}
-        // 4. meta.json
         try {
             const f = await dataDir.getFileHandle('meta.json');
             const file = await f.getFile();
@@ -1236,7 +1254,7 @@ async function saveToProject() {
     try {
         const dataDir = await rootDirHandle.getDirectoryHandle('data', { create: true });
 
-        // sites.json
+        // sites.json (clean)
         const sitesHandle = await dataDir.getFileHandle('sites.json', { create: true });
         const sitesWritable = await sitesHandle.createWritable();
         await sitesWritable.write(generateSitesJSON());
@@ -1267,18 +1285,30 @@ async function saveToProject() {
         let content = await file.text();
 
         const startSites = '/* BEGIN_SITES_DATA */', endSites = '/* END_SITES_DATA */';
-        content = content.replace(new RegExp(escapeRegex(startSites) + '[\\s\\S]*?' + escapeRegex(endSites), 'g'), startSites + generateSitesJSON() + endSites);
+        content = content.replace(
+            new RegExp(escapeRegex(startSites) + '[\\s\\S]*?' + escapeRegex(endSites), 'g'),
+            startSites + generateSitesJSON() + endSites
+        );
 
         const startTags = '/* BEGIN_TAGS_DATA */', endTags = '/* END_TAGS_DATA */';
         const tagsForOffline = tagsData.map(({ id, name, icon }) => ({ id, name, icon }));
-        content = content.replace(new RegExp(escapeRegex(startTags) + '[\\s\\S]*?' + escapeRegex(endTags), 'g'), startTags + JSON.stringify(tagsForOffline, null, 2) + endTags);
+        content = content.replace(
+            new RegExp(escapeRegex(startTags) + '[\\s\\S]*?' + escapeRegex(endTags), 'g'),
+            startTags + JSON.stringify(tagsForOffline, null, 2) + endTags
+        );
 
         const startSocials = '/* BEGIN_SOCIALS_DATA */', endSocials = '/* END_SOCIALS_DATA */';
         const socialsForOffline = socialsData.map(({ id, key, label, icon }) => ({ id, key, label, icon }));
-        content = content.replace(new RegExp(escapeRegex(startSocials) + '[\\s\\S]*?' + escapeRegex(endSocials), 'g'), startSocials + JSON.stringify(socialsForOffline, null, 2) + endSocials);
+        content = content.replace(
+            new RegExp(escapeRegex(startSocials) + '[\\s\\S]*?' + escapeRegex(endSocials), 'g'),
+            startSocials + JSON.stringify(socialsForOffline, null, 2) + endSocials
+        );
 
         const startMeta = '/* BEGIN_META_DATA */', endMeta = '/* END_META_DATA */';
-        content = content.replace(new RegExp(escapeRegex(startMeta) + '[\\s\\S]*?' + escapeRegex(endMeta), 'g'), startMeta + JSON.stringify(metaData, null, 2) + endMeta);
+        content = content.replace(
+            new RegExp(escapeRegex(startMeta) + '[\\s\\S]*?' + escapeRegex(endMeta), 'g'),
+            startMeta + JSON.stringify(metaData, null, 2) + endMeta
+        );
 
         const offlineWritable = await offlineHandle.createWritable();
         await offlineWritable.write(content);

@@ -401,7 +401,7 @@
                 site.name.toLowerCase().includes(query) ||
                 (site.description && site.description.toLowerCase().includes(query)) ||
                 site.mainLink.toLowerCase().includes(query) ||
-                site.unfilteredLink.toLowerCase().includes(query) ||
+                (site.unfilteredLink || '').toLowerCase().includes(query) ||  // safe
                 siteTagNames.some(tagName => tagName.includes(query));
 
             // Tag filter: site matches if any of its tag names is in activeTags
@@ -539,7 +539,8 @@
 
         siteCheckStatus.set(siteId, 'loading');
 
-        const url = site.unfilteredLink;
+        // Use unfilteredLink if available, otherwise mainLink
+        const url = site.unfilteredLink || site.mainLink;
         const controller = new AbortController();
         siteCheckControllers.set(siteId, controller);
 
@@ -696,19 +697,13 @@
                 return `<span class="${cls}">${escapeHtml(name)}</span>`;
             }).join('');
 
-            // Expanded links
+            // Determine the link for "Go to site" button
+            const goLink = site.unfilteredLink || site.mainLink;
+
+            // Expanded links – show different copy buttons based on whether unfilteredLink exists (and is different)
             let expandedLinksHtml;
-            if (site.unfilteredLink === site.mainLink) {
-                expandedLinksHtml = `
-                    <div class="expanded-links">
-                        <span class="expanded-link-item"
-                              data-url="${escapeHtml(site.unfilteredLink)}"
-                              title="کلیک کنید تا آدرس کپی شود">
-                            <i class="fa-solid fa-copy"></i> کپی آدرس
-                        </span>
-                    </div>
-                `;
-            } else {
+            if (site.unfilteredLink) {
+                // unfilteredLink exists and is different from mainLink (since we removed when equal)
                 expandedLinksHtml = `
                     <div class="expanded-links">
                         <span class="expanded-link-item unfiltered"
@@ -723,9 +718,20 @@
                         </span>
                     </div>
                 `;
+            } else {
+                // Only mainLink – simplified copy button
+                expandedLinksHtml = `
+                    <div class="expanded-links">
+                        <span class="expanded-link-item"
+                              data-url="${escapeHtml(site.mainLink)}"
+                              title="کلیک کنید تا آدرس کپی شود">
+                            <i class="fa-solid fa-copy"></i> کپی آدرس
+                        </span>
+                    </div>
+                `;
             }
 
-            // Check button
+            // Check button state
             let checkBtnHtml;
             const cachedStatus = siteCheckStatus.get(site.id);
             if (cachedStatus === 'loading') {
@@ -751,7 +757,7 @@
                             <div class="card-tags-row">${recBadge}${tagsMiniHtml}</div>
                         </div>
                         <div class="card-actions">
-                            <a href="${escapeHtml(site.unfilteredLink)}"
+                            <a href="${escapeHtml(goLink)}"
                                target="_blank"
                                rel="noopener noreferrer"
                                class="btn-go"
