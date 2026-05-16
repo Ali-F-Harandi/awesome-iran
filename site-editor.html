@@ -6,10 +6,13 @@
     <title>ویرایشگر سایت‌های ایرانی</title>
     <link rel="stylesheet" href="fonts/fontawesome/css/all.min.css">
     <style>
-        /* ═══════════════════════════════════════════
-           همان استایل‌های قبلی + استایل‌های جدید
-           ═══════════════════════════════════════════ */
-        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
 
         :root {
             --bg: #f8fafc;
@@ -31,9 +34,9 @@
             --info-light: #dbeafe;
             --radius: 10px;
             --radius-sm: 6px;
-            --shadow: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.06);
-            --shadow-md: 0 4px 6px rgba(0,0,0,0.07), 0 2px 4px rgba(0,0,0,0.06);
-            --shadow-lg: 0 10px 15px rgba(0,0,0,0.1), 0 4px 6px rgba(0,0,0,0.05);
+            --shadow: 0 1px 3px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.06);
+            --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.07), 0 2px 4px rgba(0, 0, 0, 0.06);
+            --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1), 0 4px 6px rgba(0, 0, 0, 0.05);
             --transition: 0.2s ease;
         }
 
@@ -96,8 +99,7 @@
             font-size: 13px; color: #92400e; display: flex; justify-content: space-between; align-items: center;
         }
         .count-badge {
-            background: #fbbf24; color: #78350f; padding: 2px 10px; border-radius: 12px;
-            font-weight: 600; font-size: 12px;
+            background: #fbbf24; color: #78350f; padding: 2px 10px; border-radius: 12px; font-weight: 600; font-size: 12px;
         }
 
         .main { max-width: 1000px; margin: 0 auto; padding: 20px; }
@@ -107,7 +109,6 @@
         .empty-state h3 { font-size: 20px; margin-bottom: 8px; color: var(--text-secondary); }
         .empty-state p { font-size: 14px; }
 
-        /* کارت‌های سایت */
         .site-card {
             background: var(--surface); border: 1px solid var(--border);
             border-radius: var(--radius); margin-bottom: 16px; box-shadow: var(--shadow);
@@ -137,7 +138,6 @@
         .site-card-body { display: none; padding: 18px; }
         .site-card.open .site-card-body { display: block; }
 
-        /* بخش‌های export-section (تگ‌ها، متادیتا، شبکه‌های اجتماعی) با قابلیت باز و بسته شدن */
         .export-section {
             background: var(--surface); border: 1px solid var(--border);
             border-radius: var(--radius); box-shadow: var(--shadow-md);
@@ -149,19 +149,10 @@
             border-bottom: 1px solid transparent;
             transition: background var(--transition);
         }
-        .export-section.open .export-header {
-            border-bottom: 1px solid var(--border);
-        }
-        .export-section .export-header:hover {
-            filter: brightness(0.98);
-        }
-        .export-section .export-body {
-            padding: 18px;
-            display: none;
-        }
-        .export-section.open .export-body {
-            display: block;
-        }
+        .export-section.open .export-header { border-bottom: 1px solid var(--border); }
+        .export-section .export-header:hover { filter: brightness(0.98); }
+        .export-section .export-body { padding: 18px; display: none; }
+        .export-section.open .export-body { display: block; }
         .bg-tags { background: linear-gradient(135deg, #e0f2fe, #bae6fd); }
         .bg-meta { background: linear-gradient(135deg, #fef3c7, #fde68a); }
         .bg-sites { background: linear-gradient(135deg, #eff6ff, #dbeafe); }
@@ -186,8 +177,9 @@
             display: inline-flex; align-items: center; gap: 4px;
             background: var(--info-light); color: #1e40af; padding: 3px 10px;
             border-radius: 14px; font-size: 12px; font-weight: 500;
-            animation: tagIn 0.2s ease;
+            animation: tagIn 0.2s ease; cursor: default;
         }
+        .tag-item:hover { background: #bfdbfe; }
         @keyframes tagIn { from { opacity: 0; transform: scale(0.8); } to { opacity: 1; transform: scale(1); } }
         .tag-remove, .tag-move { cursor: pointer; font-size: 11px; opacity: 0.4; transition: opacity var(--transition); background: none; border: none; color: inherit; padding: 0; }
         .tag-remove:hover, .tag-move:hover { opacity: 1; }
@@ -203,8 +195,8 @@
         .toggle input { opacity: 0; width: 0; height: 0; }
         .toggle .slider { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: #cbd5e1; border-radius: 12px; transition: background var(--transition); }
         .toggle .slider::before { content: ''; position: absolute; width: 18px; height: 18px; border-radius: 50%; background: white; top: 3px; left: 3px; transition: transform var(--transition); box-shadow: 0 1px 3px rgba(0,0,0,0.2); }
-        .toggle input:checked + .slider { background: var(--primary); }
-        .toggle input:checked + .slider::before { transform: translateX(20px); }
+        .toggle input:checked+.slider { background: var(--primary); }
+        .toggle input:checked+.slider::before { transform: translateX(20px); }
         .toggle-label { font-size: 13px; color: var(--text-secondary); }
 
         .row-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
@@ -264,14 +256,48 @@
         .footer-link-entry .field-input { flex: 1; min-width: 120px; }
         .footer-link-entry .icon-preview { font-size: 1.5rem; min-width: 36px; text-align: center; }
 
+        .linked-sites-row {
+            width: 100%; margin-top: 6px; padding-top: 8px;
+            border-top: 1px dashed var(--border); font-size: 12px; color: var(--text-secondary);
+            display: flex; flex-wrap: wrap; align-items: center; gap: 4px;
+        }
+        .linked-site-badge {
+            display: inline-flex; align-items: center; gap: 3px;
+            background: var(--primary-light); color: #065f46; padding: 3px 10px;
+            border-radius: 14px; font-size: 12px; font-weight: 500;
+            cursor: pointer; transition: all var(--transition); border: 1px solid transparent;
+        }
+        .linked-site-badge:hover { border-color: var(--primary); background: #a7f3d0; box-shadow: var(--shadow); }
+        .linked-site-badge .site-id-mini {
+            background: var(--primary); color: white; width: 18px; height: 18px;
+            border-radius: 50%; display: inline-flex; align-items: center; justify-content: center;
+            font-size: 10px; font-weight: 700; flex-shrink: 0;
+        }
+
+        .icon-picker-grid {
+            display: grid; grid-template-columns: repeat(auto-fill, minmax(70px, 1fr));
+            gap: 8px; max-height: 400px; overflow-y: auto; padding: 10px;
+            background: #fff; border: 1px solid var(--border); border-radius: var(--radius-sm);
+        }
+        .icon-picker-item {
+            display: flex; flex-direction: column; align-items: center; justify-content: center;
+            padding: 8px 4px; border: 1px solid transparent; border-radius: var(--radius-sm);
+            cursor: pointer; transition: all var(--transition); font-size: 13px; text-align: center; color: var(--text);
+        }
+        .icon-picker-item:hover { background: var(--primary-light); border-color: var(--primary); }
+        .icon-picker-item i { font-size: 20px; margin-bottom: 4px; color: var(--primary); }
+        .icon-picker-item span { word-break: break-word; font-size: 10px; line-height: 1.2; color: var(--text-secondary); }
+        .icon-picker-search { width: 100%; padding: 8px 12px; border: 1px solid var(--border); border-radius: var(--radius-sm); margin-bottom: 10px; font-size: 13px; font-family: inherit; }
+        .icon-picker-modal .modal-body { padding: 15px; }
+
+        .tag-highlight { box-shadow: 0 0 0 4px var(--primary); border-radius: var(--radius-sm); transition: box-shadow 0.5s; }
+        .tag-entry-highlight { background: #f0fdf4 !important; }
+
         @media (max-width: 768px) {
             .header { padding: 14px 12px; }
             .header h1 { font-size: 18px; }
             .header p { font-size: 11px; }
-            .toolbar {
-                flex-direction: column; align-items: stretch; padding: 10px 12px; gap: 8px;
-                top: 80px;
-            }
+            .toolbar { flex-direction: column; align-items: stretch; padding: 10px 12px; gap: 8px; top: 80px; }
             .toolbar-group { justify-content: center; flex-wrap: wrap; gap: 6px; }
             .btn { padding: 10px 14px; font-size: 13px; min-height: 44px; }
             .btn-sm { padding: 8px 12px; font-size: 12px; min-height: 38px; }
@@ -289,17 +315,18 @@
             .drag-handle { font-size: 20px; padding: 8px; }
             .tag-item { font-size: 13px; padding: 5px 12px; }
             .tag-input { font-size: 16px; min-width: 80px; }
+            .icon-picker-grid { grid-template-columns: repeat(auto-fill, minmax(60px, 1fr)); }
         }
-        .fa-preview {
-            font-size: 1.3rem;
-            min-width: 24px;
-            text-align: center;
-            color: var(--primary);
-        }
+        .fa-preview { font-size: 1.3rem; min-width: 24px; text-align: center; color: var(--primary); }
         .tag-entry .fa-preview,
-        .footer-link-entry .fa-preview {
-            margin: 0 4px;
+        .footer-link-entry .fa-preview { margin: 0 4px; }
+        .icon-picker-btn {
+            background: var(--bg); border: 1px solid var(--border);
+            border-radius: var(--radius-sm); padding: 4px 8px;
+            cursor: pointer; font-size: 14px; color: var(--text-secondary);
+            transition: all var(--transition); line-height: 1; white-space: nowrap;
         }
+        .icon-picker-btn:hover { border-color: var(--primary); color: var(--primary); background: var(--primary-light); }
     </style>
 </head>
 <body>
@@ -349,7 +376,6 @@
 </div>
 
 <div class="main">
-    <!-- بخش تگ‌ها -->
     <div class="export-section" id="tagsSection">
         <div class="export-header bg-tags" onclick="toggleSection('tagsSection')">
             <span class="chevron">▼</span>
@@ -365,7 +391,6 @@
         </div>
     </div>
 
-    <!-- بخش شبکه‌های اجتماعی -->
     <div class="export-section" id="socialsSection">
         <div class="export-header bg-tags" onclick="toggleSection('socialsSection')" style="background: linear-gradient(135deg, #e0f2fe, #bae6fd);">
             <span class="chevron">▼</span>
@@ -381,7 +406,6 @@
         </div>
     </div>
 
-    <!-- بخش متادیتا -->
     <div class="export-section" id="metaSection">
         <div class="export-header bg-meta" onclick="toggleSection('metaSection')">
             <span class="chevron">▼</span>
@@ -407,17 +431,14 @@
         </div>
     </div>
 
-    <!-- Sites Empty State -->
     <div class="empty-state" id="emptyState">
         <div class="icon">📁</div>
         <h3>فایل sites.json را ایمپورت کنید</h3>
         <p>یا از دکمه «اتصال به پوشه پروژه» برای بارگذاری خودکار استفاده کنید</p>
     </div>
 
-    <!-- Sites List -->
     <div id="sitesList"></div>
 
-    <!-- Export Sites JSON -->
     <div class="export-section" id="exportSection" style="display:none;">
         <div class="export-header bg-sites">
             <h3>📦 خروجی sites.json</h3>
@@ -434,10 +455,7 @@
 
 <div class="modal-overlay" id="deleteModal">
     <div class="modal">
-        <div class="modal-header">
-            <h3>⚠️ تأیید حذف</h3>
-            <button class="btn btn-sm btn-ghost" onclick="closeDeleteModal()">✕</button>
-        </div>
+        <div class="modal-header"><h3>⚠️ تأیید حذف</h3><button class="btn btn-sm btn-ghost" onclick="closeDeleteModal()">✕</button></div>
         <div class="modal-body"><p id="deleteModalText"></p></div>
         <div class="modal-footer">
             <button class="btn btn-sm" onclick="closeDeleteModal()">انصراف</button>
@@ -446,883 +464,1047 @@
     </div>
 </div>
 
+<div class="modal-overlay" id="iconPickerModal">
+    <div class="modal icon-picker-modal" style="max-width:650px;">
+        <div class="modal-header"><h3>🎨 انتخاب آیکون Font Awesome</h3><button class="btn btn-sm btn-ghost" onclick="closeIconPicker()">✕</button></div>
+        <div class="modal-body">
+            <input type="text" class="icon-picker-search" placeholder="جستجوی آیکون (مثلاً ball ...)" oninput="filterIcons(this.value)">
+            <div class="icon-picker-grid" id="iconPickerGrid"></div>
+        </div>
+    </div>
+</div>
+
 <div class="toast-container" id="toastContainer"></div>
 
 <script>
-// ═══════════════════════════════════════════
-// State
-// ═══════════════════════════════════════════
-let sitesData = [];
-let tagsData = [];
-let socialsData = [];
-let metaData = { lastUpdated: '', footerLinks: [] };
-let searchQuery = '';
+    // State
+    let sitesData = [];
+    let tagsData = [];
+    let socialsData = [];
+    let metaData = { lastUpdated: '', footerLinks: [] };
+    let searchQuery = '';
+    let currentIconInput = null;
 
-// ═══════════════════════════════════════════
-// Utility
-// ═══════════════════════════════════════════
-function escapeHtml(str) {
-    const d = document.createElement('div');
-    d.textContent = str || '';
-    return d.innerHTML;
-}
+    // Font Awesome Icons (sample, expand as needed)
+    const fontAwesomeIcons = [
+        "fa-solid fa-download", "fa-solid fa-gamepad", "fa-solid fa-window-maximize", "fa-solid fa-video",
+        "fa-solid fa-share-nodes", "fa-solid fa-home", "fa-solid fa-search", "fa-solid fa-user",
+        "fa-solid fa-envelope", "fa-solid fa-cog", "fa-solid fa-trash", "fa-solid fa-edit",
+        "fa-solid fa-plus", "fa-solid fa-check", "fa-solid fa-star", "fa-solid fa-heart",
+        "fa-brands fa-telegram", "fa-brands fa-instagram", "fa-brands fa-twitter",
+        "fa-brands fa-facebook", "fa-brands fa-youtube", "fa-brands fa-linkedin",
+        "fa-regular fa-star", "fa-regular fa-heart", "fa-regular fa-bell"
+    ];
 
-function showToast(msg, type='success') {
-    const container = document.getElementById('toastContainer');
-    const toast = document.createElement('div');
-    toast.className = 'toast ' + type;
-    toast.textContent = msg;
-    container.appendChild(toast);
-    setTimeout(() => toast.remove(), 3000);
-}
-
-function getNextId(arr) {
-    return arr.reduce((max, item) => Math.max(max, item.id || 0), 0) + 1;
-}
-
-function toggleSection(sectionId) {
-    const section = document.getElementById(sectionId);
-    if (section) section.classList.toggle('open');
-}
-
-// ═══════════════════════════════════════════
-// Jalali
-// ═══════════════════════════════════════════
-function gregorianToJalali(gy, gm, gd) {
-    const g_d_m = [0, 31, 59, 90, 120, 151, 181, 212, 243, 273, 304, 334];
-    let jy, jm, jd, days;
-    const gy2 = (gm > 2) ? (gy + 1) : gy;
-    days = 355666 + (365 * gy) + Math.floor((gy2 + 3) / 4) - Math.floor((gy2 + 99) / 100) + Math.floor((gy2 + 399) / 400) + gd + g_d_m[gm - 1];
-    jy = -1595 + (33 * Math.floor(days / 12053));
-    days %= 12053;
-    jy += 4 * Math.floor(days / 1461);
-    days %= 1461;
-    if (days > 365) { jy += Math.floor((days - 1) / 365); days = (days - 1) % 365; }
-    if (days < 186) { jm = 1 + Math.floor(days / 31); jd = 1 + (days % 31); }
-    else { jm = 7 + Math.floor((days - 186) / 30); jd = 1 + ((days - 186) % 30); }
-    return { jy, jm, jd };
-}
-function toPersianDigits(str) {
-    return str.toString().replace(/[0-9]/g, d => ['۰','۱','۲','۳','۴','۵','۶','۷','۸','۹'][parseInt(d)]);
-}
-function getTodayJalali() {
-    const now = new Date();
-    const { jy, jm, jd } = gregorianToJalali(now.getFullYear(), now.getMonth() + 1, now.getDate());
-    return toPersianDigits(jy + '/' + String(jm).padStart(2,'0') + '/' + String(jd).padStart(2,'0'));
-}
-function autoSetTodayDate() {
-    metaData.lastUpdated = getTodayJalali();
-    document.getElementById('metaDateInput').value = metaData.lastUpdated;
-}
-
-// ═══════════════════════════════════════════
-// Clean site data: removes unfilteredLink if falsy
-// ═══════════════════════════════════════════
-function cleanSiteForExport(site) {
-    const s = { ...site };
-    if (!s.unfilteredLink) {
-        delete s.unfilteredLink;
+    // Utility
+    function escapeHtml(str) {
+        const d = document.createElement('div');
+        d.textContent = str || '';
+        return d.innerHTML;
     }
-    return s;
-}
 
-function generateSitesJSON() {
-    const clean = sitesData.map(cleanSiteForExport);
-    return JSON.stringify(clean, null, 2);
-}
-
-// ═══════════════════════════════════════════
-// Tags Management
-// ═══════════════════════════════════════════
-function renderTagsList() {
-    const container = document.getElementById('tagsListContainer');
-    if (!container) return;
-    container.innerHTML = tagsData.map((tag, idx) => `
-        <div class="tag-entry">
-            <span class="icon-preview">${tag.icon || '📌'}</span>
-            <i class="fa-preview ${tag.iconFA || ''}" style="${tag.iconFA ? '' : 'display:none;'}"></i>
-            <input class="field-input" type="number" value="${tag.id}" style="max-width:60px;" readonly>
-            <input class="field-input rtl" type="text" value="${escapeHtml(tag.name)}" placeholder="نام تگ" onchange="updateTag(${idx}, 'name', this.value)">
-            <input class="field-input" type="text" value="${escapeHtml(tag.icon || '')}" placeholder="ایموجی" style="max-width:80px;" onchange="updateTag(${idx}, 'icon', this.value); this.closest('.tag-entry').querySelector('.icon-preview').textContent = this.value || '📌';">
-            <input class="field-input" type="text" value="${escapeHtml(tag.iconFA || '')}" placeholder="Font Awesome" style="direction: ltr;" onchange="updateTag(${idx}, 'iconFA', this.value); updateIconPreview(this);">
-            <button class="btn btn-sm btn-danger" onclick="removeTag(${idx})" title="حذف">✕</button>
-        </div>
-    `).join('') || '<p style="color:var(--text-muted);">هیچ تگی تعریف نشده است.</p>';
-    document.getElementById('tagsSection').style.display = 'block';
-}
-
-function updateIconPreview(inputElement) {
-    const entry = inputElement.closest('.tag-entry') || inputElement.closest('.footer-link-entry');
-    const iconEl = entry.querySelector('.fa-preview');
-    if (iconEl) {
-        iconEl.className = 'fa-preview ' + inputElement.value;
-        iconEl.style.display = inputElement.value ? '' : 'none';
+    function showToast(msg, type='success') {
+        const container = document.getElementById('toastContainer');
+        const toast = document.createElement('div');
+        toast.className = 'toast ' + type;
+        toast.textContent = msg;
+        container.appendChild(toast);
+        setTimeout(() => toast.remove(), 3000);
     }
-}
 
-function addTag() {
-    const newId = getNextId(tagsData);
-    tagsData.push({ id: newId, name: '', icon: '📌', iconFA: '' });
-    renderTagsList();
-}
+    function getNextId(arr) { return arr.reduce((max, item) => Math.max(max, item.id || 0), 0) + 1; }
+    function getSmallestMissingId(arr) {
+        const ids = arr.map(item => item.id).filter(id => id > 0);
+        if (ids.length === 0) return 1;
+        const maxId = Math.max(...ids);
+        for (let i = 1; i <= maxId + 1; i++) { if (!ids.includes(i)) return i; }
+        return 1;
+    }
+    function toggleSection(sectionId) { document.getElementById(sectionId)?.classList.toggle('open'); }
 
-function updateTag(index, field, value) {
-    if (tagsData[index]) tagsData[index][field] = value;
-}
+    // Jalali date helpers (unchanged)
+    function gregorianToJalali(gy, gm, gd) {
+        const g_d_m = [0, 31, 59, 90, 120, 151, 181, 212, 243, 273, 304, 334];
+        let jy, jm, jd, days;
+        const gy2 = (gm > 2) ? (gy + 1) : gy;
+        days = 355666 + (365 * gy) + Math.floor((gy2 + 3) / 4) - Math.floor((gy2 + 99) / 100) + Math.floor((gy2 + 399) / 400) + gd + g_d_m[gm - 1];
+        jy = -1595 + (33 * Math.floor(days / 12053));
+        days %= 12053;
+        jy += 4 * Math.floor(days / 1461);
+        days %= 1461;
+        if (days > 365) { jy += Math.floor((days - 1) / 365); days = (days - 1) % 365; }
+        if (days < 186) { jm = 1 + Math.floor(days / 31); jd = 1 + (days % 31); }
+        else { jm = 7 + Math.floor((days - 186) / 30); jd = 1 + ((days - 186) % 30); }
+        return { jy, jm, jd };
+    }
+    function toPersianDigits(str) { return str.toString().replace(/[0-9]/g, d => ['۰','۱','۲','۳','۴','۵','۶','۷','۸','۹'][parseInt(d)]); }
+    function getTodayJalali() {
+        const now = new Date();
+        const { jy, jm, jd } = gregorianToJalali(now.getFullYear(), now.getMonth() + 1, now.getDate());
+        return toPersianDigits(jy + '/' + String(jm).padStart(2,'0') + '/' + String(jd).padStart(2,'0'));
+    }
+    function autoSetTodayDate() {
+        metaData.lastUpdated = getTodayJalali();
+        document.getElementById('metaDateInput').value = metaData.lastUpdated;
+    }
 
-function removeTag(index) {
-    const tagName = tagsData[index]?.name;
-    tagsData.splice(index, 1);
-    renderTagsList();
-    showToast(`تگ «${tagName}» حذف شد`);
-}
+    // Clean site for export
+    function cleanSiteForExport(site) {
+        const s = { ...site };
+        if (!s.unfilteredLink) delete s.unfilteredLink;
+        return s;
+    }
+    function generateSitesJSON() { return JSON.stringify(sitesData.map(cleanSiteForExport), null, 2); }
 
-function findOrCreateTag(tagName) {
-    let tag = tagsData.find(t => t.name === tagName);
-    if (!tag) {
-        const newId = getNextId(tagsData);
-        tag = { id: newId, name: tagName, icon: '📌', iconFA: '' };
-        tagsData.push(tag);
+    // Scroll to site (from tags)
+    function scrollToSite(id) {
+        if (searchQuery) {
+            searchQuery = '';
+            document.getElementById('searchInput').value = '';
+            renderSitesList();
+        }
+        setTimeout(() => {
+            const card = document.querySelector(`.site-card[data-id="${id}"]`);
+            if (card) {
+                card.classList.add('open');
+                card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                card.style.boxShadow = '0 0 0 3px var(--primary)';
+                setTimeout(() => { card.style.boxShadow = ''; }, 2000);
+            }
+        }, 150);
+    }
+
+    // Scroll to tag (from site cards) – NEW
+    function scrollToTag(tagId) {
+        const tagsSection = document.getElementById('tagsSection');
+        if (!tagsSection.classList.contains('open')) {
+            tagsSection.classList.add('open');
+        }
+        const tagEntry = document.getElementById('tag-entry-' + tagId);
+        if (tagEntry) {
+            tagEntry.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            tagEntry.classList.add('tag-highlight');
+            setTimeout(() => tagEntry.classList.remove('tag-highlight'), 2000);
+        }
+    }
+
+    // Icon Picker
+    function openIconPicker(inputElement) {
+        currentIconInput = inputElement;
+        document.getElementById('iconPickerModal').classList.add('active');
+        document.querySelector('.icon-picker-search').value = '';
+        renderIconGrid(fontAwesomeIcons);
+    }
+    function closeIconPicker() {
+        document.getElementById('iconPickerModal').classList.remove('active');
+        currentIconInput = null;
+    }
+    function filterIcons(query) {
+        const filtered = query.trim() === '' ? fontAwesomeIcons :
+            fontAwesomeIcons.filter(icon => icon.toLowerCase().includes(query.toLowerCase()));
+        renderIconGrid(filtered);
+    }
+    function renderIconGrid(icons) {
+        const grid = document.getElementById('iconPickerGrid');
+        grid.innerHTML = icons.map(icon => {
+            const parts = icon.split(' ');
+            const shortName = parts[1] || icon;
+            return `<div class="icon-picker-item" onclick="selectIcon('${icon}')"><i class="${icon}"></i><span>${shortName}</span></div>`;
+        }).join('');
+    }
+    function selectIcon(iconClass) {
+        if (currentIconInput) {
+            currentIconInput.value = iconClass;
+            const event = new Event('change', { bubbles: true });
+            currentIconInput.dispatchEvent(event);
+            updateIconPreview(currentIconInput);
+        }
+        closeIconPicker();
+    }
+    function updateIconPreview(inputElement) {
+        const entry = inputElement.closest('.tag-entry') || inputElement.closest('.footer-link-entry');
+        const iconEl = entry?.querySelector('.fa-preview');
+        if (iconEl) {
+            iconEl.className = 'fa-preview ' + inputElement.value;
+            iconEl.style.display = inputElement.value ? '' : 'none';
+        }
+        // update data
+        if (inputElement.closest('.tag-entry')) {
+            const container = document.getElementById('tagsListContainer');
+            const idx = Array.from(container.children).indexOf(inputElement.closest('.tag-entry'));
+            if (idx >= 0 && tagsData[idx]) tagsData[idx].iconFA = inputElement.value;
+        } else if (inputElement.closest('.footer-link-entry')) {
+            const idx = Array.from(document.getElementById('footerLinksContainer').children).indexOf(inputElement.closest('.footer-link-entry'));
+            if (idx >= 0 && metaData.footerLinks[idx]) metaData.footerLinks[idx].iconFA = inputElement.value;
+        }
+    }
+
+    // Tags Management
+    function renderTagsList() {
+        const container = document.getElementById('tagsListContainer');
+        if (!container) return;
+        container.innerHTML = tagsData.map((tag, idx) => {
+            const linkedSites = sitesData.filter(site => site.tags.includes(tag.id));
+            const linkedSitesHtml = linkedSites.length ?
+                `<div class="linked-sites-row"><span style="font-weight:600;">🔗 سایت‌ها (${linkedSites.length}):</span>
+                    ${linkedSites.map(s => `<span class="linked-site-badge" onclick="scrollToSite(${s.id})"><span class="site-id-mini">${s.id}</span>${escapeHtml(s.name)||'(بدون نام)'}</span>`).join('')}
+                </div>` : '<div class="linked-sites-row" style="color:var(--text-muted);"><span>بدون سایت مرتبط</span></div>';
+            return `
+                <div class="tag-entry" id="tag-entry-${tag.id}">
+                    <span class="site-id">${tag.id}</span>
+                    <span class="icon-preview">${tag.icon || '📌'}</span>
+                    <i class="fa-preview ${tag.iconFA || ''}" style="${tag.iconFA ? '' : 'display:none;'}"></i>
+                    <input class="field-input rtl" type="text" value="${escapeHtml(tag.name)}" placeholder="نام تگ" onchange="updateTag(${idx}, 'name', this.value)">
+                    <input class="field-input" type="text" value="${escapeHtml(tag.icon || '')}" placeholder="ایموجی" style="max-width:80px;" onchange="updateTag(${idx}, 'icon', this.value); this.closest('.tag-entry').querySelector('.icon-preview').textContent = this.value || '📌';">
+                    <input class="field-input" type="text" value="${escapeHtml(tag.iconFA || '')}" placeholder="Font Awesome" style="direction: ltr;" onchange="updateTag(${idx}, 'iconFA', this.value); updateIconPreview(this);">
+                    <button class="icon-picker-btn" onclick="openIconPicker(this.previousElementSibling)">🎨</button>
+                    <button class="btn btn-sm btn-danger" onclick="removeTag(${idx})">✕</button>
+                    ${linkedSitesHtml}
+                </div>
+            `;
+        }).join('') || '<p style="color:var(--text-muted);">هیچ تگی تعریف نشده است.</p>';
+        document.getElementById('tagsSection').style.display = 'block';
+    }
+
+    function addTag() {
+        const newId = getSmallestMissingId(tagsData);
+        tagsData.push({ id: newId, name: '', icon: '📌', iconFA: '' });
         renderTagsList();
-        showToast(`تگ جدید «${tagName}» افزوده شد`);
     }
-    return tag.id;
-}
-
-// ═══════════════════════════════════════════
-// Socials Management
-// ═══════════════════════════════════════════
-function renderSocialsList() {
-    const container = document.getElementById('socialsListContainer');
-    if (!container) return;
-    container.innerHTML = socialsData.map((s, idx) => `
-        <div class="tag-entry">
-            <span class="icon-preview">${s.icon || '📌'}</span>
-            <i class="fa-preview ${s.iconFA || ''}" style="${s.iconFA ? '' : 'display:none;'}"></i>
-            <input class="field-input" type="number" value="${s.id}" style="max-width:60px;" readonly>
-            <input class="field-input" type="text" value="${escapeHtml(s.key)}" placeholder="کلید (لاتین)" style="direction: ltr;" onchange="updateSocialPlatform(${idx}, 'key', this.value)">
-            <input class="field-input rtl" type="text" value="${escapeHtml(s.label)}" placeholder="برچسب فارسی" onchange="updateSocialPlatform(${idx}, 'label', this.value)">
-            <input class="field-input" type="text" value="${escapeHtml(s.icon)}" placeholder="ایموجی" style="max-width:80px;" onchange="updateSocialPlatform(${idx}, 'icon', this.value); this.closest('.tag-entry').querySelector('.icon-preview').textContent = this.value || '📌';">
-            <input class="field-input" type="text" value="${escapeHtml(s.iconFA)}" placeholder="Font Awesome" style="direction: ltr;" onchange="updateSocialPlatform(${idx}, 'iconFA', this.value); updateIconPreview(this);">
-            <input class="field-input" type="text" value="${escapeHtml(s.cls)}" placeholder="کلاس CSS" style="direction: ltr;" onchange="updateSocialPlatform(${idx}, 'cls', this.value)">
-            <button class="btn btn-sm btn-danger" onclick="removeSocialPlatform(${idx})">✕</button>
-        </div>
-    `).join('') || '<p style="color:var(--text-muted);">هیچ پلتفرمی تعریف نشده است.</p>';
-    document.getElementById('socialsSection').style.display = 'block';
-}
-
-function addSocialPlatform() {
-    const newId = getNextId(socialsData);
-    socialsData.push({ id: newId, key: '', label: '', icon: '📌', iconFA: '', cls: 'social-custom' });
-    renderSocialsList();
-}
-
-function updateSocialPlatform(index, field, value) {
-    if (socialsData[index]) socialsData[index][field] = value;
-}
-
-function removeSocialPlatform(index) {
-    socialsData.splice(index, 1);
-    renderSocialsList();
-    showToast('پلتفرم حذف شد');
-}
-
-// ═══════════════════════════════════════════
-// Footer Links
-// ═══════════════════════════════════════════
-function renderFooterLinks() {
-    const container = document.getElementById('footerLinksContainer');
-    if (!container) return;
-    const links = metaData.footerLinks || [];
-    container.innerHTML = links.map((link, idx) => `
-        <div class="footer-link-entry">
-            <span class="icon-preview">${link.icon || '❓'}</span>
-            <i class="fa-preview ${link.iconFA || ''}" style="${link.iconFA ? '' : 'display:none;'}"></i>
-            <input class="field-input" type="text" value="${escapeHtml(link.label)}" placeholder="برچسب" onchange="updateFooterLink(${idx}, 'label', this.value)">
-            <input class="field-input" type="url" value="${escapeHtml(link.url)}" placeholder="https://..." dir="ltr" onchange="updateFooterLink(${idx}, 'url', this.value)">
-            <input class="field-input" type="text" value="${escapeHtml(link.icon)}" placeholder="ایموجی" style="max-width:80px;" onchange="updateFooterLink(${idx}, 'icon', this.value); this.closest('.footer-link-entry').querySelector('.icon-preview').textContent = this.value || '❓';">
-            <input class="field-input" type="text" value="${escapeHtml(link.iconFA)}" placeholder="Font Awesome" dir="ltr" onchange="updateFooterLink(${idx}, 'iconFA', this.value); updateIconPreview(this);">
-            <button class="btn btn-sm btn-danger" onclick="removeFooterLink(${idx})">✕</button>
-        </div>
-    `).join('');
-}
-
-function addFooterLink() {
-    metaData.footerLinks.push({ label: '', url: '', icon: '', iconFA: '' });
-    renderFooterLinks();
-}
-function updateFooterLink(index, field, value) { metaData.footerLinks[index][field] = value; }
-function removeFooterLink(index) { metaData.footerLinks.splice(index, 1); renderFooterLinks(); }
-
-// ═══════════════════════════════════════════
-// Sites CRUD
-// ═══════════════════════════════════════════
-function renderSitesList() {
-    const container = document.getElementById('sitesList');
-    const query = searchQuery.trim().toLowerCase();
-    const filtered = sitesData.filter(site => {
-        if (!query) return true;
-        const tagNames = site.tags.map(tid => {
-            const t = tagsData.find(t => t.id === tid);
-            return t ? t.name.toLowerCase() : '';
-        });
-        const unfiltered = site.unfilteredLink || '';
-        return (
-            site.name.toLowerCase().includes(query) ||
-            site.mainLink.toLowerCase().includes(query) ||
-            unfiltered.toLowerCase().includes(query) ||
-            (site.description || '').toLowerCase().includes(query) ||
-            tagNames.some(n => n.includes(query))
-        );
-    });
-
-    if (filtered.length === 0 && sitesData.length > 0) {
-        container.innerHTML = '<div class="empty-state"><div class="icon">🔍</div><h3>نتیجه‌ای یافت نشد</h3></div>';
-        return;
+    function updateTag(index, field, value) {
+        if (tagsData[index]) {
+            tagsData[index][field] = value;
+            if (field === 'name' || field === 'icon' || field === 'iconFA') {
+                renderSitesList();
+                updateExport();
+            }
+        }
+    }
+    function removeTag(index) {
+        const tag = tagsData[index];
+        if (!tag) return;
+        const tagName = tag.name;
+        const tagId = tag.id;
+        sitesData.forEach(site => { site.tags = site.tags.filter(tid => tid !== tagId); });
+        tagsData.splice(index, 1);
+        renderTagsList();
+        renderSitesList();
+        updateExport();
+        showToast(`تگ «${tagName}» حذف شد و از همه سایت‌ها پاک شد`);
+    }
+    function findOrCreateTag(tagName) {
+        let tag = tagsData.find(t => t.name === tagName);
+        if (!tag) {
+            const newId = getSmallestMissingId(tagsData);
+            tag = { id: newId, name: tagName, icon: '📌', iconFA: '' };
+            tagsData.push(tag);
+            renderTagsList();
+            showToast(`تگ جدید «${tagName}» افزوده شد`);
+        }
+        return tag.id;
     }
 
-    container.innerHTML = filtered.map(site => {
-        const unfilteredDisplay = site.unfilteredLink || '';
-        return `
-            <div class="site-card" data-id="${site.id}" ondragover="onDragOver(event)" ondrop="onDrop(event, ${site.id})">
-                <div class="site-card-header" draggable="true" onclick="toggleSiteCard(${site.id})" ondragstart="onDragStart(event, ${site.id})" ondragend="onDragEnd(event)">
-                    <div class="title-area">
-                        <span class="drag-handle">⠿</span>
-                        <span class="site-id">${site.id}</span>
-                        <span class="site-name">${escapeHtml(site.name) || '(بدون نام)'}</span>
-                        <span class="site-url">${escapeHtml(site.mainLink)}</span>
-                    </div>
-                    <div class="header-actions">
-                        ${site.recommended ? '<span style="color:#f59e0b;">⭐</span>' : ''}
-                        <button class="btn btn-sm btn-icon btn-ghost" onclick="event.stopPropagation(); duplicateSite(${site.id})">📋</button>
-                        <button class="btn btn-sm btn-icon btn-ghost" onclick="event.stopPropagation(); confirmDeleteSite(${site.id})">🗑️</button>
-                        <span class="chevron">▼</span>
-                    </div>
-                </div>
-                <div class="site-card-body">
-                    ${renderSiteFields(site)}
-                </div>
+    // Socials Management
+    function renderSocialsList() {
+        const container = document.getElementById('socialsListContainer');
+        if (!container) return;
+        container.innerHTML = socialsData.map((s, idx) => `
+            <div class="tag-entry">
+                <span class="site-id">${s.id}</span>
+                <span class="icon-preview">${s.icon || '📌'}</span>
+                <i class="fa-preview ${s.iconFA || ''}" style="${s.iconFA ? '' : 'display:none;'}"></i>
+                <input class="field-input" type="text" value="${escapeHtml(s.key)}" placeholder="کلید (لاتین)" style="direction: ltr;" onchange="updateSocialPlatform(${idx}, 'key', this.value)">
+                <input class="field-input rtl" type="text" value="${escapeHtml(s.label)}" placeholder="برچسب فارسی" onchange="updateSocialPlatform(${idx}, 'label', this.value)">
+                <input class="field-input" type="text" value="${escapeHtml(s.icon)}" placeholder="ایموجی" style="max-width:80px;" onchange="updateSocialPlatform(${idx}, 'icon', this.value); this.closest('.tag-entry').querySelector('.icon-preview').textContent = this.value || '📌';">
+                <input class="field-input" type="text" value="${escapeHtml(s.iconFA)}" placeholder="Font Awesome" style="direction: ltr;" onchange="updateSocialPlatform(${idx}, 'iconFA', this.value); updateIconPreview(this);">
+                <button class="icon-picker-btn" onclick="openIconPicker(this.previousElementSibling)">🎨</button>
+                <button class="btn btn-sm btn-danger" onclick="removeSocialPlatform(${idx})">✕</button>
             </div>
-        `;
-    }).join('');
-    updateStats();
-}
+        `).join('') || '<p style="color:var(--text-muted);">هیچ پلتفرمی تعریف نشده است.</p>';
+        document.getElementById('socialsSection').style.display = 'block';
+    }
+    function addSocialPlatform() {
+        const newId = getSmallestMissingId(socialsData);
+        socialsData.push({ id: newId, key: '', label: '', icon: '📌', iconFA: '', cls: 'social-custom' });
+        renderSocialsList();
+    }
+    function updateSocialPlatform(index, field, value) { if (socialsData[index]) socialsData[index][field] = value; }
+    function removeSocialPlatform(index) { socialsData.splice(index, 1); renderSocialsList(); showToast('پلتفرم حذف شد'); }
 
-function renderSiteFields(site) {
-    const unfilteredLink = site.unfilteredLink || '';
-    const tagsHtml = site.tags.map((tagId, i) => {
-        const tag = tagsData.find(t => t.id === tagId);
-        const name = tag ? tag.name : '?';
-        return `
-            <span class="tag-item" draggable="true" ondragstart="onTagDragStart(event, ${site.id}, ${i})" ondragover="onTagDragOver(event)" ondrop="onTagDrop(event, ${site.id}, ${i})" ondragend="onTagDragEnd(event)">
-                ${i > 0 ? `<button class="tag-move" onclick="event.stopPropagation(); moveSiteTag(${site.id}, ${i}, -1)">▶</button>` : ''}
-                ${escapeHtml(name)}
-                ${i < site.tags.length - 1 ? `<button class="tag-move" onclick="event.stopPropagation(); moveSiteTag(${site.id}, ${i}, 1)">◀</button>` : ''}
-                <span class="tag-sep"></span>
-                <button class="tag-remove" onclick="event.stopPropagation(); removeSiteTag(${site.id}, ${i})">&times;</button>
-            </span>
-        `;
-    }).join('');
+    // Footer Links (unchanged except ID badge removed)
+    function renderFooterLinks() {
+        const container = document.getElementById('footerLinksContainer');
+        if (!container) return;
+        const links = metaData.footerLinks || [];
+        container.innerHTML = links.map((link, idx) => `
+            <div class="footer-link-entry">
+                <span class="icon-preview">${link.icon || '❓'}</span>
+                <i class="fa-preview ${link.iconFA || ''}" style="${link.iconFA ? '' : 'display:none;'}"></i>
+                <input class="field-input" type="text" value="${escapeHtml(link.label)}" placeholder="برچسب" onchange="updateFooterLink(${idx}, 'label', this.value)">
+                <input class="field-input" type="url" value="${escapeHtml(link.url)}" placeholder="https://..." dir="ltr" onchange="updateFooterLink(${idx}, 'url', this.value)">
+                <input class="field-input" type="text" value="${escapeHtml(link.icon)}" placeholder="ایموجی" style="max-width:80px;" onchange="updateFooterLink(${idx}, 'icon', this.value); this.closest('.footer-link-entry').querySelector('.icon-preview').textContent = this.value || '❓';">
+                <input class="field-input" type="text" value="${escapeHtml(link.iconFA)}" placeholder="Font Awesome" dir="ltr" onchange="updateFooterLink(${idx}, 'iconFA', this.value); updateIconPreview(this);">
+                <button class="icon-picker-btn" onclick="openIconPicker(this.previousElementSibling)">🎨</button>
+                <button class="btn btn-sm btn-danger" onclick="removeFooterLink(${idx})">✕</button>
+            </div>
+        `).join('');
+    }
+    function addFooterLink() { metaData.footerLinks.push({ label: '', url: '', icon: '', iconFA: '' }); renderFooterLinks(); }
+    function updateFooterLink(index, field, value) { metaData.footerLinks[index][field] = value; }
+    function removeFooterLink(index) { metaData.footerLinks.splice(index, 1); renderFooterLinks(); }
 
-    const socialEntries = Object.entries(site.social || {}).map(([platform, url], i) => {
-        const platformOptions = socialsData.map(s => `<option value="${escapeHtml(s.key)}" ${platform === s.key ? 'selected' : ''}>${escapeHtml(s.label)}</option>`).join('');
-        return `
-            <div class="social-entry">
+    // Sites CRUD (site cards) - enhanced tag click to scroll to tag
+    function renderSitesList() {
+        const container = document.getElementById('sitesList');
+        const query = searchQuery.trim().toLowerCase();
+        const filtered = sitesData.filter(site => {
+            if (!query) return true;
+            const tagNames = site.tags.map(tid => {
+                const t = tagsData.find(t => t.id === tid);
+                return t ? t.name.toLowerCase() : '';
+            });
+            const unfiltered = site.unfilteredLink || '';
+            return site.name.toLowerCase().includes(query) || site.mainLink.toLowerCase().includes(query) ||
+                   unfiltered.toLowerCase().includes(query) || (site.description || '').toLowerCase().includes(query) ||
+                   tagNames.some(n => n.includes(query));
+        });
+
+        if (filtered.length === 0 && sitesData.length > 0) {
+            container.innerHTML = '<div class="empty-state"><div class="icon">🔍</div><h3>نتیجه‌ای یافت نشد</h3></div>';
+            return;
+        }
+
+        container.innerHTML = filtered.map(site => {
+            const unfilteredDisplay = site.unfilteredLink || '';
+            return `
+                <div class="site-card" data-id="${site.id}" ondragover="onDragOver(event)" ondrop="onDrop(event, ${site.id})">
+                    <div class="site-card-header" draggable="true" onclick="toggleSiteCard(${site.id})" ondragstart="onDragStart(event, ${site.id})" ondragend="onDragEnd(event)">
+                        <div class="title-area">
+                            <span class="drag-handle">⠿</span>
+                            <span class="site-id">${site.id}</span>
+                            <span class="site-name">${escapeHtml(site.name) || '(بدون نام)'}</span>
+                            <span class="site-url">${escapeHtml(site.mainLink)}</span>
+                        </div>
+                        <div class="header-actions">
+                            ${site.recommended ? '<span style="color:#f59e0b;">⭐</span>' : ''}
+                            <button class="btn btn-sm btn-icon btn-ghost" onclick="event.stopPropagation(); duplicateSite(${site.id})">📋</button>
+                            <button class="btn btn-sm btn-icon btn-ghost" onclick="event.stopPropagation(); confirmDeleteSite(${site.id})">🗑️</button>
+                            <span class="chevron">▼</span>
+                        </div>
+                    </div>
+                    <div class="site-card-body">${renderSiteFields(site)}</div>
+                </div>
+            `;
+        }).join('');
+        updateStats();
+    }
+
+    function renderSiteFields(site) {
+        const tagsHtml = site.tags.map((tagId, i) => {
+            const tag = tagsData.find(t => t.id === tagId);
+            const name = tag ? tag.name : '?';
+            return `
+                <span class="tag-item" draggable="true"
+                      ondragstart="onTagDragStart(event, ${site.id}, ${i})"
+                      ondragover="onTagDragOver(event)"
+                      ondrop="onTagDrop(event, ${site.id}, ${i})"
+                      ondragend="onTagDragEnd(event)"
+                      onclick="event.stopPropagation(); scrollToTag(${tagId})">
+                    ${i > 0 ? `<button class="tag-move" onclick="event.stopPropagation(); moveSiteTag(${site.id}, ${i}, -1)">▶</button>` : ''}
+                    ${escapeHtml(name)}
+                    ${i < site.tags.length - 1 ? `<button class="tag-move" onclick="event.stopPropagation(); moveSiteTag(${site.id}, ${i}, 1)">◀</button>` : ''}
+                    <span class="tag-sep"></span>
+                    <button class="tag-remove" onclick="event.stopPropagation(); removeSiteTag(${site.id}, ${i})">&times;</button>
+                </span>
+            `;
+        }).join('');
+
+        const socialEntries = Object.entries(site.social || {}).map(([platform, url], i) => {
+            const platformOptions = socialsData.map(s => `<option value="${escapeHtml(s.key)}" ${platform === s.key ? 'selected' : ''}>${escapeHtml(s.label)}</option>`).join('');
+            return `<div class="social-entry">
                 <select class="field-input platform-input" onchange="updateSocialKey(${site.id}, ${i}, this.value)">
-                    <option value="">-- انتخاب پلتفرم --</option>
-                    ${platformOptions}
+                    <option value="">-- انتخاب پلتفرم --</option>${platformOptions}
                 </select>
                 <input class="field-input" value="${escapeHtml(url)}" placeholder="https://..." dir="ltr" onchange="updateSocial(${site.id}, ${i}, 'url', this.value)">
                 <button class="btn btn-sm btn-danger" onclick="removeSocial(${site.id}, ${i})">✕</button>
+            </div>`;
+        }).join('');
+
+        return `
+            <div class="row-fields">
+                <div class="field-group"><label class="field-label">شناسه</label><input class="field-input" type="number" value="${site.id}" readonly style="background:var(--bg);"></div>
+                <div class="field-group"><label class="field-label">نام سایت</label><input class="field-input rtl" value="${escapeHtml(site.name)}" onchange="updateSite(${site.id}, 'name', this.value)"></div>
+            </div>
+            <div class="row-fields">
+                <div class="field-group"><label class="field-label">آدرس اصلی</label><input class="field-input" value="${escapeHtml(site.mainLink)}" dir="ltr" onchange="updateSite(${site.id}, 'mainLink', this.value)"></div>
+                <div class="field-group"><label class="field-label">آدرس فعلی (اختیاری)</label><input class="field-input" value="${escapeHtml(site.unfilteredLink||'')}" placeholder="در صورت تفاوت با آدرس اصلی" dir="ltr" onchange="updateSite(${site.id}, 'unfilteredLink', this.value)"></div>
+            </div>
+            <div class="field-group"><label class="field-label">توضیحات</label><textarea class="field-input rtl" onchange="updateSite(${site.id}, 'description', this.value)">${escapeHtml(site.description)}</textarea></div>
+            <div class="field-group"><div class="toggle-wrapper"><label class="toggle"><input type="checkbox" ${site.recommended ? 'checked' : ''} onchange="updateSite(${site.id}, 'recommended', this.checked)"><span class="slider"></span></label><span class="toggle-label">پیشنهادی ⭐</span></div></div>
+            <div class="section-divider">🏷️ تگ‌ها</div>
+            <div class="tags-container-editor" id="tags-${site.id}">${tagsHtml}<input class="tag-input" placeholder="تگ جدید + Enter" onkeydown="handleSiteTagInput(event, ${site.id})"></div>
+            <div class="section-divider">🌐 شبکه‌های اجتماعی</div>
+            <div id="social-${site.id}">${socialEntries}<button class="btn btn-sm" onclick="addSocial(${site.id})">➕ افزودن</button></div>
+            <div class="section-divider">❤️ حمایت مالی</div>
+            <input class="field-input" value="${escapeHtml(site.donate || '')}" placeholder="https://..." dir="ltr" onchange="updateSite(${site.id}, 'donate', this.value || null)">
+            <div class="section-divider">🔗 لینک‌های کاستوم</div>
+            <div id="customlinks-${site.id}">
+                ${(site.customLinks || []).map((cl, i) => `
+                    <div class="social-entry">
+                        <input class="field-input" value="${escapeHtml(cl.title)}" placeholder="عنوان" onchange="updateCustomLink(${site.id}, ${i}, 'title', this.value)" style="flex:0 0 140px;">
+                        <input class="field-input" value="${escapeHtml(cl.url)}" placeholder="https://..." dir="ltr" onchange="updateCustomLink(${site.id}, ${i}, 'url', this.value)" style="flex:1;">
+                        <select class="field-input" style="flex:0 0 130px;" onchange="updateCustomLink(${site.id}, ${i}, 'icon', this.value)">
+                            ${['link','blog','website','download','archive','support','contact','app','heart'].map(icon => `<option value="${icon}" ${cl.icon===icon?'selected':''}>${icon}</option>`).join('')}
+                        </select>
+                        <button class="btn btn-sm btn-danger" onclick="removeCustomLink(${site.id}, ${i})">✕</button>
+                    </div>
+                `).join('')}
+                <button class="btn btn-sm" onclick="addCustomLink(${site.id})">➕ افزودن لینک</button>
+            </div>
+            <div style="margin-top:16px; display:flex; gap:8px;">
+                <button class="btn btn-sm" onclick="moveSite(${site.id}, -1)">⬆️ بالا</button>
+                <button class="btn btn-sm" onclick="moveSite(${site.id}, 1)">⬇️ پایین</button>
             </div>
         `;
-    }).join('');
+    }
 
-    return `
-        <div class="row-fields">
-            <div class="field-group">
-                <label class="field-label">شناسه</label>
-                <input class="field-input" type="number" value="${site.id}" readonly style="background:var(--bg);">
-            </div>
-            <div class="field-group">
-                <label class="field-label">نام سایت</label>
-                <input class="field-input rtl" value="${escapeHtml(site.name)}" onchange="updateSite(${site.id}, 'name', this.value)">
-            </div>
-        </div>
-        <div class="row-fields">
-            <div class="field-group">
-                <label class="field-label">آدرس اصلی</label>
-                <input class="field-input" value="${escapeHtml(site.mainLink)}" dir="ltr" onchange="updateSite(${site.id}, 'mainLink', this.value)">
-            </div>
-            <div class="field-group">
-                <label class="field-label">آدرس فعلی (اختیاری)</label>
-                <input class="field-input" value="${escapeHtml(unfilteredLink)}" placeholder="در صورت تفاوت با آدرس اصلی" dir="ltr" onchange="updateSite(${site.id}, 'unfilteredLink', this.value)">
-            </div>
-        </div>
-        <div class="field-group">
-            <label class="field-label">توضیحات</label>
-            <textarea class="field-input rtl" onchange="updateSite(${site.id}, 'description', this.value)">${escapeHtml(site.description)}</textarea>
-        </div>
-        <div class="field-group">
-            <div class="toggle-wrapper">
-                <label class="toggle"><input type="checkbox" ${site.recommended ? 'checked' : ''} onchange="updateSite(${site.id}, 'recommended', this.checked)"><span class="slider"></span></label>
-                <span class="toggle-label">پیشنهادی ⭐</span>
-            </div>
-        </div>
-        <div class="section-divider">🏷️ تگ‌ها</div>
-        <div class="tags-container-editor" id="tags-${site.id}">
-            ${tagsHtml}
-            <input class="tag-input" placeholder="تگ جدید + Enter" onkeydown="handleSiteTagInput(event, ${site.id})">
-        </div>
-        <div class="section-divider">🌐 شبکه‌های اجتماعی</div>
-        <div id="social-${site.id}">
-            ${socialEntries}
-            <button class="btn btn-sm" onclick="addSocial(${site.id})">➕ افزودن</button>
-        </div>
-        <div class="section-divider">❤️ حمایت مالی</div>
-        <input class="field-input" value="${escapeHtml(site.donate || '')}" placeholder="https://..." dir="ltr" onchange="updateSite(${site.id}, 'donate', this.value || null)">
-        <div class="section-divider">🔗 لینک‌های کاستوم</div>
-        <div id="customlinks-${site.id}">
-            ${(site.customLinks || []).map((cl, i) => `
+        // ═══════════════════════════════════════════
+        // Site Tag Manipulation
+        // ═══════════════════════════════════════════
+        function handleSiteTagInput(e, siteId) {
+            if (e.key === 'Enter' || e.key === ',' || e.key === '،') {
+                e.preventDefault();
+                const input = e.target;
+                const value = input.value.replace(/[,،]/g, '').trim();
+                if (!value) { input.value = '';
+                    return; }
+                const site = sitesData.find(s => s.id === siteId);
+                if (!site) return;
+                const tagId = findOrCreateTag(value);
+                if (!site.tags.includes(tagId)) {
+                    site.tags.push(tagId);
+                    refreshSiteTags(siteId);
+                    renderTagsList(); // به‌روزرسانی لیست تگ‌ها برای نمایش سایت‌های مرتبط
+                    updateExport();
+                } else {
+                    showToast('این تگ قبلاً اضافه شده', 'error');
+                }
+                input.value = '';
+            }
+        }
+
+        function removeSiteTag(siteId, tagIndex) {
+            const site = sitesData.find(s => s.id === siteId);
+            if (!site) return;
+            site.tags.splice(tagIndex, 1);
+            refreshSiteTags(siteId);
+            renderTagsList(); // به‌روزرسانی لیست تگ‌ها
+            updateExport();
+        }
+
+        function moveSiteTag(siteId, tagIndex, direction) {
+            const site = sitesData.find(s => s.id === siteId);
+            if (!site) return;
+            const newIndex = tagIndex + direction;
+            if (newIndex < 0 || newIndex >= site.tags.length) return;
+            [site.tags[tagIndex], site.tags[newIndex]] = [site.tags[newIndex], site.tags[tagIndex]];
+            refreshSiteTags(siteId);
+            updateExport();
+        }
+
+        function refreshSiteTags(siteId) {
+            const site = sitesData.find(s => s.id === siteId);
+            const container = document.getElementById('tags-' + siteId);
+            if (!container || !site) return;
+            const tagsHtml = site.tags.map((tagId, i) => {
+                const tag = tagsData.find(t => t.id === tagId);
+                const name = tag ? tag.name : '?';
+                return `<span class="tag-item" draggable="true" ondragstart="onTagDragStart(event, ${siteId}, ${i})" ondragover="onTagDragOver(event)" ondrop="onTagDrop(event, ${siteId}, ${i})" ondragend="onTagDragEnd(event)">
+                    ${i > 0 ? `<button class="tag-move" onclick="event.stopPropagation(); moveSiteTag(${siteId}, ${i}, -1)">▶</button>` : ''}
+                    ${escapeHtml(name)}
+                    ${i < site.tags.length - 1 ? `<button class="tag-move" onclick="event.stopPropagation(); moveSiteTag(${siteId}, ${i}, 1)">◀</button>` : ''}
+                    <span class="tag-sep"></span>
+                    <button class="tag-remove" onclick="event.stopPropagation(); removeSiteTag(${siteId}, ${i})">&times;</button>
+                </span>`;
+            }).join('');
+            container.innerHTML = tagsHtml +
+                '<input class="tag-input" placeholder="تگ جدید + Enter" onkeydown="handleSiteTagInput(event, ' + siteId + ')">';
+        }
+
+        let tagDragInfo = null;
+
+        function onTagDragStart(e, siteId, idx) { tagDragInfo = { siteId, fromIndex: idx };
+            e.dataTransfer.effectAllowed = 'move';
+            e.target.style.opacity = '0.4';
+            e.stopPropagation(); }
+
+        function onTagDragOver(e) { e.preventDefault();
+            e.stopPropagation(); }
+
+        function onTagDrop(e, siteId, toIndex) {
+            e.preventDefault();
+            e.stopPropagation();
+            if (!tagDragInfo || tagDragInfo.siteId !== siteId) return;
+            const from = tagDragInfo.fromIndex;
+            if (from === toIndex) return;
+            const site = sitesData.find(s => s.id === siteId);
+            if (!site) return;
+            const moved = site.tags.splice(from, 1)[0];
+            site.tags.splice(toIndex, 0, moved);
+            refreshSiteTags(siteId);
+            updateExport();
+            tagDragInfo = null;
+        }
+
+        function onTagDragEnd(e) { e.target.style.opacity = '';
+            tagDragInfo = null; }
+
+        // ═══════════════════════════════════════════
+        // Generic CRUD helpers
+        // ═══════════════════════════════════════════
+        function updateSite(id, field, value) {
+            const site = sitesData.find(s => s.id === id);
+            if (site) {
+                site[field] = value;
+                updateExport();
+            }
+        }
+
+        function addSocial(siteId) {
+            const site = sitesData.find(s => s.id === siteId);
+            if (!site) return;
+            if (!site.social) site.social = {};
+            const defaultKey = socialsData.length > 0 ? socialsData[0].key : '';
+            site.social[defaultKey || 'new_' + (Object.keys(site.social).length + 1)] = '';
+            refreshSocial(siteId);
+            updateExport();
+        }
+
+        function updateSocial(siteId, idx, type, value) {
+            const site = sitesData.find(s => s.id === siteId);
+            if (!site) return;
+            const keys = Object.keys(site.social);
+            const oldKey = keys[idx];
+            if (type === 'url') {
+                site.social[oldKey] = value.trim();
+                updateExport();
+            }
+        }
+
+        function updateSocialKey(siteId, idx, newKey) {
+            const site = sitesData.find(s => s.id === siteId);
+            if (!site || !site.social) return;
+            const oldKey = Object.keys(site.social)[idx];
+            if (oldKey === newKey) return;
+            const oldValue = site.social[oldKey];
+            delete site.social[oldKey];
+            site.social[newKey] = oldValue;
+            refreshSocial(siteId);
+            updateExport();
+        }
+
+        function removeSocial(siteId, idx) {
+            const site = sitesData.find(s => s.id === siteId);
+            if (!site) return;
+            delete site.social[Object.keys(site.social)[idx]];
+            refreshSocial(siteId);
+            updateExport();
+        }
+
+        function refreshSocial(siteId) {
+            const site = sitesData.find(s => s.id === siteId);
+            const container = document.getElementById('social-' + siteId);
+            if (!container || !site) return;
+            const entries = Object.entries(site.social || {});
+            const socialEntries = entries.map(([platform, url], i) => {
+                const platformOptions = socialsData.map(s =>
+                    `<option value="${escapeHtml(s.key)}" ${platform === s.key ? 'selected' : ''}>${escapeHtml(s.label)}</option>`
+                    ).join('');
+                return `<div class="social-entry">
+                    <select class="field-input platform-input" onchange="updateSocialKey(${siteId}, ${i}, this.value)">
+                        <option value="">-- انتخاب پلتفرم --</option>
+                        ${platformOptions}
+                    </select>
+                    <input class="field-input" value="${escapeHtml(url)}" placeholder="https://..." dir="ltr" onchange="updateSocial(${siteId}, ${i}, 'url', this.value)">
+                    <button class="btn btn-sm btn-danger" onclick="removeSocial(${siteId}, ${i})">✕</button>
+                </div>`;
+            }).join('');
+            container.innerHTML = socialEntries +
+                `<button class="btn btn-sm" onclick="addSocial(${siteId})">➕ افزودن</button>`;
+        }
+
+        function addCustomLink(siteId) {
+            const site = sitesData.find(s => s.id === siteId);
+            if (!site) return;
+            if (!site.customLinks) site.customLinks = [];
+            site.customLinks.push({ title: '', url: '', icon: 'link' });
+            refreshCustomLinks(siteId);
+            updateExport();
+        }
+
+        function updateCustomLink(siteId, idx, field, value) {
+            const site = sitesData.find(s => s.id === siteId);
+            if (site && site.customLinks && site.customLinks[idx]) {
+                site.customLinks[idx][field] = value;
+                updateExport();
+            }
+        }
+
+        function removeCustomLink(siteId, idx) {
+            const site = sitesData.find(s => s.id === siteId);
+            if (site && site.customLinks) site.customLinks.splice(idx, 1);
+            refreshCustomLinks(siteId);
+            updateExport();
+        }
+
+        function refreshCustomLinks(siteId) {
+            const site = sitesData.find(s => s.id === siteId);
+            const container = document.getElementById('customlinks-' + siteId);
+            if (!container || !site) return;
+            container.innerHTML = (site.customLinks || []).map((cl, i) => `
                 <div class="social-entry">
-                    <input class="field-input" value="${escapeHtml(cl.title)}" placeholder="عنوان" onchange="updateCustomLink(${site.id}, ${i}, 'title', this.value)" style="flex:0 0 140px;">
-                    <input class="field-input" value="${escapeHtml(cl.url)}" placeholder="https://..." dir="ltr" onchange="updateCustomLink(${site.id}, ${i}, 'url', this.value)" style="flex:1;">
-                    <select class="field-input" style="flex:0 0 130px;" onchange="updateCustomLink(${site.id}, ${i}, 'icon', this.value)">
+                    <input class="field-input" value="${escapeHtml(cl.title)}" placeholder="عنوان" onchange="updateCustomLink(${siteId}, ${i}, 'title', this.value)" style="flex:0 0 140px;">
+                    <input class="field-input" value="${escapeHtml(cl.url)}" placeholder="https://..." dir="ltr" onchange="updateCustomLink(${siteId}, ${i}, 'url', this.value)" style="flex:1;">
+                    <select class="field-input" style="flex:0 0 130px;" onchange="updateCustomLink(${siteId}, ${i}, 'icon', this.value)">
                         ${['link','blog','website','download','archive','support','contact','app','heart'].map(icon => `<option value="${icon}" ${cl.icon===icon?'selected':''}>${icon}</option>`).join('')}
                     </select>
-                    <button class="btn btn-sm btn-danger" onclick="removeCustomLink(${site.id}, ${i})">✕</button>
+                    <button class="btn btn-sm btn-danger" onclick="removeCustomLink(${siteId}, ${i})">✕</button>
                 </div>
-            `).join('')}
-            <button class="btn btn-sm" onclick="addCustomLink(${site.id})">➕ افزودن لینک</button>
-        </div>
-        <div style="margin-top:16px; display:flex; gap:8px;">
-            <button class="btn btn-sm" onclick="moveSite(${site.id}, -1)">⬆️ بالا</button>
-            <button class="btn btn-sm" onclick="moveSite(${site.id}, 1)">⬇️ پایین</button>
-        </div>
-    `;
-}
-
-// ──────── All the other functions (CRUD, drag, etc.) remain unchanged ────────
-
-// ═══════════════════════════════════════════
-// Site Tag Manipulation
-// ═══════════════════════════════════════════
-function handleSiteTagInput(e, siteId) {
-    if (e.key === 'Enter' || e.key === ',' || e.key === '،') {
-        e.preventDefault();
-        const input = e.target;
-        const value = input.value.replace(/[,،]/g, '').trim();
-        if (!value) { input.value = ''; return; }
-        const site = sitesData.find(s => s.id === siteId);
-        if (!site) return;
-        const tagId = findOrCreateTag(value);
-        if (!site.tags.includes(tagId)) {
-            site.tags.push(tagId);
-            refreshSiteTags(siteId);
-        } else {
-            showToast('این تگ قبلاً اضافه شده', 'error');
+            `).join('') + `<button class="btn btn-sm" onclick="addCustomLink(${siteId})">➕ افزودن لینک</button>`;
         }
-        input.value = '';
-    }
-}
 
-function removeSiteTag(siteId, tagIndex) {
-    const site = sitesData.find(s => s.id === siteId);
-    if (!site) return;
-    site.tags.splice(tagIndex, 1);
-    refreshSiteTags(siteId);
-}
-
-function moveSiteTag(siteId, tagIndex, direction) {
-    const site = sitesData.find(s => s.id === siteId);
-    if (!site) return;
-    const newIndex = tagIndex + direction;
-    if (newIndex < 0 || newIndex >= site.tags.length) return;
-    [site.tags[tagIndex], site.tags[newIndex]] = [site.tags[newIndex], site.tags[tagIndex]];
-    refreshSiteTags(siteId);
-}
-
-function refreshSiteTags(siteId) {
-    const site = sitesData.find(s => s.id === siteId);
-    const container = document.getElementById('tags-' + siteId);
-    if (!container || !site) return;
-    const tagsHtml = site.tags.map((tagId, i) => {
-        const tag = tagsData.find(t => t.id === tagId);
-        const name = tag ? tag.name : '?';
-        return `<span class="tag-item" draggable="true" ondragstart="onTagDragStart(event, ${siteId}, ${i})" ondragover="onTagDragOver(event)" ondrop="onTagDrop(event, ${siteId}, ${i})" ondragend="onTagDragEnd(event)">
-            ${i > 0 ? `<button class="tag-move" onclick="event.stopPropagation(); moveSiteTag(${siteId}, ${i}, -1)">▶</button>` : ''}
-            ${escapeHtml(name)}
-            ${i < site.tags.length - 1 ? `<button class="tag-move" onclick="event.stopPropagation(); moveSiteTag(${siteId}, ${i}, 1)">◀</button>` : ''}
-            <span class="tag-sep"></span>
-            <button class="tag-remove" onclick="event.stopPropagation(); removeSiteTag(${siteId}, ${i})">&times;</button>
-        </span>`;
-    }).join('');
-    container.innerHTML = tagsHtml + '<input class="tag-input" placeholder="تگ جدید + Enter" onkeydown="handleSiteTagInput(event, ' + siteId + ')">';
-}
-
-let tagDragInfo = null;
-function onTagDragStart(e, siteId, idx) { tagDragInfo = { siteId, fromIndex: idx }; e.dataTransfer.effectAllowed = 'move'; e.target.style.opacity = '0.4'; e.stopPropagation(); }
-function onTagDragOver(e) { e.preventDefault(); e.stopPropagation(); }
-function onTagDrop(e, siteId, toIndex) {
-    e.preventDefault(); e.stopPropagation();
-    if (!tagDragInfo || tagDragInfo.siteId !== siteId) return;
-    const from = tagDragInfo.fromIndex;
-    if (from === toIndex) return;
-    const site = sitesData.find(s => s.id === siteId);
-    if (!site) return;
-    const moved = site.tags.splice(from, 1)[0];
-    site.tags.splice(toIndex, 0, moved);
-    refreshSiteTags(siteId);
-    tagDragInfo = null;
-}
-function onTagDragEnd(e) { e.target.style.opacity = ''; tagDragInfo = null; }
-
-// ═══════════════════════════════════════════
-// Generic CRUD helpers
-// ═══════════════════════════════════════════
-function updateSite(id, field, value) {
-    const site = sitesData.find(s => s.id === id);
-    if (site) site[field] = value;
-}
-function addSocial(siteId) {
-    const site = sitesData.find(s => s.id === siteId);
-    if (!site) return;
-    if (!site.social) site.social = {};
-    const defaultKey = socialsData.length > 0 ? socialsData[0].key : '';
-    site.social[defaultKey || 'new_' + (Object.keys(site.social).length + 1)] = '';
-    refreshSocial(siteId);
-}
-function updateSocial(siteId, idx, type, value) {
-    const site = sitesData.find(s => s.id === siteId);
-    if (!site) return;
-    const keys = Object.keys(site.social);
-    const oldKey = keys[idx];
-    if (type === 'url') {
-        site.social[oldKey] = value.trim();
-    }
-}
-function updateSocialKey(siteId, idx, newKey) {
-    const site = sitesData.find(s => s.id === siteId);
-    if (!site || !site.social) return;
-    const oldKey = Object.keys(site.social)[idx];
-    if (oldKey === newKey) return;
-    const oldValue = site.social[oldKey];
-    delete site.social[oldKey];
-    site.social[newKey] = oldValue;
-    refreshSocial(siteId);
-}
-function removeSocial(siteId, idx) {
-    const site = sitesData.find(s => s.id === siteId);
-    if (!site) return;
-    delete site.social[Object.keys(site.social)[idx]];
-    refreshSocial(siteId);
-}
-function refreshSocial(siteId) {
-    const site = sitesData.find(s => s.id === siteId);
-    const container = document.getElementById('social-' + siteId);
-    if (!container || !site) return;
-    const entries = Object.entries(site.social || {});
-    const socialEntries = entries.map(([platform, url], i) => {
-        const platformOptions = socialsData.map(s => `<option value="${escapeHtml(s.key)}" ${platform === s.key ? 'selected' : ''}>${escapeHtml(s.label)}</option>`).join('');
-        return `<div class="social-entry">
-            <select class="field-input platform-input" onchange="updateSocialKey(${siteId}, ${i}, this.value)">
-                <option value="">-- انتخاب پلتفرم --</option>
-                ${platformOptions}
-            </select>
-            <input class="field-input" value="${escapeHtml(url)}" placeholder="https://..." dir="ltr" onchange="updateSocial(${siteId}, ${i}, 'url', this.value)">
-            <button class="btn btn-sm btn-danger" onclick="removeSocial(${siteId}, ${i})">✕</button>
-        </div>`;
-    }).join('');
-    container.innerHTML = socialEntries + `<button class="btn btn-sm" onclick="addSocial(${siteId})">➕ افزودن</button>`;
-}
-function addCustomLink(siteId) {
-    const site = sitesData.find(s => s.id === siteId);
-    if (!site) return;
-    if (!site.customLinks) site.customLinks = [];
-    site.customLinks.push({ title: '', url: '', icon: 'link' });
-    refreshCustomLinks(siteId);
-}
-function updateCustomLink(siteId, idx, field, value) {
-    const site = sitesData.find(s => s.id === siteId);
-    if (site && site.customLinks && site.customLinks[idx]) site.customLinks[idx][field] = value;
-}
-function removeCustomLink(siteId, idx) {
-    const site = sitesData.find(s => s.id === siteId);
-    if (site && site.customLinks) site.customLinks.splice(idx, 1);
-    refreshCustomLinks(siteId);
-}
-function refreshCustomLinks(siteId) {
-    const site = sitesData.find(s => s.id === siteId);
-    const container = document.getElementById('customlinks-' + siteId);
-    if (!container || !site) return;
-    container.innerHTML = (site.customLinks || []).map((cl, i) => `
-        <div class="social-entry">
-            <input class="field-input" value="${escapeHtml(cl.title)}" placeholder="عنوان" onchange="updateCustomLink(${siteId}, ${i}, 'title', this.value)" style="flex:0 0 140px;">
-            <input class="field-input" value="${escapeHtml(cl.url)}" placeholder="https://..." dir="ltr" onchange="updateCustomLink(${siteId}, ${i}, 'url', this.value)" style="flex:1;">
-            <select class="field-input" style="flex:0 0 130px;" onchange="updateCustomLink(${siteId}, ${i}, 'icon', this.value)">
-                ${['link','blog','website','download','archive','support','contact','app','heart'].map(icon => `<option value="${icon}" ${cl.icon===icon?'selected':''}>${icon}</option>`).join('')}
-            </select>
-            <button class="btn btn-sm btn-danger" onclick="removeCustomLink(${siteId}, ${i})">✕</button>
-        </div>
-    `).join('') + `<button class="btn btn-sm" onclick="addCustomLink(${siteId})">➕ افزودن لینک</button>`;
-}
-
-function addNewSite() {
-    const newSite = {
-        id: getNextId(sitesData),
-        name: '', mainLink: '', unfilteredLink: '', description: '',
-        tags: [], recommended: false, social: {}, donate: null, customLinks: []
-    };
-    sitesData.push(newSite);
-    renderSitesList();
-    setTimeout(() => {
-        const card = document.querySelector(`.site-card[data-id="${newSite.id}"]`);
-        if (card) { card.classList.add('open'); card.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
-    }, 50);
-    showToast('سایت جدید اضافه شد');
-}
-
-function confirmDeleteSite(id) {
-    const site = sitesData.find(s => s.id === id);
-    if (!site) return;
-    document.getElementById('deleteModalText').innerHTML = `آیا از حذف سایت <strong>${escapeHtml(site.name)}</strong> اطمینان دارید؟`;
-    document.getElementById('deleteModal').classList.add('active');
-    document.getElementById('confirmDeleteBtn').onclick = () => { deleteSite(id); closeDeleteModal(); };
-}
-function closeDeleteModal() { document.getElementById('deleteModal').classList.remove('active'); }
-function deleteSite(id) {
-    const name = sitesData.find(s => s.id === id)?.name;
-    sitesData = sitesData.filter(s => s.id !== id);
-    renumberIds();
-    renderSitesList();
-    showToast(`سایت «${name}» حذف شد`);
-}
-function duplicateSite(id) {
-    const site = sitesData.find(s => s.id === id);
-    if (!site) return;
-    const newSite = JSON.parse(JSON.stringify(site));
-    newSite.id = getNextId(sitesData);
-    newSite.name = site.name + ' (کپی)';
-    const idx = sitesData.findIndex(s => s.id === id);
-    sitesData.splice(idx + 1, 0, newSite);
-    renumberIds();
-    renderSitesList();
-    showToast(`سایت «${site.name}» تکرار شد`);
-}
-function moveSite(id, direction) {
-    const idx = sitesData.findIndex(s => s.id === id);
-    const newIdx = idx + direction;
-    if (newIdx < 0 || newIdx >= sitesData.length) return;
-    [sitesData[idx], sitesData[newIdx]] = [sitesData[newIdx], sitesData[idx]];
-    renumberIds();
-    renderSitesList();
-}
-function renumberIds() {
-    sitesData.forEach((s, i) => s.id = i + 1);
-}
-function toggleSiteCard(id) {
-    document.querySelector(`.site-card[data-id="${id}"]`)?.classList.toggle('open');
-}
-
-// Drag & drop for sites
-let draggedId = null;
-function onDragStart(e, id) { draggedId = id; e.dataTransfer.effectAllowed = 'move'; setTimeout(() => { document.querySelector(`.site-card[data-id="${id}"]`)?.classList.add('dragging'); }, 0); }
-function onDragOver(e) {
-    if (draggedId === null) return;
-    e.preventDefault(); e.dataTransfer.dropEffect = 'move';
-    const card = e.currentTarget;
-    const rect = card.getBoundingClientRect();
-    card.classList.remove('drag-over-top', 'drag-over-bottom');
-    card.classList.add(e.clientY < rect.top + rect.height/2 ? 'drag-over-top' : 'drag-over-bottom');
-}
-function onDrop(e, targetId) {
-    e.preventDefault();
-    if (draggedId === null || draggedId === targetId) return;
-    const fromIdx = sitesData.findIndex(s => s.id === draggedId);
-    const toIdx = sitesData.findIndex(s => s.id === targetId);
-    if (fromIdx === -1 || toIdx === -1) return;
-    const card = e.currentTarget;
-    const rect = card.getBoundingClientRect();
-    let insertIdx = e.clientY < rect.top + rect.height/2 ? toIdx : toIdx + 1;
-    if (fromIdx < toIdx) insertIdx--;
-    const [moved] = sitesData.splice(fromIdx, 1);
-    sitesData.splice(insertIdx, 0, moved);
-    renumberIds();
-    renderSitesList();
-    updateExport();
-    showToast('آیتم جابجا شد');
-}
-function onDragEnd(e) {
-    draggedId = null;
-    document.querySelectorAll('.site-card').forEach(c => c.classList.remove('dragging', 'drag-over-top', 'drag-over-bottom'));
-}
-
-// Export helpers (using cleaned data)
-function updateExport() { document.getElementById('jsonOutput').value = generateSitesJSON(); }
-function copySitesJSON() { copyToClipboard(generateSitesJSON(), 'sites.json'); }
-function downloadSitesJSON() { downloadJSON(generateSitesJSON(), 'sites.json'); }
-function downloadTagsJSON() { downloadJSON(JSON.stringify(tagsData, null, 2), 'tags.json'); }
-function copyTagsJSON() { copyToClipboard(JSON.stringify(tagsData, null, 2), 'tags.json'); }
-function downloadSocialsJSON() { downloadJSON(JSON.stringify(socialsData, null, 2), 'socials.json'); }
-function copySocialsJSON() { copyToClipboard(JSON.stringify(socialsData, null, 2), 'socials.json'); }
-function downloadMetaJSON() { downloadJSON(JSON.stringify(metaData, null, 2), 'meta.json'); }
-function copyMetaJSON() { copyToClipboard(JSON.stringify(metaData, null, 2), 'meta.json'); }
-function copyToClipboard(text, filename) {
-    if (navigator.clipboard && window.isSecureContext) {
-        navigator.clipboard.writeText(text).then(() => showToast('📋 کپی شد')).catch(() => showToast('خطا در کپی', 'error'));
-    } else {
-        const ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta);
-        showToast('📋 کپی شد');
-    }
-}
-function downloadJSON(json, filename) {
-    const blob = new Blob([json], { type: 'application/json' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a'); a.href = url; a.download = filename; document.body.appendChild(a); a.click(); document.body.removeChild(a); URL.revokeObjectURL(url);
-    showToast(`⬇️ ${filename} دانلود شد`);
-}
-
-function updateStats() {
-    document.getElementById('statsText').textContent = sitesData.length ? `${sitesData.length} سایت | ${sitesData.filter(s => s.recommended).length} پیشنهادی` : 'هیچ داده‌ای بارگذاری نشده است';
-    document.getElementById('countBadge').textContent = sitesData.length;
-    document.getElementById('exportSection').style.display = sitesData.length ? 'block' : 'none';
-    document.getElementById('emptyState').style.display = sitesData.length ? 'none' : 'block';
-    updateExport();
-}
-
-// ═══════════════════════════════════════════
-// File Imports
-// ═══════════════════════════════════════════
-document.getElementById('sitesFileInput').addEventListener('change', function(e) {
-    const file = e.target.files[0]; if (!file) return;
-    const reader = new FileReader();
-    reader.onload = function(ev) {
-        try {
-            const data = JSON.parse(ev.target.result);
-            if (!Array.isArray(data)) throw new Error('آرایه نیست');
-            sitesData = data.map(s => ({ ...s, tags: Array.isArray(s.tags) ? s.tags : [] }));
-            // Ensure unfilteredLink is not lost (but it might be missing - that's fine)
+        function addNewSite() {
+            const newSite = {
+                id: getNextId(sitesData),  // still sequential for sites
+                name: '',
+                mainLink: '',
+                unfilteredLink: '',
+                description: '',
+                tags: [],
+                recommended: false,
+                social: {},
+                donate: null,
+                customLinks: []
+            };
+            sitesData.push(newSite);
             renderSitesList();
-            showToast(`✅ ${sitesData.length} سایت بارگذاری شد`);
-        } catch (err) { showToast('خطا: ' + err.message, 'error'); }
-    };
-    reader.readAsText(file);
-    this.value = '';
-});
-
-document.getElementById('tagsFileInput').addEventListener('change', function(e) {
-    const file = e.target.files[0]; if (!file) return;
-    const reader = new FileReader();
-    reader.onload = function(ev) {
-        try {
-            const data = JSON.parse(ev.target.result);
-            if (!Array.isArray(data)) throw new Error('آرایه نیست');
-            tagsData = data;
             renderTagsList();
-            if (sitesData.length > 0) renderSitesList();
-            showToast(`✅ ${tagsData.length} تگ بارگذاری شد`);
-        } catch (err) { showToast('خطا: ' + err.message, 'error'); }
-    };
-    reader.readAsText(file);
-    this.value = '';
-});
-
-document.getElementById('socialsFileInput').addEventListener('change', function(e) {
-    const file = e.target.files[0]; if (!file) return;
-    const reader = new FileReader();
-    reader.onload = function(ev) {
-        try {
-            const data = JSON.parse(ev.target.result);
-            if (!Array.isArray(data)) throw new Error('آرایه نیست');
-            socialsData = data;
-            renderSocialsList();
-            showToast(`✅ ${socialsData.length} پلتفرم اجتماعی بارگذاری شد`);
-        } catch (err) { showToast('خطا: ' + err.message, 'error'); }
-    };
-    reader.readAsText(file);
-    this.value = '';
-});
-
-document.getElementById('metaFileInput').addEventListener('change', function(e) {
-    const file = e.target.files[0]; if (!file) return;
-    const reader = new FileReader();
-    reader.onload = function(ev) {
-        try {
-            const data = JSON.parse(ev.target.result);
-            metaData.lastUpdated = data.lastUpdated || '';
-            metaData.footerLinks = data.footerLinks || [];
-            renderMetaSection();
-            showToast('✅ meta.json بارگذاری شد');
-        } catch (err) { showToast('خطا: ' + err.message, 'error'); }
-    };
-    reader.readAsText(file);
-    this.value = '';
-});
-
-function loadSampleData() {
-    sitesData = [
-        { id: 1, name: "دانلودها", mainLink: "https://downloadha.com", description: "مرجع دانلود", tags: [1,2,3], recommended: true, social: {telegram:"https://t.me/downloadha"}, donate: null, customLinks: [] },
-        { id: 2, name: "آپارات", mainLink: "https://aparat.com", description: "اشتراک ویدیو", tags: [5,6], recommended: true, social: {}, donate: null, customLinks: [] }
-    ];
-    tagsData = [
-        { id: 1, name: "دانلود", icon: "📥", iconFA: "fa-solid fa-download" },
-        { id: 2, name: "بازی", icon: "🎮", iconFA: "fa-solid fa-gamepad" },
-        { id: 3, name: "نرم‌افزار", icon: "💻", iconFA: "fa-solid fa-window-maximize" },
-        { id: 5, name: "ویدیو", icon: "🎥", iconFA: "fa-solid fa-video" },
-        { id: 6, name: "اشتراک‌گذاری", icon: "🔗", iconFA: "fa-solid fa-share-nodes" }
-    ];
-    socialsData = [
-        { id: 1, key: "telegram", label: "تلگرام", icon: "✈️", iconFA: "fa-brands fa-telegram", cls: "social-telegram" },
-        { id: 6, key: "eitaa", label: "ایتا", icon: "📨", iconFA: "fa-solid fa-paper-plane", cls: "social-eitaa" }
-    ];
-    renderTagsList();
-    renderSocialsList();
-    renderSitesList();
-    showToast('داده نمونه بارگذاری شد');
-}
-
-function renderMetaSection() {
-    document.getElementById('metaDateInput').value = metaData.lastUpdated || '';
-    document.getElementById('metaSection').style.display = 'block';
-    renderFooterLinks();
-}
-
-// ═══════════════════════════════════════════
-// Project Sync (saveToProject uses clean data)
-// ═══════════════════════════════════════════
-let rootDirHandle = null;
-async function connectToProject() {
-    try {
-        rootDirHandle = await window.showDirectoryPicker();
-        await loadFromConnectedFolder();
-        document.getElementById('projectStatus').textContent = '✅ متصل شد: ' + rootDirHandle.name;
-        document.getElementById('saveProjectBtn').style.display = '';
-        showToast('اتصال با موفقیت انجام شد');
-    } catch (err) {
-        if (err.name === 'AbortError') return;
-        showToast('خطا: ' + err.message, 'error');
-    }
-}
-async function loadFromConnectedFolder() {
-    if (!rootDirHandle) return;
-    let sitesLoaded = false;
-    try {
-        const dataDir = await rootDirHandle.getDirectoryHandle('data');
-        // ... (same loading as before)
-        try {
-            const f = await dataDir.getFileHandle('tags.json');
-            const file = await f.getFile();
-            tagsData = JSON.parse(await file.text());
-            renderTagsList();
-        } catch(e) {}
-        try {
-            const f = await dataDir.getFileHandle('socials.json');
-            const file = await f.getFile();
-            socialsData = JSON.parse(await file.text());
-            renderSocialsList();
-        } catch(e) {}
-        try {
-            const f = await dataDir.getFileHandle('sites.json');
-            const file = await f.getFile();
-            const data = JSON.parse(await file.text());
-            sitesData = data.map(s => ({ ...s, tags: Array.isArray(s.tags) ? s.tags : [] }));
-            sitesLoaded = true;
-            renderSitesList();
-        } catch(e) {}
-        try {
-            const f = await dataDir.getFileHandle('meta.json');
-            const file = await f.getFile();
-            const data = JSON.parse(await file.text());
-            metaData.lastUpdated = data.lastUpdated || '';
-            metaData.footerLinks = data.footerLinks || [];
-            renderMetaSection();
-        } catch(e) {}
-        if (!sitesLoaded && tagsData.length === 0 && socialsData.length === 0) {
-            showToast('هیچ داده‌ای در پوشه data یافت نشد', 'error');
-        } else {
-            showToast('داده‌های پروژه بارگذاری شدند');
+            updateExport();
+            setTimeout(() => {
+                const card = document.querySelector(`.site-card[data-id="${newSite.id}"]`);
+                if (card) { card.classList.add('open');
+                    card.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+            }, 50);
+            showToast('سایت جدید اضافه شد');
         }
-    } catch(e) {
-        showToast('خطا در بارگذاری پروژه', 'error');
-    }
-}
 
-function escapeRegex(str) { return str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
+        function confirmDeleteSite(id) {
+            const site = sitesData.find(s => s.id === id);
+            if (!site) return;
+            document.getElementById('deleteModalText').innerHTML =
+                `آیا از حذف سایت <strong>${escapeHtml(site.name)}</strong> اطمینان دارید؟`;
+            document.getElementById('deleteModal').classList.add('active');
+            document.getElementById('confirmDeleteBtn').onclick = () => { deleteSite(id);
+                closeDeleteModal(); };
+        }
 
-async function saveToProject() {
-    if (!rootDirHandle) { showToast('❗ ابتدا به پوشه پروژه متصل شوید', 'error'); return; }
-    try {
-        const dataDir = await rootDirHandle.getDirectoryHandle('data', { create: true });
+        function closeDeleteModal() { document.getElementById('deleteModal').classList.remove('active'); }
 
-        // sites.json (clean)
-        const sitesHandle = await dataDir.getFileHandle('sites.json', { create: true });
-        const sitesWritable = await sitesHandle.createWritable();
-        await sitesWritable.write(generateSitesJSON());
-        await sitesWritable.close();
+        function deleteSite(id) {
+            const name = sitesData.find(s => s.id === id)?.name;
+            sitesData = sitesData.filter(s => s.id !== id);
+            renumberIds();
+            renderSitesList();
+            renderTagsList(); // به‌روزرسانی لیست تگ‌ها چون سایت حذف شده
+            updateExport();
+            showToast(`سایت «${name}» حذف شد`);
+        }
 
-        // tags.json
-        const tagsHandle = await dataDir.getFileHandle('tags.json', { create: true });
-        const tagsWritable = await tagsHandle.createWritable();
-        await tagsWritable.write(JSON.stringify(tagsData, null, 2));
-        await tagsWritable.close();
+        function duplicateSite(id) {
+            const site = sitesData.find(s => s.id === id);
+            if (!site) return;
+            const newSite = JSON.parse(JSON.stringify(site));
+            newSite.id = getNextId(sitesData);
+            newSite.name = site.name + ' (کپی)';
+            const idx = sitesData.findIndex(s => s.id === id);
+            sitesData.splice(idx + 1, 0, newSite);
+            renumberIds();
+            renderSitesList();
+            renderTagsList(); // به‌روزرسانی لیست تگ‌ها چون سایت جدید اضافه شده
+            updateExport();
+            showToast(`سایت «${site.name}» تکرار شد`);
+        }
 
-        // socials.json
-        const socialsHandle = await dataDir.getFileHandle('socials.json', { create: true });
-        const socialsWritable = await socialsHandle.createWritable();
-        await socialsWritable.write(JSON.stringify(socialsData, null, 2));
-        await socialsWritable.close();
+        function moveSite(id, direction) {
+            const idx = sitesData.findIndex(s => s.id === id);
+            const newIdx = idx + direction;
+            if (newIdx < 0 || newIdx >= sitesData.length) return;
+            [sitesData[idx], sitesData[newIdx]] = [sitesData[newIdx], sitesData[idx]];
+            renumberIds();
+            renderSitesList();
+            renderTagsList(); // به‌روزرسانی چون شناسه‌ها تغییر کردن
+            updateExport();
+        }
 
-        // meta.json
-        const metaHandle = await dataDir.getFileHandle('meta.json', { create: true });
-        const metaWritable = await metaHandle.createWritable();
-        await metaWritable.write(JSON.stringify(metaData, null, 2));
-        await metaWritable.close();
+        function renumberIds() {
+            sitesData.forEach((s, i) => s.id = i + 1);
+        }
 
-        // offline.html
-        let offlineHandle;
-        try { offlineHandle = await rootDirHandle.getFileHandle('offline.html'); } catch { showToast('❌ فایل offline.html در پوشه پروژه پیدا نشد', 'error'); return; }
-        const file = await offlineHandle.getFile();
-        let content = await file.text();
+        function toggleSiteCard(id) {
+            document.querySelector(`.site-card[data-id="${id}"]`)?.classList.toggle('open');
+        }
 
-        const startSites = '/* BEGIN_SITES_DATA */', endSites = '/* END_SITES_DATA */';
-        content = content.replace(
-            new RegExp(escapeRegex(startSites) + '[\\s\\S]*?' + escapeRegex(endSites), 'g'),
-            startSites + generateSitesJSON() + endSites
-        );
+        // Drag & drop for sites
+        let draggedId = null;
 
-        const startTags = '/* BEGIN_TAGS_DATA */', endTags = '/* END_TAGS_DATA */';
-        const tagsForOffline = tagsData.map(({ id, name, icon }) => ({ id, name, icon }));
-        content = content.replace(
-            new RegExp(escapeRegex(startTags) + '[\\s\\S]*?' + escapeRegex(endTags), 'g'),
-            startTags + JSON.stringify(tagsForOffline, null, 2) + endTags
-        );
+        function onDragStart(e, id) { draggedId = id;
+            e.dataTransfer.effectAllowed = 'move';
+            setTimeout(() => { document.querySelector(`.site-card[data-id="${id}"]`)?.classList.add(
+                'dragging'); }, 0); }
 
-        const startSocials = '/* BEGIN_SOCIALS_DATA */', endSocials = '/* END_SOCIALS_DATA */';
-        const socialsForOffline = socialsData.map(({ id, key, label, icon }) => ({ id, key, label, icon }));
-        content = content.replace(
-            new RegExp(escapeRegex(startSocials) + '[\\s\\S]*?' + escapeRegex(endSocials), 'g'),
-            startSocials + JSON.stringify(socialsForOffline, null, 2) + endSocials
-        );
+        function onDragOver(e) {
+            if (draggedId === null) return;
+            e.preventDefault();
+            e.dataTransfer.dropEffect = 'move';
+            const card = e.currentTarget;
+            const rect = card.getBoundingClientRect();
+            card.classList.remove('drag-over-top', 'drag-over-bottom');
+            card.classList.add(e.clientY < rect.top + rect.height / 2 ? 'drag-over-top' : 'drag-over-bottom');
+        }
 
-        const startMeta = '/* BEGIN_META_DATA */', endMeta = '/* END_META_DATA */';
-        content = content.replace(
-            new RegExp(escapeRegex(startMeta) + '[\\s\\S]*?' + escapeRegex(endMeta), 'g'),
-            startMeta + JSON.stringify(metaData, null, 2) + endMeta
-        );
+        function onDrop(e, targetId) {
+            e.preventDefault();
+            if (draggedId === null || draggedId === targetId) return;
+            const fromIdx = sitesData.findIndex(s => s.id === draggedId);
+            const toIdx = sitesData.findIndex(s => s.id === targetId);
+            if (fromIdx === -1 || toIdx === -1) return;
+            const card = e.currentTarget;
+            const rect = card.getBoundingClientRect();
+            let insertIdx = e.clientY < rect.top + rect.height / 2 ? toIdx : toIdx + 1;
+            if (fromIdx < toIdx) insertIdx--;
+            const [moved] = sitesData.splice(fromIdx, 1);
+            sitesData.splice(insertIdx, 0, moved);
+            renumberIds();
+            renderSitesList();
+            renderTagsList(); // به‌روزرسانی چون شناسه‌ها تغییر کردن
+            updateExport();
+            showToast('آیتم جابجا شد');
+        }
 
-        const offlineWritable = await offlineHandle.createWritable();
-        await offlineWritable.write(content);
-        await offlineWritable.close();
+        function onDragEnd(e) {
+            draggedId = null;
+            document.querySelectorAll('.site-card').forEach(c => c.classList.remove('dragging', 'drag-over-top',
+                'drag-over-bottom'));
+        }
 
-        showToast('✅ همه فایل‌ها ذخیره شدند');
-    } catch (err) { showToast('خطا: ' + err.message, 'error'); console.error(err); }
-}
+        // Export helpers (using cleaned data)
+        function updateExport() { document.getElementById('jsonOutput').value = generateSitesJSON(); }
 
-// Init
-updateStats();
-renderTagsList();
-renderSocialsList();
-renderMetaSection();
-</script>
+        function copySitesJSON() { copyToClipboard(generateSitesJSON(), 'sites.json'); }
+
+        function downloadSitesJSON() { downloadJSON(generateSitesJSON(), 'sites.json'); }
+
+        function downloadTagsJSON() { downloadJSON(JSON.stringify(tagsData, null, 2), 'tags.json'); }
+
+        function copyTagsJSON() { copyToClipboard(JSON.stringify(tagsData, null, 2), 'tags.json'); }
+
+        function downloadSocialsJSON() { downloadJSON(JSON.stringify(socialsData, null, 2), 'socials.json'); }
+
+        function copySocialsJSON() { copyToClipboard(JSON.stringify(socialsData, null, 2), 'socials.json'); }
+
+        function downloadMetaJSON() { downloadJSON(JSON.stringify(metaData, null, 2), 'meta.json'); }
+
+        function copyMetaJSON() { copyToClipboard(JSON.stringify(metaData, null, 2), 'meta.json'); }
+
+        function copyToClipboard(text, filename) {
+            if (navigator.clipboard && window.isSecureContext) {
+                navigator.clipboard.writeText(text).then(() => showToast('📋 کپی شد')).catch(() => showToast('خطا در کپی',
+                    'error'));
+            } else {
+                const ta = document.createElement('textarea');
+                ta.value = text;
+                document.body.appendChild(ta);
+                ta.select();
+                document.execCommand('copy');
+                document.body.removeChild(ta);
+                showToast('📋 کپی شد');
+            }
+        }
+
+        function downloadJSON(json, filename) {
+            const blob = new Blob([json], { type: 'application/json' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = filename;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+            showToast(`⬇️ ${filename} دانلود شد`);
+        }
+
+        function updateStats() {
+            document.getElementById('statsText').textContent = sitesData.length ?
+                `${sitesData.length} سایت | ${sitesData.filter(s => s.recommended).length} پیشنهادی` :
+                'هیچ داده‌ای بارگذاری نشده است';
+            document.getElementById('countBadge').textContent = sitesData.length;
+            document.getElementById('exportSection').style.display = sitesData.length ? 'block' : 'none';
+            document.getElementById('emptyState').style.display = sitesData.length ? 'none' : 'block';
+            updateExport();
+        }
+
+        // ═══════════════════════════════════════════
+        // File Imports
+        // ═══════════════════════════════════════════
+        document.getElementById('sitesFileInput').addEventListener('change', function(e) {
+            const file = e.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(ev) {
+                try {
+                    const data = JSON.parse(ev.target.result);
+                    if (!Array.isArray(data)) throw new Error('آرایه نیست');
+                    sitesData = data.map(s => ({ ...s, tags: Array.isArray(s.tags) ? s.tags : [] }));
+                    renderSitesList();
+                    renderTagsList(); // به‌روزرسانی لیست تگ‌ها برای نمایش سایت‌های مرتبط
+                    updateExport();
+                    showToast(`✅ ${sitesData.length} سایت بارگذاری شد`);
+                } catch (err) { showToast('خطا: ' + err.message, 'error'); }
+            };
+            reader.readAsText(file);
+            this.value = '';
+        });
+
+        document.getElementById('tagsFileInput').addEventListener('change', function(e) {
+            const file = e.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(ev) {
+                try {
+                    const data = JSON.parse(ev.target.result);
+                    if (!Array.isArray(data)) throw new Error('آرایه نیست');
+                    tagsData = data;
+                    renderTagsList();
+                    if (sitesData.length > 0) renderSitesList();
+                    showToast(`✅ ${tagsData.length} تگ بارگذاری شد`);
+                } catch (err) { showToast('خطا: ' + err.message, 'error'); }
+            };
+            reader.readAsText(file);
+            this.value = '';
+        });
+
+        document.getElementById('socialsFileInput').addEventListener('change', function(e) {
+            const file = e.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(ev) {
+                try {
+                    const data = JSON.parse(ev.target.result);
+                    if (!Array.isArray(data)) throw new Error('آرایه نیست');
+                    socialsData = data;
+                    renderSocialsList();
+                    showToast(`✅ ${socialsData.length} پلتفرم اجتماعی بارگذاری شد`);
+                } catch (err) { showToast('خطا: ' + err.message, 'error'); }
+            };
+            reader.readAsText(file);
+            this.value = '';
+        });
+
+        document.getElementById('metaFileInput').addEventListener('change', function(e) {
+            const file = e.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(ev) {
+                try {
+                    const data = JSON.parse(ev.target.result);
+                    metaData.lastUpdated = data.lastUpdated || '';
+                    metaData.footerLinks = data.footerLinks || [];
+                    renderMetaSection();
+                    showToast('✅ meta.json بارگذاری شد');
+                } catch (err) { showToast('خطا: ' + err.message, 'error'); }
+            };
+            reader.readAsText(file);
+            this.value = '';
+        });
+
+        function loadSampleData() {
+            sitesData = [
+                { id: 1, name: "دانلودها", mainLink: "https://downloadha.com", description: "مرجع دانلود", tags: [1, 2, 3],
+                    recommended: true, social: { telegram: "https://t.me/downloadha" }, donate: null, customLinks: [] },
+                { id: 2, name: "آپارات", mainLink: "https://aparat.com", description: "اشتراک ویدیو", tags: [5, 6],
+                    recommended: true, social: {}, donate: null, customLinks: [] }
+            ];
+            tagsData = [
+                { id: 1, name: "دانلود", icon: "📥", iconFA: "fa-solid fa-download" },
+                { id: 2, name: "بازی", icon: "🎮", iconFA: "fa-solid fa-gamepad" },
+                { id: 3, name: "نرم‌افزار", icon: "💻", iconFA: "fa-solid fa-window-maximize" },
+                { id: 5, name: "ویدیو", icon: "🎥", iconFA: "fa-solid fa-video" },
+                { id: 6, name: "اشتراک‌گذاری", icon: "🔗", iconFA: "fa-solid fa-share-nodes" }
+            ];
+            socialsData = [
+                { id: 1, key: "telegram", label: "تلگرام", icon: "✈️", iconFA: "fa-brands fa-telegram",
+                    cls: "social-telegram" },
+                { id: 6, key: "eitaa", label: "ایتا", icon: "📨", iconFA: "fa-solid fa-paper-plane", cls: "social-eitaa" }
+            ];
+            renderTagsList();
+            renderSocialsList();
+            renderSitesList();
+            updateExport();
+            showToast('داده نمونه بارگذاری شد');
+        }
+
+        function renderMetaSection() {
+            document.getElementById('metaDateInput').value = metaData.lastUpdated || '';
+            document.getElementById('metaSection').style.display = 'block';
+            renderFooterLinks();
+        }
+
+        // ═══════════════════════════════════════════
+        // Project Sync (saveToProject uses clean data)
+        // ═══════════════════════════════════════════
+        let rootDirHandle = null;
+        async function connectToProject() {
+            try {
+                rootDirHandle = await window.showDirectoryPicker();
+                await loadFromConnectedFolder();
+                document.getElementById('projectStatus').textContent = '✅ متصل شد: ' + rootDirHandle.name;
+                document.getElementById('saveProjectBtn').style.display = '';
+                showToast('اتصال با موفقیت انجام شد');
+            } catch (err) {
+                if (err.name === 'AbortError') return;
+                showToast('خطا: ' + err.message, 'error');
+            }
+        }
+        async function loadFromConnectedFolder() {
+            if (!rootDirHandle) return;
+            let sitesLoaded = false;
+            try {
+                const dataDir = await rootDirHandle.getDirectoryHandle('data');
+                try {
+                    const f = await dataDir.getFileHandle('tags.json');
+                    const file = await f.getFile();
+                    tagsData = JSON.parse(await file.text());
+                    renderTagsList();
+                } catch (e) {}
+                try {
+                    const f = await dataDir.getFileHandle('socials.json');
+                    const file = await f.getFile();
+                    socialsData = JSON.parse(await file.text());
+                    renderSocialsList();
+                } catch (e) {}
+                try {
+                    const f = await dataDir.getFileHandle('sites.json');
+                    const file = await f.getFile();
+                    const data = JSON.parse(await file.text());
+                    sitesData = data.map(s => ({ ...s, tags: Array.isArray(s.tags) ? s.tags : [] }));
+                    sitesLoaded = true;
+                    renderSitesList();
+                    renderTagsList(); // به‌روزرسانی لیست تگ‌ها
+                } catch (e) {}
+                try {
+                    const f = await dataDir.getFileHandle('meta.json');
+                    const file = await f.getFile();
+                    const data = JSON.parse(await file.text());
+                    metaData.lastUpdated = data.lastUpdated || '';
+                    metaData.footerLinks = data.footerLinks || [];
+                    renderMetaSection();
+                } catch (e) {}
+                if (!sitesLoaded && tagsData.length === 0 && socialsData.length === 0) {
+                    showToast('هیچ داده‌ای در پوشه data یافت نشد', 'error');
+                } else {
+                    showToast('داده‌های پروژه بارگذاری شدند');
+                }
+            } catch (e) {
+                showToast('خطا در بارگذاری پروژه', 'error');
+            }
+        }
+
+        function escapeRegex(str) { return str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
+
+        async function saveToProject() {
+            if (!rootDirHandle) { showToast('❗ ابتدا به پوشه پروژه متصل شوید', 'error');
+                return; }
+            try {
+                const dataDir = await rootDirHandle.getDirectoryHandle('data', { create: true });
+
+                // sites.json (clean)
+                const sitesHandle = await dataDir.getFileHandle('sites.json', { create: true });
+                const sitesWritable = await sitesHandle.createWritable();
+                await sitesWritable.write(generateSitesJSON());
+                await sitesWritable.close();
+
+                // tags.json
+                const tagsHandle = await dataDir.getFileHandle('tags.json', { create: true });
+                const tagsWritable = await tagsHandle.createWritable();
+                await tagsWritable.write(JSON.stringify(tagsData, null, 2));
+                await tagsWritable.close();
+
+                // socials.json
+                const socialsHandle = await dataDir.getFileHandle('socials.json', { create: true });
+                const socialsWritable = await socialsHandle.createWritable();
+                await socialsWritable.write(JSON.stringify(socialsData, null, 2));
+                await socialsWritable.close();
+
+                // meta.json
+                const metaHandle = await dataDir.getFileHandle('meta.json', { create: true });
+                const metaWritable = await metaHandle.createWritable();
+                await metaWritable.write(JSON.stringify(metaData, null, 2));
+                await metaWritable.close();
+
+                // offline.html
+                let offlineHandle;
+                try { offlineHandle = await rootDirHandle.getFileHandle('offline.html'); } catch {
+                    showToast('❌ فایل offline.html در پوشه پروژه پیدا نشد', 'error');
+                    return;
+                }
+                const file = await offlineHandle.getFile();
+                let content = await file.text();
+
+                const startSites = '/* BEGIN_SITES_DATA */',
+                    endSites = '/* END_SITES_DATA */';
+                content = content.replace(
+                    new RegExp(escapeRegex(startSites) + '[\\s\\S]*?' + escapeRegex(endSites), 'g'),
+                    startSites + generateSitesJSON() + endSites
+                );
+
+                const startTags = '/* BEGIN_TAGS_DATA */',
+                    endTags = '/* END_TAGS_DATA */';
+                const tagsForOffline = tagsData.map(({ id, name, icon }) => ({ id, name, icon }));
+                content = content.replace(
+                    new RegExp(escapeRegex(startTags) + '[\\s\\S]*?' + escapeRegex(endTags), 'g'),
+                    startTags + JSON.stringify(tagsForOffline, null, 2) + endTags
+                );
+
+                const startSocials = '/* BEGIN_SOCIALS_DATA */',
+                    endSocials = '/* END_SOCIALS_DATA */';
+                const socialsForOffline = socialsData.map(({ id, key, label, icon }) => ({ id, key, label, icon }));
+                content = content.replace(
+                    new RegExp(escapeRegex(startSocials) + '[\\s\\S]*?' + escapeRegex(endSocials), 'g'),
+                    startSocials + JSON.stringify(socialsForOffline, null, 2) + endSocials
+                );
+
+                const startMeta = '/* BEGIN_META_DATA */',
+                    endMeta = '/* END_META_DATA */';
+                content = content.replace(
+                    new RegExp(escapeRegex(startMeta) + '[\\s\\S]*?' + escapeRegex(endMeta), 'g'),
+                    startMeta + JSON.stringify(metaData, null, 2) + endMeta
+                );
+
+                const offlineWritable = await offlineHandle.createWritable();
+                await offlineWritable.write(content);
+                await offlineWritable.close();
+
+                showToast('✅ همه فایل‌ها ذخیره شدند');
+            } catch (err) { showToast('خطا: ' + err.message, 'error');
+                console.error(err); }
+        }
+
+        // Init
+        updateStats();
+        renderTagsList();
+        renderSocialsList();
+        renderMetaSection();
+    </script>
 </body>
 </html>

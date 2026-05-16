@@ -216,6 +216,12 @@
     "iconFA": "fa-solid fa-unlock"
   },
   {
+    "id": 37,
+    "name": "تحریم‌شکن",
+    "icon": "🔓",
+    "iconFA": "fa-solid fa-lock-open"
+  },
+  {
     "id": 38,
     "name": "دوبله",
     "icon": "🎙️",
@@ -334,5 +340,35 @@
     "name": "ورزشی",
     "icon": "⚽",
     "iconFA": "fa-solid fa-futbol"
+  },
+  {
+    "id": 58,
+    "name": "پرداخت",
+    "icon": "💳",
+    "iconFA": "fa-solid fa-credit-card"
+  },
+  {
+    "id": 59,
+    "name": "سلامت",
+    "icon": "🏥",
+    "iconFA": "fa-solid fa-heart-pulse"
+  },
+  {
+    "id": 60,
+    "name": "هاستینگ",
+    "icon": "🖥️",
+    "iconFA": "fa-solid fa-server"
+  },
+  {
+    "id": 61,
+    "name": "کاریابی",
+    "icon": "💼",
+    "iconFA": "fa-solid fa-briefcase"
+  },
+  {
+    "id": 62,
+    "name": "آشپزی",
+    "icon": "🍳",
+    "iconFA": "fa-solid fa-utensils"
   }
 ]
