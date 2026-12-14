@@ -119,7 +119,8 @@
     "social": {
       "telegram": "https://t.me/torob",
       "instagram": "https://instagram.com/torob",
-      "twitter": "https://twitter.com/torob"
+      "twitter": "https://twitter.com/torob",
+      "linkedin": "https://linkedin.com/company/torob"
     },
     "donate": null,
     "customLinks": []
@@ -137,7 +138,8 @@
     "social": {
       "telegram": "https://t.me/virgool",
       "instagram": "https://instagram.com/virgool",
-      "twitter": "https://twitter.com/virgool"
+      "twitter": "https://twitter.com/virgool",
+      "linkedin": "https://linkedin.com/company/virgool"
     },
     "donate": null,
     "customLinks": []
@@ -198,7 +200,8 @@
       "telegram": "https://t.me/cafebazaar",
       "instagram": "https://instagram.com/cafebazaar",
       "twitter": "https://twitter.com/cafebazaar",
-      "linkedin": "https://linkedin.com/company/cafebazaar"
+      "linkedin": "https://linkedin.com/company/cafebazaar",
+      "aparat": "https://aparat.com/cafebazaar"
     },
     "donate": null,
     "customLinks": []
@@ -219,10 +222,19 @@
     "social": {
       "telegram": "https://t.me/taaghche",
       "instagram": "https://instagram.com/taaghche",
-      "twitter": "https://twitter.com/taaghche"
+      "twitter": "https://twitter.com/taaghche",
+      "youtube": "https://youtube.com/@taaghche_books",
+      "aparat": "https://aparat.com/taaghche",
+      "github": "https://github.com/sindresorhus"
     },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "گوگل پلی",
+        "url": "https://play.google.com/store/apps/details?id=com.taghche.books",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 12,
@@ -239,10 +251,17 @@
     "social": {
       "telegram": "https://t.me/fidibo",
       "instagram": "https://instagram.com/fidibo",
-      "twitter": "https://twitter.com/fidibo"
+      "twitter": "https://twitter.com/fidibo",
+      "aparat": "https://aparat.com/fidibo"
     },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "اپ استور",
+        "url": "https://apps.apple.com/us/app/fidiketabi/id1594069606",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 13,
@@ -261,7 +280,9 @@
       "telegram": "https://t.me/divar",
       "instagram": "https://instagram.com/divar",
       "twitter": "https://twitter.com/divar",
-      "linkedin": "https://linkedin.com/company/divar"
+      "linkedin": "https://linkedin.com/company/divar",
+      "youtube": "https://youtube.com/@ucvw4asknol8mp_esqazqsmg",
+      "aparat": "https://aparat.com/divar"
     },
     "donate": null,
     "customLinks": []
@@ -280,7 +301,9 @@
     "recommended": false,
     "social": {
       "telegram": "https://t.me/sheypoor",
-      "instagram": "https://instagram.com/sheypoor"
+      "instagram": "https://instagram.com/sheypoor",
+      "twitter": "https://twitter.com/sheypoor",
+      "linkedin": "https://linkedin.com/company/sheypoor"
     },
     "donate": null,
     "customLinks": []
@@ -301,10 +324,24 @@
     "social": {
       "telegram": "https://t.me/basalam",
       "instagram": "https://instagram.com/basalam",
-      "eitaa": "https://eitaa.com/basalam"
+      "eitaa": "https://eitaa.com/basalam",
+      "twitter": "https://twitter.com/basalam_bazaar",
+      "youtube": "https://youtube.com/@ucvo247fewt9ehi3_wqzvrba",
+      "linkedin": "https://linkedin.com/company/basalam"
     },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "کافه بازار",
+        "url": "https://cafebazaar.ir/app/ir.basalam.app",
+        "icon": "app"
+      },
+      {
+        "title": "مایکت",
+        "url": "https://myket.ir/app/ir.basalam.app",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 16,
@@ -323,7 +360,23 @@
       "twitter": "https://twitter.com/neshan"
     },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "کافه بازار",
+        "url": "https://cafebazaar.ir/app/org.rajman.neshan.traffic.tehran.navigator",
+        "icon": "app"
+      },
+      {
+        "title": "گوگل پلی",
+        "url": "https://play.google.com/store/apps/details?id=org.rajman.neshan.traffic.tehran.navigator",
+        "icon": "app"
+      },
+      {
+        "title": "RSS",
+        "url": "https://neshan.org/feed/",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 17,
@@ -368,7 +421,6 @@
     "id": 19,
     "name": "دنیای سریال (سریال بلاگ)",
     "mainLink": "https://donyayeserial.com/",
-    "pinLink": true,
     "unfilteredLink": "https://serialblog.top/",
     "description": "دانلود فیلم و سریال های خارجی بدون سانسور به همراه زیرنویس و دوبله فارسی کاملا رایگان. آرشیو جامع با بیش از ۱۰ هزار عنوان.",
     "tags": [
@@ -480,7 +532,9 @@
     "recommended": true,
     "social": {
       "twitter": "https://twitter.com/bertina_search",
-      "linkedin": "https://linkedin.com/company/bertina"
+      "linkedin": "https://linkedin.com/company/bertina",
+      "telegram": "https://t.me/bertinaco",
+      "instagram": "https://instagram.com/bertina_official"
     },
     "donate": null,
     "customLinks": [
@@ -587,6 +641,11 @@
         "title": "ارتباط با ما",
         "url": "https://fansub.ir/joint-us/",
         "icon": "link"
+      },
+      {
+        "title": "RSS",
+        "url": "https://fansub.ir/feed/",
+        "icon": "rss"
       }
     ]
   },
@@ -602,9 +661,14 @@
       37
     ],
     "recommended": true,
-    "social": {},
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "RSS",
+        "url": "https://animex.click/feed/",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 26,
@@ -618,7 +682,9 @@
       1
     ],
     "recommended": true,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/ettehad_team"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -636,7 +702,8 @@
     "social": {
       "telegram": "https://t.me/subkade",
       "eitaa": "https://eitaa.com/subkade",
-      "soroush": "https://splus.ir/subakde.ir"
+      "soroush": "https://splus.ir/subakde.ir",
+      "instagram": "https://instagram.com/subkade.official"
     },
     "donate": "https://subkade.ir/donate/",
     "customLinks": []
@@ -651,7 +718,6 @@
       1
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -699,7 +765,6 @@
       39
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -762,9 +827,20 @@
       23
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/fastdictionary",
+      "twitter": "https://twitter.com/fastdic",
+      "youtube": "https://youtube.com/@fast-dictionary",
+      "linkedin": "https://linkedin.com/in/mobinzadehkochak"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "اپ استور",
+        "url": "https://apps.apple.com/us/app/fastdic-fast-dictionary/id434135994",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 36,
@@ -777,10 +853,24 @@
     ],
     "recommended": false,
     "social": {
-      "instagram": "https://instagram.com/b_amooz"
+      "instagram": "https://instagram.com/b_amooz",
+      "telegram": "https://t.me/beamooz",
+      "twitter": "https://twitter.com/b_amooz",
+      "linkedin": "https://linkedin.com/company/b-amooz"
     },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "کافه بازار",
+        "url": "https://cafebazaar.ir/app/com.bamooz.vocab.deutsch",
+        "icon": "app"
+      },
+      {
+        "title": "گوگل پلی",
+        "url": "https://play.google.com/store/apps/details?id=com.bamooz.vocab.deutsch",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 37,
@@ -815,7 +905,8 @@
     "social": {
       "telegram": "https://t.me/namasha",
       "instagram": "https://instagram.com/namasha_com",
-      "aparat": "https://aparat.com/namasha"
+      "aparat": "https://aparat.com/namasha",
+      "twitter": "https://twitter.com/namashacom"
     },
     "donate": null,
     "customLinks": []
@@ -829,7 +920,6 @@
       53
     ],
     "recommended": true,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -843,7 +933,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -857,7 +946,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -875,7 +963,13 @@
       "telegram": "https://t.me/iranseda"
     },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "کافه بازار",
+        "url": "https://cafebazaar.ir/app/ir.iribradio.iranseda3",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 43,
@@ -887,7 +981,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -902,10 +995,25 @@
     ],
     "recommended": true,
     "social": {
-      "telegram": "https://t.me/baale_ai"
+      "telegram": "https://t.me/baale_ai",
+      "twitter": "https://twitter.com/balemessenger",
+      "bale": "https://bale.ai/logo",
+      "aparat": "https://aparat.com/balemessenger",
+      "linkedin": "https://linkedin.com/company/balemessenger"
     },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "اپ استور",
+        "url": "https://apps.apple.com/ca/app/balello/id6738046252",
+        "icon": "app"
+      },
+      {
+        "title": "کافه بازار",
+        "url": "https://cafebazaar.ir/app/ir.nasim",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 45,
@@ -934,7 +1042,9 @@
     ],
     "recommended": true,
     "social": {
-      "rubika": "https://rubika.ir/rubika"
+      "rubika": "https://rubika.ir/rubika",
+      "twitter": "https://twitter.com/rubikaapp",
+      "linkedin": "https://linkedin.com/company/rubika-ir"
     },
     "donate": null,
     "customLinks": []
@@ -949,7 +1059,12 @@
       21
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/splusmessenger",
+      "twitter": "https://twitter.com/soroushplus",
+      "soroush": "https://splus.ir/csdiran",
+      "linkedin": "https://linkedin.com/company/soroushplus"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -966,7 +1081,10 @@
     "recommended": true,
     "social": {
       "telegram": "https://t.me/myket",
-      "instagram": "https://instagram.com/myket.ir"
+      "instagram": "https://instagram.com/myket.ir",
+      "twitter": "https://twitter.com/myketappstore",
+      "aparat": "https://aparat.com/myket",
+      "linkedin": "https://linkedin.com/company/myket"
     },
     "donate": null,
     "customLinks": []
@@ -982,7 +1100,10 @@
     ],
     "recommended": false,
     "social": {
-      "telegram": "https://t.me/sibirani"
+      "telegram": "https://t.me/sibirani",
+      "instagram": "https://instagram.com/sibiraniapp",
+      "twitter": "https://twitter.com/sibiraniapp",
+      "linkedin": "https://linkedin.com/company/sibirani"
     },
     "donate": null,
     "customLinks": []
@@ -997,7 +1118,6 @@
       11
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1013,7 +1133,8 @@
     ],
     "recommended": false,
     "social": {
-      "instagram": "https://instagram.com/anardoniapp"
+      "instagram": "https://instagram.com/anardoniapp",
+      "linkedin": "https://linkedin.com/company/anardoni"
     },
     "donate": null,
     "customLinks": []
@@ -1028,7 +1149,6 @@
       11
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1041,7 +1161,6 @@
       51
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1054,7 +1173,6 @@
       51
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1067,7 +1185,6 @@
       51
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1080,7 +1197,6 @@
       51
     ],
     "recommended": true,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1093,7 +1209,6 @@
       51
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1106,7 +1221,11 @@
       51
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/linklick_ir",
+      "instagram": "https://instagram.com/linklick.ir",
+      "linkedin": "https://linkedin.com/company/linklick"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -1119,7 +1238,6 @@
       51
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1132,7 +1250,6 @@
       51
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1145,7 +1262,10 @@
       51
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/nixfile.official",
+      "aparat": "https://aparat.com/nixfile"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -1158,7 +1278,6 @@
       51
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1173,7 +1292,6 @@
       36
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1188,7 +1306,6 @@
       36
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1203,7 +1320,6 @@
       36
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1218,7 +1334,6 @@
       36
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1234,7 +1349,9 @@
       36
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/film2media_plus"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -1249,7 +1366,9 @@
       36
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/film2media_plus"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -1264,7 +1383,6 @@
       36
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1279,7 +1397,6 @@
       36
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1294,7 +1411,9 @@
       38
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/film2media_plus"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -1309,7 +1428,9 @@
       36
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/zarfilm_com"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -1324,7 +1445,6 @@
       36
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1353,7 +1473,6 @@
       1
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1367,7 +1486,11 @@
       1
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/beelody",
+      "instagram": "https://instagram.com/beelody_",
+      "twitter": "https://twitter.com/melovaznet"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -1381,7 +1504,6 @@
       1
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1397,10 +1519,18 @@
     ],
     "recommended": true,
     "social": {
-      "instagram": "https://instagram.com/navaar.ir"
+      "instagram": "https://instagram.com/navaar.ir",
+      "telegram": "https://t.me/navaar_ir",
+      "twitter": "https://twitter.com/navaar_ir"
     },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "گوگل پلی",
+        "url": "https://play.google.com/store/apps/details?id=ir.navaar.android",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 79,
@@ -1413,9 +1543,25 @@
       27
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/libra_boooks",
+      "instagram": "https://instagram.com/_librabooks_",
+      "youtube": "https://youtube.com/@libra-book",
+      "linkedin": "https://linkedin.com/company/libra-books"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "اپ استور",
+        "url": "https://apps.apple.com/us/app/libgulf/id1602946651",
+        "icon": "app"
+      },
+      {
+        "title": "گوگل پلی",
+        "url": "https://play.google.com/store/apps/details?id=com.libramee.nuance_co",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 80,
@@ -1427,9 +1573,18 @@
       27
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/ebooksworldir",
+      "instagram": "https://instagram.com/ebooksworldir"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "RSS",
+        "url": "https://www.ebooksworld.ir/feed/posts",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 81,
@@ -1442,7 +1597,9 @@
       22
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "github": "https://github.com/gijsroge"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -1510,7 +1667,14 @@
       43
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/par30game",
+      "instagram": "https://instagram.com/par30games_net",
+      "twitter": "https://twitter.com/par30game",
+      "youtube": "https://youtube.com/@uchygifbaefdff7pfqt5z4cw",
+      "aparat": "https://aparat.com/par30game",
+      "linkedin": "https://linkedin.com/company/par30game"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -1525,7 +1689,6 @@
       43
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1539,9 +1702,20 @@
       1
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/download_ir_official",
+      "instagram": "https://instagram.com/downloadir_",
+      "twitter": "https://twitter.com/downloadir",
+      "youtube": "https://youtube.com/@uc85wnalpvs-xuin2zbyg04g"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "RSS",
+        "url": "https://download.ir/feed/",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 88,
@@ -1554,7 +1728,10 @@
       1
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/patoghu_channel",
+      "linkedin": "https://linkedin.com/in/patoghu"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -1569,9 +1746,21 @@
       43
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/goldgaming",
+      "instagram": "https://instagram.com/gold.team.official",
+      "youtube": "https://youtube.com/@goldgamingofficial",
+      "aparat": "https://aparat.com/gold",
+      "discord": "https://discord.gg/nbt7mbf6yn"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "RSS",
+        "url": "https://gold-team.org/feed/",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 90,
@@ -1584,7 +1773,6 @@
       43
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1599,7 +1787,6 @@
       43
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1615,7 +1802,6 @@
       9
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1630,9 +1816,17 @@
       1
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/fereshtegaieni"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "RSS",
+        "url": "https://dlfox.com/feed/",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 94,
@@ -1643,7 +1837,6 @@
       40
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1656,7 +1849,6 @@
       40
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1669,7 +1861,6 @@
       40
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1682,7 +1873,6 @@
       40
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1696,7 +1886,6 @@
       53
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1709,9 +1898,14 @@
       50
     ],
     "recommended": true,
-    "social": {},
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "RSS",
+        "url": "https://www.leader.ir/fa/rss",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 100,
@@ -1722,9 +1916,22 @@
       50
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/president_irfans",
+      "instagram": "https://instagram.com/iripresident",
+      "twitter": "https://twitter.com/iripresident",
+      "eitaa": "https://eitaa.com/president_ir",
+      "rubika": "https://rubika.ir/president_ir",
+      "aparat": "https://aparat.com/president"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "RSS",
+        "url": "https://president.ir/rss",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 101,
@@ -1736,7 +1943,6 @@
       53
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1750,7 +1956,6 @@
       53
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1763,7 +1968,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1827,7 +2031,9 @@
       1
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/film2serial"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -1842,7 +2048,6 @@
       38
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1856,7 +2061,6 @@
       1
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1871,7 +2075,6 @@
       3
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1885,7 +2088,6 @@
       1
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1898,7 +2100,6 @@
       51
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1911,7 +2112,6 @@
       51
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1924,7 +2124,6 @@
       51
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1937,7 +2136,6 @@
       51
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1951,7 +2149,6 @@
       1
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1965,7 +2162,6 @@
       1
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -1979,7 +2175,10 @@
       1
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/toogooshcom",
+      "instagram": "https://instagram.com/toogooshcom"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -1992,7 +2191,9 @@
       40
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/doona"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -2005,7 +2206,6 @@
       40
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -2020,7 +2220,6 @@
       36
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -2034,7 +2233,10 @@
       11
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/sibche_com",
+      "instagram": "https://instagram.com/sibche_com"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -2049,7 +2251,6 @@
       2
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -2064,7 +2265,6 @@
       1
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -2078,7 +2278,6 @@
       22
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -2093,7 +2292,6 @@
       3
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -2108,7 +2306,12 @@
       1
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/gameupir",
+      "instagram": "https://instagram.com/gameupir",
+      "twitter": "https://twitter.com/gameup_ir",
+      "linkedin": "https://linkedin.com/company/gameup-ir"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -2122,7 +2325,6 @@
       7
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -2137,7 +2339,12 @@
       8
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/filmnetofficial",
+      "instagram": "https://instagram.com/filmnet.ir_",
+      "twitter": "https://twitter.com/filmnetofficial",
+      "linkedin": "https://linkedin.com/company/filmnetir"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -2151,7 +2358,6 @@
       7
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -2166,7 +2372,6 @@
       7
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -2181,7 +2386,9 @@
       7
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/plumapi"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -2196,7 +2403,6 @@
       52
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -2211,10 +2417,19 @@
     "recommended": true,
     "social": {
       "telegram": "https://t.me/faradars",
-      "instagram": "https://instagram.com/faradars"
+      "instagram": "https://instagram.com/faradars",
+      "twitter": "https://twitter.com/faradars",
+      "youtube": "https://youtube.com/@faradarsedu",
+      "linkedin": "https://linkedin.com/company/faradars"
     },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "گوگل پلی",
+        "url": "https://play.google.com/store/apps/details?id=org.faradars.app",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 135,
@@ -2228,10 +2443,20 @@
     "recommended": true,
     "social": {
       "telegram": "https://t.me/maktabkhooneh",
-      "instagram": "https://instagram.com/maktabkhooneh"
+      "instagram": "https://instagram.com/maktabkhooneh",
+      "twitter": "https://twitter.com/maktabkhooneh",
+      "youtube": "https://youtube.com/@maktabkhooneh1423",
+      "aparat": "https://aparat.com/maktabkhooneh",
+      "linkedin": "https://linkedin.com/company/maktabkhooneh"
     },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "گوگل پلی",
+        "url": "https://play.google.com/store/apps/details?id=org.maktabkhooneh.twa",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 136,
@@ -2243,7 +2468,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -2257,7 +2481,11 @@
       20
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/bamaclassofficiall",
+      "instagram": "https://instagram.com/bamaclassofficial",
+      "aparat": "https://aparat.com/bamaclass"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -2271,7 +2499,6 @@
       4
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -2284,7 +2511,9 @@
       4
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/amoozesh_sampad"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -2300,7 +2529,11 @@
     "recommended": true,
     "social": {
       "telegram": "https://t.me/zoomit",
-      "instagram": "https://instagram.com/zoomit.ir"
+      "instagram": "https://instagram.com/zoomit.ir",
+      "twitter": "https://twitter.com/thezoomit",
+      "youtube": "https://youtube.com/@zoomittv",
+      "aparat": "https://aparat.com/zoomit",
+      "linkedin": "https://linkedin.com/company/zoomit"
     },
     "donate": null,
     "customLinks": []
@@ -2315,7 +2548,12 @@
       55
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/thezoomon",
+      "instagram": "https://instagram.com/myzoomon",
+      "youtube": "https://youtube.com/@zoomon_ir",
+      "aparat": "https://aparat.com/myzoomon"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -2328,7 +2566,12 @@
       55
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/pedalir",
+      "instagram": "https://instagram.com/pedal.ir",
+      "twitter": "https://twitter.com/pedal_ir",
+      "youtube": "https://youtube.com/@pedal_ir"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -2342,7 +2585,14 @@
       9
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/thefilmzi",
+      "instagram": "https://instagram.com/thefilmzi",
+      "twitter": "https://twitter.com/myfilmzi",
+      "youtube": "https://youtube.com/@thefilmzi",
+      "aparat": "https://aparat.com/shorts",
+      "linkedin": "https://linkedin.com/company/filmzi"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -2355,9 +2605,22 @@
       55
     ],
     "recommended": true,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/mehrnews",
+      "instagram": "https://instagram.com/mehr_agency",
+      "twitter": "https://twitter.com/mehrnews_fa",
+      "eitaa": "https://eitaa.com/mehrnews",
+      "rubika": "https://rubika.ir/mehrnews",
+      "soroush": "https://splus.ir/mehrnews"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "RSS",
+        "url": "https://www.mehrnews.com/rss",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 145,
@@ -2369,7 +2632,6 @@
       50
     ],
     "recommended": true,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -2382,7 +2644,6 @@
       55
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -2395,7 +2656,14 @@
       55
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/ilnair",
+      "instagram": "https://instagram.com/ilna_news",
+      "twitter": "https://twitter.com/ilnanews",
+      "youtube": "https://youtube.com/@ilnanews436",
+      "rubika": "https://rubika.ir/ilnair",
+      "aparat": "https://aparat.com/ilna"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -2408,7 +2676,11 @@
       55
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/shananewsroom",
+      "instagram": "https://instagram.com/shananewsroom",
+      "twitter": "https://twitter.com/shananewsroom"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -2421,7 +2693,13 @@
       55
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/khabaronline_ir",
+      "instagram": "https://instagram.com/khabaronline_newsagency",
+      "twitter": "https://twitter.com/khabaronlinee",
+      "rubika": "https://rubika.ir/khabaronline",
+      "aparat": "https://aparat.com/khabaronline"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -2434,9 +2712,18 @@
       55
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/myasriran",
+      "instagram": "https://instagram.com/asriran_official"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "RSS",
+        "url": "https://www.asriran.com/fa/rss/allnews",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 151,
@@ -2447,9 +2734,22 @@
       55
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/yjcnewschannel",
+      "instagram": "https://instagram.com/yjc.press",
+      "twitter": "https://twitter.com/yjc___agency",
+      "eitaa": "https://eitaa.com/yjcnewschannel",
+      "rubika": "https://rubika.ir/yjcnewschannel",
+      "soroush": "https://splus.ir/yjcnewschannel"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "RSS",
+        "url": "https://yjc.ir/fa/rss/allnews",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 152,
@@ -2461,7 +2761,14 @@
       55
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/mykojaro",
+      "instagram": "https://instagram.com/mykojaro",
+      "twitter": "https://twitter.com/mykojaro",
+      "youtube": "https://youtube.com/@ucc445ffwd4c6tkh1y-7kmaa",
+      "aparat": "https://aparat.com/kojaro",
+      "linkedin": "https://linkedin.com/company/kojaro"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -2475,7 +2782,14 @@
       10
     ],
     "recommended": true,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/alibabatravels",
+      "instagram": "https://instagram.com/alibaba_travels",
+      "twitter": "https://twitter.com/alibabair",
+      "youtube": "https://youtube.com/@uchn_55cq3xlpuuv7rrzlngq",
+      "aparat": "https://aparat.com/alibaba_travels",
+      "linkedin": "https://linkedin.com/company/alibaba-travels"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -2488,7 +2802,6 @@
       56
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -2501,7 +2814,12 @@
       56
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/mrbilit",
+      "instagram": "https://instagram.com/mrbilit",
+      "twitter": "https://twitter.com/mrbilit",
+      "linkedin": "https://linkedin.com/company/mrbilit"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -2514,7 +2832,12 @@
       56
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/ghasedak24com",
+      "twitter": "https://twitter.com/ghasedak24",
+      "youtube": "https://youtube.com/@uceh3pbvw6c2f_enr6pep3qq",
+      "linkedin": "https://linkedin.com/in/ghasedak-samane-ertebatat-96aa3713a"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -2527,7 +2850,11 @@
       56
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/safar724.official",
+      "twitter": "https://twitter.com/safar_724",
+      "linkedin": "https://linkedin.com/company/safar724-com"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -2540,7 +2867,15 @@
       56
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/09901091355",
+      "instagram": "https://instagram.com/payasafar_travels",
+      "twitter": "https://twitter.com/payasafar",
+      "youtube": "https://youtube.com/@payasafar",
+      "aparat": "https://aparat.com/payasafar",
+      "whatsapp": "https://wa.me/09901091355",
+      "linkedin": "https://linkedin.com/in/paya-safar-771845312"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -2553,7 +2888,6 @@
       56
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -2566,7 +2900,6 @@
       56
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -2579,9 +2912,20 @@
       56
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/tiwall",
+      "instagram": "https://instagram.com/tiwallgram",
+      "twitter": "https://twitter.com/twitiwall",
+      "linkedin": "https://linkedin.com/company/tiwall"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "RSS",
+        "url": "https://www.tiwall.com/news.xml",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 162,
@@ -2592,7 +2936,10 @@
       56
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/irantic",
+      "instagram": "https://instagram.com/irantic"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -2606,7 +2953,12 @@
       9
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/cinematicketorg",
+      "instagram": "https://instagram.com/cinematicket",
+      "twitter": "https://twitter.com/cinematicket",
+      "aparat": "https://aparat.com/cinematicket"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -2621,7 +2973,6 @@
       7
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -2636,7 +2987,11 @@
       7
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/anten",
+      "instagram": "https://instagram.com/anten.ir",
+      "twitter": "https://twitter.com/anten_official"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -2650,7 +3005,6 @@
       21
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -2664,7 +3018,6 @@
       21
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -2678,7 +3031,6 @@
       16
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -2693,9 +3045,20 @@
       25
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/ketabrah",
+      "instagram": "https://instagram.com/ketabrah",
+      "twitter": "https://twitter.com/ketabrah",
+      "linkedin": "https://linkedin.com/company/ketabrah"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "RSS",
+        "url": "https://ketabrah.com/page/rss",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 170,
@@ -2707,7 +3070,14 @@
       10
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/myzoobin",
+      "instagram": "https://instagram.com/myzoobin",
+      "twitter": "https://twitter.com/thezoomit",
+      "youtube": "https://youtube.com/@zoomittv",
+      "aparat": "https://aparat.com/zoomit",
+      "linkedin": "https://linkedin.com/company/myzoobin"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -2722,9 +3092,27 @@
       19
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/technolife",
+      "instagram": "https://instagram.com/technolife.eshop",
+      "twitter": "https://twitter.com/technolifeir",
+      "youtube": "https://youtube.com/@technolife_eshop",
+      "aparat": "https://aparat.com/technolife",
+      "linkedin": "https://linkedin.com/company/technolife"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "مایکت",
+        "url": "https://myket.ir/app/com.technolife",
+        "icon": "app"
+      },
+      {
+        "title": "کافه بازار",
+        "url": "https://cafebazaar.ir/app/com.technolife",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 172,
@@ -2736,7 +3124,6 @@
       11
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -2750,7 +3137,6 @@
       19
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -2765,7 +3151,6 @@
       30
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -2796,9 +3181,24 @@
       30
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/ap_733",
+      "instagram": "https://instagram.com/asanpardakht",
+      "twitter": "https://twitter.com/asan_pardakht"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "مایکت",
+        "url": "https://myket.ir/app/com.sibche.aspardproject.app",
+        "icon": "app"
+      },
+      {
+        "title": "کافه بازار",
+        "url": "https://cafebazaar.ir/app/com.sibche.aspardproject.app",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 177,
@@ -2828,10 +3228,24 @@
     ],
     "recommended": false,
     "social": {
-      "instagram": "https://instagram.com/mydigipay"
+      "instagram": "https://instagram.com/mydigipay",
+      "twitter": "https://twitter.com/digipay_team",
+      "aparat": "https://aparat.com/digipay",
+      "linkedin": "https://linkedin.com/company/mydigipay"
     },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "کافه بازار",
+        "url": "https://cafebazaar.ir/app/com.mydigipay.app.android",
+        "icon": "app"
+      },
+      {
+        "title": "گوگل پلی",
+        "url": "https://play.google.com/store/apps/details?id=com.mydigipay.app.android",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 179,
@@ -2849,7 +3263,18 @@
       "twitter": "https://twitter.com/ghabzino"
     },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "مایکت",
+        "url": "https://myket.ir/app/ir.ayantech.ghabzino",
+        "icon": "app"
+      },
+      {
+        "title": "گوگل پلی",
+        "url": "https://play.google.com/store/apps/details?id=ir.ayantech.ghabzino",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 180,
@@ -2879,7 +3304,8 @@
     "recommended": false,
     "social": {
       "instagram": "https://instagram.com/toman_pay",
-      "linkedin": "https://linkedin.com/company/tomanpay"
+      "linkedin": "https://linkedin.com/company/tomanpay",
+      "twitter": "https://twitter.com/https"
     },
     "donate": null,
     "customLinks": []
@@ -2894,7 +3320,6 @@
       30
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -2935,7 +3360,23 @@
       "github": "https://github.com/idpay"
     },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "کافه بازار",
+        "url": "https://cafebazaar.ir/app/ir.wki.idpay",
+        "icon": "app"
+      },
+      {
+        "title": "گوگل پلی",
+        "url": "https://play.google.com/store/apps/details?id=ir.wki.idpay",
+        "icon": "app"
+      },
+      {
+        "title": "مایکت",
+        "url": "https://myket.ir/app/ir.wki.idpay",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 185,
@@ -2949,7 +3390,10 @@
     "recommended": false,
     "social": {
       "telegram": "https://t.me/payping",
-      "instagram": "https://instagram.com/payping.ir"
+      "instagram": "https://instagram.com/payping.ir",
+      "twitter": "https://twitter.com/payping_ir",
+      "linkedin": "https://linkedin.com/company/payping",
+      "github": "https://github.com/payping"
     },
     "donate": null,
     "customLinks": []
@@ -3004,7 +3448,11 @@
     ],
     "recommended": false,
     "social": {
-      "instagram": "https://instagram.com/sabavision"
+      "instagram": "https://instagram.com/sabavision",
+      "telegram": "https://t.me/sabavisionofficial",
+      "twitter": "https://twitter.com/sabavisioncom",
+      "aparat": "https://aparat.com/sabavision",
+      "linkedin": "https://linkedin.com/company/sabavision-agency"
     },
     "donate": null,
     "customLinks": []
@@ -3044,7 +3492,13 @@
       "linkedin": "https://linkedin.com/company/yektanet"
     },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "RSS",
+        "url": "https://www.yektanet.com/feed/",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 191,
@@ -3060,7 +3514,8 @@
       "instagram": "https://instagram.com/porsline.ir",
       "twitter": "https://twitter.com/porsline",
       "linkedin": "https://linkedin.com/company/porslineir",
-      "aparat": "https://aparat.com/porsline"
+      "aparat": "https://aparat.com/porsline",
+      "youtube": "https://youtube.com/@porslineir"
     },
     "donate": null,
     "customLinks": []
@@ -3092,7 +3547,6 @@
       53
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -3106,7 +3560,6 @@
       53
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -3125,7 +3578,8 @@
       "instagram": "https://instagram.com/achareh.official",
       "twitter": "https://twitter.com/acharehofficial",
       "linkedin": "https://linkedin.com/company/acharehofficial",
-      "aparat": "https://aparat.com/achareh"
+      "aparat": "https://aparat.com/achareh",
+      "youtube": "https://youtube.com/@ucfzdkc_nlxov2asuvovqynq"
     },
     "donate": null,
     "customLinks": []
@@ -3141,7 +3595,11 @@
     ],
     "recommended": false,
     "social": {
-      "instagram": "https://instagram.com/sanjagh.pro"
+      "instagram": "https://instagram.com/sanjagh.pro",
+      "telegram": "https://t.me/sanjaghpros",
+      "youtube": "https://youtube.com/@sanjaghpro",
+      "aparat": "https://aparat.com/sanjagh_pro",
+      "linkedin": "https://linkedin.com/company/sanjagh-"
     },
     "donate": null,
     "customLinks": []
@@ -3158,7 +3616,8 @@
     "recommended": false,
     "social": {
       "instagram": "https://instagram.com/itoll.ir",
-      "twitter": "https://twitter.com/itoll_ir"
+      "twitter": "https://twitter.com/itoll_ir",
+      "linkedin": "https://linkedin.com/in/saeed-hashemi-80a59688"
     },
     "donate": null,
     "customLinks": []
@@ -3173,7 +3632,6 @@
       62
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -3194,7 +3652,18 @@
       "linkedin": "https://linkedin.com/company/homeservize"
     },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "کافه بازار",
+        "url": "https://cafebazaar.ir/app/com.homeservize.customerapp",
+        "icon": "app"
+      },
+      {
+        "title": "گوگل پلی",
+        "url": "https://play.google.com/store/apps/details?id=com.homeservize.customerapp",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 200,
@@ -3222,7 +3691,6 @@
       62
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -3239,7 +3707,8 @@
     "social": {
       "instagram": "https://instagram.com/khedmatazma",
       "twitter": "https://twitter.com/khedmatazma",
-      "linkedin": "https://linkedin.com/company/khedmatazma"
+      "linkedin": "https://linkedin.com/company/khedmatazma",
+      "youtube": "https://youtube.com/@khedmatazma"
     },
     "donate": null,
     "customLinks": []
@@ -3254,7 +3723,6 @@
       62
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -3268,7 +3736,6 @@
       62
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -3340,7 +3807,6 @@
       19
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -3395,7 +3861,8 @@
       "instagram": "https://instagram.com/liara_cloud",
       "twitter": "https://twitter.com/liara_cloud",
       "linkedin": "https://linkedin.com/company/liara-cloud",
-      "github": "https://github.com/liara-cloud"
+      "github": "https://github.com/liara-cloud",
+      "youtube": "https://youtube.com/@liara_cloud"
     },
     "donate": null,
     "customLinks": []
@@ -3410,7 +3877,13 @@
       19
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/limoohost",
+      "instagram": "https://instagram.com/limoo.host",
+      "twitter": "https://twitter.com/limoohost",
+      "youtube": "https://youtube.com/@limoohost",
+      "linkedin": "https://linkedin.com/company/limoo-host"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -3462,7 +3935,8 @@
     "social": {
       "instagram": "https://www.instagram.com/myjobinja",
       "linkedin": "https://www.linkedin.com/company/jobinja",
-      "telegram": "https://t.me/jobinja_jobs"
+      "telegram": "https://t.me/jobinja_jobs",
+      "twitter": "https://twitter.com/jobinja_ir"
     },
     "donate": null,
     "customLinks": []
@@ -3479,7 +3953,9 @@
     "recommended": false,
     "social": {
       "instagram": "https://www.instagram.com/e_estekhdam_official",
-      "telegram": "https://t.me/eestekhdam_com"
+      "telegram": "https://t.me/eestekhdam_com",
+      "twitter": "https://twitter.com/e_estekhdam",
+      "linkedin": "https://linkedin.com/company/e-estekhdam"
     },
     "donate": null,
     "customLinks": []
@@ -3496,7 +3972,8 @@
     "recommended": false,
     "social": {
       "instagram": "https://www.instagram.com/iranestekhdam.ir",
-      "telegram": "https://t.me/iranestekhdam_ir"
+      "telegram": "https://t.me/iranestekhdam_ir",
+      "twitter": "https://twitter.com/iranestekhdam"
     },
     "donate": null,
     "customLinks": []
@@ -3513,7 +3990,9 @@
     "recommended": false,
     "social": {
       "linkedin": "https://ir.linkedin.com/company/job-vision-ir",
-      "telegram": "https://t.me/Jobvision"
+      "telegram": "https://t.me/Jobvision",
+      "instagram": "https://instagram.com/job_vision",
+      "twitter": "https://twitter.com/jobvision_ir"
     },
     "donate": null,
     "customLinks": []
@@ -3545,7 +4024,9 @@
     "recommended": false,
     "social": {
       "instagram": "https://www.instagram.com/varzesh3",
-      "telegram": "https://t.me/varzesh3"
+      "telegram": "https://t.me/varzesh3",
+      "twitter": "https://twitter.com/varzesh3",
+      "youtube": "https://youtube.com/@varzesh3"
     },
     "donate": null,
     "customLinks": []
@@ -3561,7 +4042,9 @@
     "recommended": false,
     "social": {
       "youtube": "https://www.youtube.com/channel/UCGYLqWx37tskwk_HPSf5fNw",
-      "telegram": "https://t.me/tarafdari"
+      "telegram": "https://t.me/tarafdari",
+      "instagram": "https://instagram.com/tarafdaricom",
+      "aparat": "https://aparat.com/tarafdari"
     },
     "donate": null,
     "customLinks": []
@@ -3577,7 +4060,9 @@
     ],
     "recommended": false,
     "social": {
-      "telegram": "https://t.me/avasam_edu"
+      "telegram": "https://t.me/avasam_edu",
+      "eitaa": "https://eitaa.com/avasam_edu",
+      "rubika": "https://rubika.ir/avasam_edu"
     },
     "donate": null,
     "customLinks": []
@@ -3592,7 +4077,10 @@
       20
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/iran.udemy",
+      "twitter": "https://twitter.com/iranudemy"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -3623,7 +4111,11 @@
     ],
     "recommended": false,
     "social": {
-      "linkedin": "https://ir.linkedin.com/company/daneshkargroup"
+      "linkedin": "https://ir.linkedin.com/company/daneshkargroup",
+      "telegram": "https://t.me/daneshkargroup",
+      "instagram": "https://instagram.com/academy.daneshkar",
+      "twitter": "https://twitter.com/daneshkargroup",
+      "aparat": "https://aparat.com/www"
     },
     "donate": null,
     "customLinks": []
@@ -3654,7 +4146,11 @@
       20
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/nulldevelopr",
+      "youtube": "https://youtube.com/@nulldeveloper",
+      "linkedin": "https://linkedin.com/company/holosen"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -3687,7 +4183,10 @@
     "social": {
       "instagram": "https://www.instagram.com/codeyad",
       "telegram": "https://t.me/codeyad",
-      "youtube": "https://www.youtube.com/@codeyad8640"
+      "youtube": "https://www.youtube.com/@codeyad8640",
+      "twitter": "https://twitter.com/codeyad1",
+      "aparat": "https://aparat.com/codeyad",
+      "linkedin": "https://linkedin.com/company/79282297"
     },
     "donate": null,
     "customLinks": []
@@ -3752,10 +4251,19 @@
     ],
     "recommended": false,
     "social": {
-      "instagram": "https://www.instagram.com/zhaketacademy"
+      "instagram": "https://www.instagram.com/zhaketacademy",
+      "telegram": "https://t.me/zhaketcom",
+      "twitter": "https://twitter.com/zhaketcom",
+      "linkedin": "https://linkedin.com/in/karenahangari"
     },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "RSS",
+        "url": "https://academy.zhaket.com/feed/",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 234,
@@ -3785,7 +4293,10 @@
     ],
     "recommended": false,
     "social": {
-      "instagram": "https://www.instagram.com/codehalic"
+      "instagram": "https://www.instagram.com/codehalic",
+      "telegram": "https://t.me/codehalics",
+      "youtube": "https://youtube.com/@codehalic",
+      "github": "https://github.com/pooooriya"
     },
     "donate": null,
     "customLinks": []
@@ -3800,7 +4311,6 @@
       20
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -3831,7 +4341,11 @@
       20
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/rasamsocial",
+      "instagram": "https://instagram.com/rasam.agency",
+      "youtube": "https://youtube.com/@alireza"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -3845,7 +4359,12 @@
       20
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/arvancloud",
+      "instagram": "https://instagram.com/arvan.academy",
+      "twitter": "https://twitter.com/arvancloud_fa",
+      "linkedin": "https://linkedin.com/company/arvan-academy"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -3859,7 +4378,6 @@
       20
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -3891,7 +4409,9 @@
     ],
     "recommended": false,
     "social": {
-      "youtube": "https://www.youtube.com/@TopLearnGroup"
+      "youtube": "https://www.youtube.com/@TopLearnGroup",
+      "telegram": "https://t.me/top_learn",
+      "instagram": "https://instagram.com/toplearngroup"
     },
     "donate": null,
     "customLinks": []
@@ -3906,7 +4426,11 @@
       20
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/git_ir",
+      "instagram": "https://instagram.com/git.ir",
+      "whatsapp": "https://wa.me/989982292407"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -3921,7 +4445,9 @@
     "recommended": false,
     "social": {
       "instagram": "https://www.instagram.com/flytodayir",
-      "telegram": "https://t.me/Flytoday_ir"
+      "telegram": "https://t.me/Flytoday_ir",
+      "aparat": "https://aparat.com/flytoday",
+      "linkedin": "https://linkedin.com/company/flytodayir"
     },
     "donate": null,
     "customLinks": []
@@ -3937,10 +4463,27 @@
     "recommended": false,
     "social": {
       "instagram": "https://www.instagram.com/payaneh.ir",
-      "telegram": "https://t.me/PayanehaTicket"
+      "telegram": "https://t.me/PayanehaTicket",
+      "twitter": "https://twitter.com/payanehonline"
     },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "گوگل پلی",
+        "url": "https://play.google.com/store/apps/details?id=ir.sepand.payaneh",
+        "icon": "app"
+      },
+      {
+        "title": "مایکت",
+        "url": "https://myket.ir/app/ir.sepand.payaneh",
+        "icon": "app"
+      },
+      {
+        "title": "کافه بازار",
+        "url": "https://cafebazaar.ir/app/ir.sepand.payaneh",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 246,
@@ -3956,7 +4499,18 @@
       "telegram": "https://t.me/safarmarketco"
     },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "مایکت",
+        "url": "https://myket.ir/app/com.safarmarket.app",
+        "icon": "app"
+      },
+      {
+        "title": "کافه بازار",
+        "url": "https://cafebazaar.ir/app/com.safarmarket.app",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 247,
@@ -3982,7 +4536,6 @@
       4
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -3995,7 +4548,6 @@
       4
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -4040,7 +4592,6 @@
       6
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -4057,7 +4608,8 @@
     "social": {
       "instagram": "https://www.instagram.com/splusmessenger",
       "twitter": "https://twitter.com/soroushplus",
-      "linkedin": "https://www.linkedin.com/company/soroushplus"
+      "linkedin": "https://www.linkedin.com/company/soroushplus",
+      "soroush": "https://splus.ir/en"
     },
     "donate": null,
     "customLinks": []
@@ -4072,9 +4624,24 @@
       6
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "گوگل پلی",
+        "url": "https://play.google.com/store/apps/details?id=com.wisgoon.lite",
+        "icon": "app"
+      },
+      {
+        "title": "کافه بازار",
+        "url": "https://cafebazaar.ir/app/com.wisgoon.android",
+        "icon": "app"
+      },
+      {
+        "title": "مایکت",
+        "url": "https://myket.ir/app/com.wisgoon.android",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 255,
@@ -4089,10 +4656,32 @@
     "social": {
       "instagram": "https://www.instagram.com/balonet4u",
       "telegram": "https://t.me/balonet",
-      "linkedin": "https://www.linkedin.com/showcase/balonet"
+      "linkedin": "https://www.linkedin.com/showcase/balonet",
+      "twitter": "https://twitter.com/balonet4u"
     },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "کافه بازار",
+        "url": "https://cafebazaar.ir/app/link.zamin.balonet",
+        "icon": "app"
+      },
+      {
+        "title": "گوگل پلی",
+        "url": "https://play.google.com/store/apps/details?id=link.zamin.balonet",
+        "icon": "app"
+      },
+      {
+        "title": "مایکت",
+        "url": "https://myket.ir/app/link.zamin.balonet",
+        "icon": "app"
+      },
+      {
+        "title": "RSS",
+        "url": "https://balonet.net/feed/",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 256,
@@ -4104,7 +4693,6 @@
       7
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -4118,7 +4706,6 @@
       7
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -4132,7 +4719,6 @@
       7
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -4146,7 +4732,10 @@
       7
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/cookwithshiva",
+      "instagram": "https://instagram.com/cookwithshiva"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -4160,7 +4749,6 @@
       7
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -4174,7 +4762,6 @@
       7
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -4193,10 +4780,22 @@
       "twitter": "https://twitter.com/nobitexmarket",
       "telegram": "https://t.me/nobitexmarket/",
       "linkedin": "https://www.linkedin.com/company/nobitexmarket/",
-      "youtube": "https://www.youtube.com/c/Nobitex"
+      "youtube": "https://www.youtube.com/c/Nobitex",
+      "aparat": "https://aparat.com/nobitex"
     },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "مایکت",
+        "url": "https://myket.ir/app/market.nobitex",
+        "icon": "app"
+      },
+      {
+        "title": "کافه بازار",
+        "url": "https://cafebazaar.ir/app/market.nobitex",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 263,
@@ -4230,7 +4829,8 @@
     "social": {
       "instagram": "https://www.instagram.com/wallexchange/",
       "telegram": "https://t.me/+SpSVBYnkQi0zZDE0",
-      "linkedin": "https://www.linkedin.com/company/wallexchange/"
+      "linkedin": "https://www.linkedin.com/company/wallexchange/",
+      "twitter": "https://twitter.com/wallex_ir"
     },
     "donate": null,
     "customLinks": []
@@ -4265,10 +4865,27 @@
     "social": {
       "instagram": "https://www.instagram.com/tetherland",
       "twitter": "https://x.com/tetherland",
-      "telegram": "https://t.me/TetherLand"
+      "telegram": "https://t.me/TetherLand",
+      "linkedin": "https://linkedin.com/company/tetherland"
     },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "گوگل پلی",
+        "url": "https://play.google.com/store/apps/details?id=land.tether.tetherland",
+        "icon": "app"
+      },
+      {
+        "title": "مایکت",
+        "url": "https://myket.ir/app/land.tether.tetherland",
+        "icon": "app"
+      },
+      {
+        "title": "کافه بازار",
+        "url": "https://cafebazaar.ir/app/land.tether.tetherland",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 267,
@@ -4282,7 +4899,11 @@
     "recommended": false,
     "social": {
       "instagram": "https://www.instagram.com/tabdealplatform",
-      "telegram": "https://t.me/Tabdealorg"
+      "telegram": "https://t.me/Tabdealorg",
+      "twitter": "https://twitter.com/tabdealplatform",
+      "youtube": "https://youtube.com/@tabdealplatform",
+      "aparat": "https://aparat.com/tabdealplatform",
+      "linkedin": "https://linkedin.com/company/tabdealplatform"
     },
     "donate": null,
     "customLinks": []
@@ -4299,10 +4920,23 @@
     "recommended": false,
     "social": {
       "instagram": "https://www.instagram.com/wallgold.ir",
-      "telegram": "https://t.me/wallgold_ir"
+      "telegram": "https://t.me/wallgold_ir",
+      "twitter": "https://twitter.com/ir_wallgold",
+      "youtube": "https://youtube.com/@ucr9nppz7sagslznelrggbhg"
     },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "مایکت",
+        "url": "https://myket.ir/app/ir.wallgold.app",
+        "icon": "app"
+      },
+      {
+        "title": "کافه بازار",
+        "url": "https://cafebazaar.ir/app/ir.wallgold.app",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 269,
@@ -4315,7 +4949,9 @@
     "recommended": false,
     "social": {
       "instagram": "https://www.instagram.com/doctoreto",
-      "telegram": "https://t.me/doctoreto"
+      "telegram": "https://t.me/doctoreto",
+      "aparat": "https://aparat.com/doctoreto",
+      "linkedin": "https://linkedin.com/company/doctoreto"
     },
     "donate": null,
     "customLinks": []
@@ -4331,7 +4967,9 @@
     "recommended": false,
     "social": {
       "instagram": "https://www.instagram.com/drsaina",
-      "telegram": "https://t.me/drsaina"
+      "telegram": "https://t.me/drsaina",
+      "twitter": "https://twitter.com/dr_saina",
+      "aparat": "https://aparat.com/drsaina"
     },
     "donate": null,
     "customLinks": []
@@ -4345,7 +4983,6 @@
       59
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -4358,9 +4995,26 @@
       59
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/drdrhealth",
+      "instagram": "https://instagram.com/drdr.ir",
+      "youtube": "https://youtube.com/@drdrir",
+      "aparat": "https://aparat.com/drdr",
+      "linkedin": "https://linkedin.com/company/drdr-ir"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "کافه بازار",
+        "url": "https://cafebazaar.ir/app/app.drdr.android",
+        "icon": "app"
+      },
+      {
+        "title": "مایکت",
+        "url": "https://myket.ir/app/app.drdr.android",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 273,
@@ -4371,9 +5025,24 @@
       59
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/doctor_yab.ir",
+      "aparat": "https://aparat.com/doctoryab",
+      "linkedin": "https://linkedin.com/company/doctor-yab-ir"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "مایکت",
+        "url": "https://myket.ir/app/doctoryab_ir.samangan.ir.doctoryabapp",
+        "icon": "app"
+      },
+      {
+        "title": "کافه بازار",
+        "url": "https://cafebazaar.ir/app/doctoryab_ir.samangan.ir.doctoryabapp",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 274,
@@ -4385,7 +5054,9 @@
     ],
     "recommended": false,
     "social": {
-      "instagram": "https://www.instagram.com/snappdoctor.app"
+      "instagram": "https://www.instagram.com/snappdoctor.app",
+      "twitter": "https://twitter.com/snappdoctor",
+      "linkedin": "https://linkedin.com/company/snappdoctor"
     },
     "donate": null,
     "customLinks": []
@@ -4400,7 +5071,9 @@
     ],
     "recommended": false,
     "social": {
-      "instagram": "https://www.instagram.com/tabibino"
+      "instagram": "https://www.instagram.com/tabibino",
+      "telegram": "https://t.me/tabibino",
+      "whatsapp": "https://wa.me/989033459324"
     },
     "donate": null,
     "customLinks": []
@@ -4415,7 +5088,11 @@
     ],
     "recommended": false,
     "social": {
-      "instagram": "https://www.instagram.com/paziresh24"
+      "instagram": "https://www.instagram.com/paziresh24",
+      "telegram": "https://t.me/paziresh24",
+      "twitter": "https://twitter.com/paziresh24",
+      "aparat": "https://aparat.com/paziresh24",
+      "linkedin": "https://linkedin.com/company/paziresh24"
     },
     "donate": null,
     "customLinks": []
@@ -4445,7 +5122,13 @@
     ],
     "recommended": false,
     "social": {
-      "instagram": "https://www.instagram.com/mosbatesabz"
+      "instagram": "https://www.instagram.com/mosbatesabz",
+      "telegram": "https://t.me/mosbatesabz_pharmacy",
+      "youtube": "https://youtube.com/@ucxtihabu1zqao7jau5sjllg",
+      "eitaa": "https://eitaa.com/mosbatesabz_pharmacy",
+      "rubika": "https://rubika.ir/mosbatesabz_pharmacy",
+      "aparat": "https://aparat.com/mosbatesabz",
+      "linkedin": "https://linkedin.com/company/mosbatsabz"
     },
     "donate": null,
     "customLinks": []
@@ -4464,10 +5147,17 @@
       "instagram": "https://instagram.com/digiato",
       "twitter": "https://twitter.com/digiato",
       "telegram": "https://t.me/digiato",
-      "youtube": "https://youtube.com/digiato"
+      "youtube": "https://youtube.com/digiato",
+      "aparat": "https://aparat.com/digiato"
     },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "RSS",
+        "url": "https://digiato.com/feed",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 280,
@@ -4486,7 +5176,13 @@
       "twitter": "https://twitter.com/gadgetnews_ir"
     },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "RSS",
+        "url": "https://gadgetnews.net/feed/",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 281,
@@ -4501,7 +5197,10 @@
     "social": {
       "instagram": "https://instagram.com/zoomg",
       "telegram": "https://t.me/zoomg",
-      "youtube": "https://youtube.com/zoomg"
+      "youtube": "https://youtube.com/zoomg",
+      "twitter": "https://twitter.com/myzoomg",
+      "aparat": "https://aparat.com/zoomg",
+      "linkedin": "https://linkedin.com/company/zoomg"
     },
     "donate": null,
     "customLinks": []
@@ -4519,7 +5218,10 @@
     "social": {
       "instagram": "https://instagram.com/citna_ir",
       "telegram": "https://t.me/citna_ir",
-      "twitter": "https://twitter.com/citna_ir"
+      "twitter": "https://twitter.com/citna_ir",
+      "rubika": "https://rubika.ir/citnanewsagency",
+      "soroush": "https://splus.ir/citna",
+      "aparat": "https://aparat.com/citna"
     },
     "donate": null,
     "customLinks": []
@@ -4554,10 +5256,19 @@
     "recommended": false,
     "social": {
       "instagram": "https://instagram.com/nooshdaroo_web",
-      "youtube": "https://youtube.com/nooshdaroo"
+      "youtube": "https://youtube.com/nooshdaroo",
+      "telegram": "https://t.me/nooshdaroo_web",
+      "twitter": "https://twitter.com/nooshdaroo_web",
+      "linkedin": "https://linkedin.com/company/nooshdaroo-ir"
     },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "RSS",
+        "url": "https://nooshdaroo.ir/feed/",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 285,
@@ -4605,7 +5316,10 @@
     ],
     "recommended": false,
     "social": {
-      "instagram": "https://instagram.com/delinofood"
+      "instagram": "https://instagram.com/delinofood",
+      "telegram": "https://t.me/delinofood",
+      "twitter": "https://twitter.com/delinofood",
+      "linkedin": "https://linkedin.com/company/delino"
     },
     "donate": null,
     "customLinks": []
@@ -4640,7 +5354,8 @@
       "instagram": "https://instagram.com/snapp.ir",
       "twitter": "https://twitter.com/snapp_team",
       "telegram": "https://t.me/snapp_team",
-      "linkedin": "https://linkedin.com/company/snapp-team"
+      "linkedin": "https://linkedin.com/company/snapp-team",
+      "youtube": "https://youtube.com/@snapp_team"
     },
     "donate": null,
     "customLinks": []
@@ -4656,10 +5371,29 @@
     ],
     "recommended": false,
     "social": {
-      "instagram": "https://instagram.com/maxim_iran"
+      "instagram": "https://instagram.com/maxim_iran",
+      "telegram": "https://t.me/maxim_iran",
+      "twitter": "https://twitter.com/taximaxim_ir",
+      "aparat": "https://aparat.com/maximtaxiiran"
     },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "گوگل پلی",
+        "url": "https://play.google.com/store/apps/details?id=com.orderacar",
+        "icon": "app"
+      },
+      {
+        "title": "مایکت",
+        "url": "https://myket.ir/app/com.taxsee.taxsee",
+        "icon": "app"
+      },
+      {
+        "title": "کافه بازار",
+        "url": "https://cafebazaar.ir/app/com.taxsee.taxsee",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 291,
@@ -4674,10 +5408,18 @@
     "social": {
       "instagram": "https://instagram.com/alopeyk",
       "twitter": "https://twitter.com/alopeyk",
-      "linkedin": "https://linkedin.com/company/alopeyk"
+      "linkedin": "https://linkedin.com/company/alopeyk",
+      "telegram": "https://t.me/alopeyk",
+      "aparat": "https://aparat.com/alopeyk"
     },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "کافه بازار",
+        "url": "https://cafebazaar.ir/app/com.alopeyk.customer",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 292,
@@ -4710,7 +5452,23 @@
       "telegram": "https://t.me/emallsir"
     },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "گوگل پلی",
+        "url": "https://play.google.com/store/apps/details?id=ir.emalls.app",
+        "icon": "app"
+      },
+      {
+        "title": "کافه بازار",
+        "url": "https://cafebazaar.ir/app/ir.emalls.app",
+        "icon": "app"
+      },
+      {
+        "title": "مایکت",
+        "url": "https://myket.ir/app/ir.emalls.app",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 294,
@@ -4741,7 +5499,11 @@
     ],
     "recommended": false,
     "social": {
-      "instagram": "https://instagram.com/afraa.shop"
+      "instagram": "https://instagram.com/afraa.shop",
+      "telegram": "https://t.me/afraashopofficial",
+      "twitter": "https://twitter.com/afraa_shop",
+      "youtube": "https://youtube.com/@afraashop",
+      "linkedin": "https://linkedin.com/in/afraa-shop-1462562b9"
     },
     "donate": null,
     "customLinks": []
@@ -4757,7 +5519,8 @@
     ],
     "recommended": false,
     "social": {
-      "instagram": "https://instagram.com/malltinacom"
+      "instagram": "https://instagram.com/malltinacom",
+      "twitter": "https://twitter.com/malltina_com"
     },
     "donate": null,
     "customLinks": []
@@ -4790,10 +5553,20 @@
     "recommended": false,
     "social": {
       "instagram": "https://instagram.com/banimode",
-      "telegram": "https://t.me/banimode"
+      "telegram": "https://t.me/banimode",
+      "twitter": "https://twitter.com/banimodeir",
+      "youtube": "https://youtube.com/@uctzfqkkso0oy8zgefoh4ihw",
+      "aparat": "https://aparat.com/banimode",
+      "linkedin": "https://linkedin.com/company/banimode"
     },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "کافه بازار",
+        "url": "https://cafebazaar.ir/app/com.banimode.www.twa",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 299,
@@ -4804,7 +5577,6 @@
       53
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -4817,9 +5589,14 @@
       53
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "RSS",
+        "url": "https://taw-bio.ir/feed/all.xml",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 301,
@@ -4830,7 +5607,6 @@
       53
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -4844,10 +5620,28 @@
     ],
     "recommended": false,
     "social": {
-      "instagram": "https://instagram.com/eboo.ir"
+      "instagram": "https://instagram.com/eboo.ir",
+      "telegram": "https://t.me/eboogroup",
+      "twitter": "https://twitter.com/eboo_group"
     },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "مایکت",
+        "url": "https://myket.ir/app/eboo.free.ocr",
+        "icon": "app"
+      },
+      {
+        "title": "گوگل پلی",
+        "url": "https://play.google.com/store/apps/details?id=eboo.free.ocr",
+        "icon": "app"
+      },
+      {
+        "title": "کافه بازار",
+        "url": "https://cafebazaar.ir/app/eboo.free.ocr",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 303,
@@ -4858,7 +5652,6 @@
       53
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -4872,7 +5665,9 @@
     ],
     "recommended": false,
     "social": {
-      "instagram": "https://instagram.com/zaya_link"
+      "instagram": "https://instagram.com/zaya_link",
+      "telegram": "https://t.me/zaya_link",
+      "twitter": "https://twitter.com/zaya_link"
     },
     "donate": null,
     "customLinks": []
@@ -4901,7 +5696,10 @@
       53
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/rdesk_ir",
+      "linkedin": "https://linkedin.com/company/rdesk-ir"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -4914,9 +5712,21 @@
       53
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/thdorsan",
+      "instagram": "https://instagram.com/dorsandesk",
+      "eitaa": "https://eitaa.com/thdorsan",
+      "rubika": "https://rubika.ir/thdorsan",
+      "soroush": "https://splus.ir/dorsandesk"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "RSS",
+        "url": "https://dorsandesk.ir/feed/",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 308,
@@ -4927,7 +5737,6 @@
       53
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -4940,7 +5749,6 @@
       53
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -4953,7 +5761,6 @@
       53
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -4966,7 +5773,12 @@
       53
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/numberland_shop",
+      "instagram": "https://instagram.com/numberland_ir",
+      "twitter": "https://twitter.com/numberland_ir",
+      "eitaa": "https://eitaa.com/numberlandpv"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -4980,10 +5792,21 @@
     ],
     "recommended": false,
     "social": {
-      "instagram": "https://instagram.com/cafenet.man"
+      "instagram": "https://instagram.com/cafenet.man",
+      "telegram": "https://t.me/cafenetman",
+      "twitter": "https://twitter.com/soroshsmart",
+      "youtube": "https://youtube.com/@cafenetman",
+      "aparat": "https://aparat.com/hasansreal",
+      "linkedin": "https://linkedin.com/in/aynaz-pendari-9015a5302"
     },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "مایکت",
+        "url": "https://myket.ir/app/cafenet.man",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 313,
@@ -4996,7 +5819,8 @@
     "recommended": false,
     "social": {
       "instagram": "https://instagram.com/ninisite",
-      "telegram": "https://t.me/ninisite"
+      "telegram": "https://t.me/ninisite",
+      "linkedin": "https://linkedin.com/in/nini-site-aa1441144"
     },
     "donate": null,
     "customLinks": []
@@ -5010,7 +5834,6 @@
       19
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5023,7 +5846,6 @@
       19
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5036,7 +5858,6 @@
       19
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5050,7 +5871,6 @@
       19
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5064,7 +5884,6 @@
       19
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5078,7 +5897,10 @@
       19
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "rubika": "https://rubika.ir/irangit",
+      "github": "https://github.com/scorpian-my"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -5086,14 +5908,12 @@
     "id": 320,
     "name": "نئوبک",
     "mainLink": "https://neoback.ir",
-    "pinLink": true,
     "description": "فضای توسعه نئو؛ راهنمای استفاده از فضای کدنویسی نئو برای آماده‌سازی سریع محیط توسعه بدون دردسر نصب و تنظیمات.",
     "tags": [
       18,
       19
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5107,7 +5927,10 @@
       19
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/persianscript",
+      "twitter": "https://twitter.com/persianscript"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -5121,7 +5944,6 @@
       19
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5135,7 +5957,6 @@
       19
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5149,7 +5970,10 @@
       19
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "linkedin": "https://linkedin.com/in/alireza-esp",
+      "github": "https://github.com/alireza-esp"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -5162,7 +5986,6 @@
       53
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5175,7 +5998,6 @@
       53
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5188,7 +6010,6 @@
       53
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5201,7 +6022,6 @@
       53
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5214,7 +6034,9 @@
       49
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/transnet_bot"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -5227,7 +6049,6 @@
       39
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5240,7 +6061,6 @@
       40
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5253,7 +6073,6 @@
       40
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5266,7 +6085,6 @@
       40
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5279,7 +6097,11 @@
       40
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/bertina_official",
+      "twitter": "https://twitter.com/bertinaco",
+      "linkedin": "https://linkedin.com/company/bertina"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -5292,7 +6114,10 @@
       40
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/okian_ai",
+      "instagram": "https://instagram.com/okian.ai"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -5305,7 +6130,6 @@
       40
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5318,7 +6142,10 @@
       40
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/athenai_app",
+      "instagram": "https://instagram.com/nedaaibot"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -5331,7 +6158,10 @@
       40
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/hooshahelp",
+      "instagram": "https://instagram.com/hoosha_app"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -5345,9 +6175,17 @@
       3
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/niazroid_ir"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "RSS",
+        "url": "https://niazroid.ir/feed/",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 340,
@@ -5359,7 +6197,6 @@
       3
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5373,7 +6210,6 @@
       3
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5406,7 +6242,6 @@
       3
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5420,7 +6255,6 @@
       3
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5434,7 +6268,11 @@
       3
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "rubika": "https://rubika.ir/kilidecom",
+      "soroush": "https://splus.ir/kilidecom",
+      "aparat": "https://aparat.com/amirmahdihz"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -5448,7 +6286,6 @@
       3
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5462,7 +6299,6 @@
       3
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5476,7 +6312,6 @@
       3
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5490,9 +6325,14 @@
       26
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "RSS",
+        "url": "https://medpdf.ir/feed/",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 350,
@@ -5504,7 +6344,6 @@
       26
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5518,9 +6357,22 @@
       26
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/ravkadeh",
+      "instagram": "https://instagram.com/ravkadeh",
+      "twitter": "https://twitter.com/ravkadeh",
+      "youtube": "https://youtube.com/@ravkadeh",
+      "aparat": "https://aparat.com/ravkadeh",
+      "linkedin": "https://linkedin.com/company/ravkadeh"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "RSS",
+        "url": "https://www.ravkadeh.ir/feed/",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 352,
@@ -5532,9 +6384,25 @@
       26
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/shenoto",
+      "instagram": "https://instagram.com/shenoto",
+      "twitter": "https://twitter.com/shenotocast",
+      "youtube": "https://youtube.com/@ucq71lg2fwjteau_xtg6160g"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "کافه بازار",
+        "url": "https://cafebazaar.ir/app/com.shenoto.app",
+        "icon": "app"
+      },
+      {
+        "title": "گوگل پلی",
+        "url": "https://play.google.com/store/apps/details?id=com.shenoto.app",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 353,
@@ -5546,7 +6414,6 @@
       26
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5561,7 +6428,10 @@
     ],
     "recommended": false,
     "social": {
-      "instagram": "https://www.instagram.com/iranketab.ir"
+      "instagram": "https://www.instagram.com/iranketab.ir",
+      "telegram": "https://t.me/iranketab_ir",
+      "twitter": "https://twitter.com/iranketab",
+      "linkedin": "https://linkedin.com/company/iranketab"
     },
     "donate": null,
     "customLinks": []
@@ -5592,7 +6462,6 @@
       26
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5605,7 +6474,6 @@
       52
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5618,7 +6486,6 @@
       52
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5631,7 +6498,6 @@
       52
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5644,7 +6510,6 @@
       52
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5657,7 +6522,6 @@
       52
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5670,7 +6534,6 @@
       52
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5683,7 +6546,6 @@
       52
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5726,7 +6588,6 @@
       51
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5739,7 +6600,6 @@
       51
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5752,7 +6612,6 @@
       51
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5765,7 +6624,6 @@
       51
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5793,9 +6651,29 @@
       53
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/mojehamrah",
+      "instagram": "https://instagram.com/badesaba.app",
+      "linkedin": "https://linkedin.com/company/badesaba-app"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "کافه بازار",
+        "url": "https://cafebazaar.ir/app/com.mobiliha.badesaba",
+        "icon": "app"
+      },
+      {
+        "title": "مایکت",
+        "url": "https://myket.ir/app/com.mobiliha.badesaba",
+        "icon": "app"
+      },
+      {
+        "title": "گوگل پلی",
+        "url": "https://play.google.com/store/apps/details?id=com.mobiliha.badesaba.play",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 372,
@@ -5808,7 +6686,6 @@
       22
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5821,7 +6698,6 @@
       51
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5835,7 +6711,6 @@
       3
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5849,7 +6724,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5862,7 +6736,6 @@
       40
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5875,9 +6748,14 @@
       40
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "RSS",
+        "url": "https://hooshzy.ir/rss.xml",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 378,
@@ -5889,9 +6767,29 @@
       54
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/zigapai",
+      "instagram": "https://instagram.com/zigap.ir",
+      "twitter": "https://twitter.com/zigapir"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "کافه بازار",
+        "url": "https://cafebazaar.ir/app/com.smilinno.zigap",
+        "icon": "app"
+      },
+      {
+        "title": "مایکت",
+        "url": "https://myket.ir/app/com.smilinno.zigap",
+        "icon": "app"
+      },
+      {
+        "title": "RSS",
+        "url": "https://zigap.ir/feed/",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 379,
@@ -5904,7 +6802,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -5918,9 +6815,17 @@
       7
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/uptv.co"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "RSS",
+        "url": "https://www.uptvs.com/feed",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 381,
@@ -5932,7 +6837,9 @@
       50
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "eitaa": "https://eitaa.com/dr_zareii_siasatefetrat"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -5946,7 +6853,12 @@
       21
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/tapsi_cab",
+      "instagram": "https://instagram.com/tapsi_ir",
+      "twitter": "https://twitter.com/tapsi_ir",
+      "linkedin": "https://linkedin.com/company/tap30"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -5959,9 +6871,20 @@
       53
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/piping24",
+      "instagram": "https://instagram.com/piping24.ir",
+      "youtube": "https://youtube.com/@ucqsfm4fc6-btoxqdcwihzgw",
+      "aparat": "https://aparat.com/piping24"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "RSS",
+        "url": "https://piping24.com/?format=feed&type=rss",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 384,
@@ -5972,9 +6895,14 @@
       53
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "RSS",
+        "url": "https://www.ostadcar.ir/?format=feed&type=rss",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 385,
@@ -5985,9 +6913,21 @@
       60
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/mizito_official",
+      "instagram": "https://instagram.com/mizito_official",
+      "twitter": "https://twitter.com/mizito_official",
+      "aparat": "https://aparat.com/mizito_academy",
+      "linkedin": "https://linkedin.com/company/mizito"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "گوگل پلی",
+        "url": "https://play.google.com/store/apps/details?id=org.mizito",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 386,
@@ -5998,9 +6938,19 @@
       60
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/awatcloud",
+      "aparat": "https://aparat.com/awatcloud",
+      "linkedin": "https://linkedin.com/company/awatcloud"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "RSS",
+        "url": "https://www.awatcloud.com/feed/",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 387,
@@ -6011,9 +6961,21 @@
       60
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/skyroom.online",
+      "eitaa": "https://eitaa.com/skyroomonline",
+      "rubika": "https://rubika.ir/skyroomonline",
+      "soroush": "https://splus.ir/skyroomonline",
+      "linkedin": "https://linkedin.com/company/skyroom"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "RSS",
+        "url": "https://www.skyroom.online/feed/",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 388,
@@ -6024,7 +6986,6 @@
       60
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6037,7 +6998,11 @@
       60
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/raychat_io",
+      "twitter": "https://twitter.com/raychat_io",
+      "linkedin": "https://linkedin.com/company/raychat"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -6051,7 +7016,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6065,7 +7029,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6079,7 +7042,6 @@
       19
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6092,7 +7054,13 @@
       55
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/sharghdaily",
+      "instagram": "https://instagram.com/sharghdaily1",
+      "twitter": "https://twitter.com/sharghdaily",
+      "youtube": "https://youtube.com/@ucjengnzvswkywninmfdoieg",
+      "aparat": "https://aparat.com/sharghdaily1"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -6105,9 +7073,24 @@
       55
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/teletabnak",
+      "instagram": "https://instagram.com/tabnak_official",
+      "twitter": "https://twitter.com/teletabnak",
+      "youtube": "https://youtube.com/@toptalktube",
+      "eitaa": "https://eitaa.com/tabnak",
+      "rubika": "https://rubika.ir/tabnak",
+      "soroush": "https://splus.ir/teletabnak",
+      "aparat": "https://aparat.com/tabnak"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "RSS",
+        "url": "https://www.tabnak.ir/fa/rss/allnews",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 395,
@@ -6118,9 +7101,18 @@
       55
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/entekhab_ir",
+      "twitter": "https://twitter.com/entekhab_news"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "RSS",
+        "url": "https://www.entekhab.ir/fa/rss/allnews",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 396,
@@ -6131,9 +7123,20 @@
       55
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/eghtesadonline",
+      "instagram": "https://instagram.com/eghtesadonline_",
+      "twitter": "https://twitter.com/eghtesad_online",
+      "aparat": "https://aparat.com/eghtesadonline"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "RSS",
+        "url": "https://www.eghtesadonline.com/fa/updates/allnews",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 397,
@@ -6144,7 +7147,15 @@
       55
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/tasnimnews",
+      "instagram": "https://instagram.com/tasnimnews_fa",
+      "twitter": "https://twitter.com/tasnimnews_fa",
+      "eitaa": "https://eitaa.com/tasnimnews",
+      "rubika": "https://rubika.ir/tasnimnews",
+      "soroush": "https://splus.ir/tasnimnews",
+      "aparat": "https://aparat.com/tasnim"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -6157,7 +7168,11 @@
       55
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/fararunews",
+      "instagram": "https://instagram.com/fararu.official",
+      "twitter": "https://twitter.com/fararu_news"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -6170,7 +7185,12 @@
       57
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/joinchat",
+      "instagram": "https://instagram.com/footballiapp",
+      "youtube": "https://youtube.com/@footballiapp",
+      "aparat": "https://aparat.com/footballiapp"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -6184,9 +7204,20 @@
       55
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/irannewspaper",
+      "twitter": "https://twitter.com/irannewspaper",
+      "eitaa": "https://eitaa.com/irannewspaper",
+      "soroush": "https://splus.ir/irannewspaper"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "RSS",
+        "url": "https://inn.ir/news/rss",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 401,
@@ -6197,7 +7228,6 @@
       57
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6210,7 +7240,13 @@
       57
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/esteghlalfctelegram",
+      "instagram": "https://instagram.com/esteghlal.fc.official",
+      "twitter": "https://twitter.com/fcesteghlaliran",
+      "youtube": "https://youtube.com/@uc3kfdybquvmb68gjopogbka",
+      "rubika": "https://rubika.ir/esteghlal"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -6224,7 +7260,13 @@
       50
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/hamrah_e_aval",
+      "twitter": "https://twitter.com/www_mci_ir",
+      "rubika": "https://rubika.ir/www_mci_ir",
+      "aparat": "https://aparat.com/hamrahe",
+      "linkedin": "https://linkedin.com/company/mobile-communication-company-of-iran-mcci-"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -6238,7 +7280,12 @@
       50
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/irancell",
+      "rubika": "https://rubika.ir/irancell",
+      "aparat": "https://aparat.com/irancell",
+      "linkedin": "https://linkedin.com/company/mtnirancell"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -6252,7 +7299,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6266,7 +7312,12 @@
       50
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/shatel",
+      "instagram": "https://instagram.com/shatel_ir",
+      "twitter": "https://twitter.com/shatelgroup",
+      "linkedin": "https://linkedin.com/company/shatel"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -6280,7 +7331,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6294,7 +7344,13 @@
       50
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/hiweb",
+      "instagram": "https://instagram.com/hiweb.official",
+      "twitter": "https://twitter.com/hiweb_official",
+      "aparat": "https://aparat.com/hiweb",
+      "linkedin": "https://linkedin.com/company/hiweb"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -6308,7 +7364,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6322,7 +7377,12 @@
       50
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/mobinnet.official",
+      "twitter": "https://twitter.com/mobinnet",
+      "aparat": "https://aparat.com/mobinnet",
+      "linkedin": "https://linkedin.com/company/mobinnet"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -6336,7 +7396,11 @@
       50
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/zi.tel",
+      "twitter": "https://twitter.com/zi_tel",
+      "linkedin": "https://linkedin.com/company/ztel"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -6350,7 +7414,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6364,9 +7427,21 @@
       50
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/pishgaman_official",
+      "eitaa": "https://eitaa.com/pishgaman_official",
+      "rubika": "https://rubika.ir/pishgaman_official",
+      "aparat": "https://aparat.com/pishgaman_official",
+      "linkedin": "https://linkedin.com/in/pishgaman-tose-ertebatat-8495a9108"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "RSS",
+        "url": "https://pishgaman.net/feed/",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 414,
@@ -6378,7 +7453,13 @@
       50
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/sabanet",
+      "instagram": "https://instagram.com/sabanet_official",
+      "rubika": "https://rubika.ir/sabanetofficial",
+      "aparat": "https://aparat.com/sabanet_official",
+      "linkedin": "https://linkedin.com/company/nedagostarsaba"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -6392,7 +7473,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6406,7 +7486,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6420,7 +7499,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6434,7 +7512,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6442,14 +7519,12 @@
     "id": 419,
     "name": "بانک رفاه",
     "mainLink": "https://refah-bank.ir",
-    "pinLink": true,
     "description": "بانک رفاه، خدمات بانکی کارگران.",
     "tags": [
       58,
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6463,7 +7538,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6477,7 +7551,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6491,7 +7564,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6505,7 +7577,12 @@
       50
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/samanbank",
+      "rubika": "https://rubika.ir/samanbank",
+      "aparat": "https://aparat.com/samanbank",
+      "linkedin": "https://linkedin.com/company/samanbank"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -6519,7 +7596,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6533,7 +7609,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6547,7 +7622,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6561,7 +7635,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6575,7 +7648,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6589,7 +7661,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6603,7 +7674,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6617,7 +7687,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6631,7 +7700,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6645,7 +7713,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6659,7 +7726,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6673,7 +7739,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6687,7 +7752,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6701,7 +7765,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6715,7 +7778,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6729,7 +7791,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6743,7 +7804,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6757,7 +7817,6 @@
       21
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6772,7 +7831,6 @@
       8
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6787,7 +7845,6 @@
       8
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6802,7 +7859,6 @@
       8
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6817,7 +7873,6 @@
       8
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6832,7 +7887,6 @@
       8
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6846,7 +7900,13 @@
       7
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/beeptunes",
+      "instagram": "https://instagram.com/beeptunes",
+      "twitter": "https://twitter.com/beeptunes",
+      "youtube": "https://youtube.com/@ucalo7dc6leuiofqtvhpq1lq",
+      "linkedin": "https://linkedin.com/company/beeptunes"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -6860,7 +7920,6 @@
       7
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6874,7 +7933,6 @@
       7
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6888,7 +7946,6 @@
       53
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6902,7 +7959,6 @@
       53
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6916,7 +7972,6 @@
       58
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6930,7 +7985,6 @@
       58
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6944,7 +7998,6 @@
       53
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6958,7 +8011,6 @@
       53
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6972,7 +8024,6 @@
       53
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -6986,7 +8037,6 @@
       53
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7000,7 +8050,6 @@
       53
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7013,7 +8062,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7026,7 +8074,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7039,7 +8086,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7052,7 +8098,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7065,7 +8110,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7078,7 +8122,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7092,7 +8135,6 @@
       56
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7106,7 +8148,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7120,7 +8161,6 @@
       59
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7133,7 +8173,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7146,7 +8185,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7159,7 +8197,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7172,7 +8209,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7186,7 +8222,10 @@
       50
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "eitaa": "https://eitaa.com/maharattvto",
+      "aparat": "https://aparat.com/iran"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -7200,7 +8239,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7213,7 +8251,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7226,7 +8263,6 @@
       51
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7240,7 +8276,6 @@
       21
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7254,7 +8289,6 @@
       21
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7267,7 +8301,6 @@
       58
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7280,7 +8313,6 @@
       58
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7293,9 +8325,19 @@
       56
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "مایکت",
+        "url": "https://myket.ir/app/com.safarmarket.app",
+        "icon": "app"
+      },
+      {
+        "title": "کافه بازار",
+        "url": "https://cafebazaar.ir/app/com.safarmarket.app",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 481,
@@ -7306,9 +8348,25 @@
       56
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/patehagency",
+      "instagram": "https://instagram.com/patehcom",
+      "twitter": "https://twitter.com/patehcom",
+      "whatsapp": "https://wa.me/989100924242"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "مایکت",
+        "url": "https://myket.ir/app/com.pateh.app",
+        "icon": "app"
+      },
+      {
+        "title": "گوگل پلی",
+        "url": "https://play.google.com/store/apps/details?id=com.pateh.app",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 482,
@@ -7319,7 +8377,15 @@
       56
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/09901091355",
+      "instagram": "https://instagram.com/payasafar_travels",
+      "twitter": "https://twitter.com/payasafar",
+      "youtube": "https://youtube.com/@payasafar",
+      "aparat": "https://aparat.com/payasafar",
+      "whatsapp": "https://wa.me/09901091355",
+      "linkedin": "https://linkedin.com/in/paya-safar-771845312"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -7332,7 +8398,10 @@
       56
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/bookingirtravel",
+      "twitter": "https://twitter.com/bookingir"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -7345,7 +8414,14 @@
       56
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/jajiga",
+      "instagram": "https://instagram.com/jajiga.iran",
+      "twitter": "https://twitter.com/jajiga_iran",
+      "youtube": "https://youtube.com/@uct1lunyce3tgd7mnqshd9za",
+      "aparat": "https://aparat.com/jajiga",
+      "linkedin": "https://linkedin.com/company/jajiga"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -7358,9 +8434,25 @@
       4
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/beamooz",
+      "instagram": "https://instagram.com/b.amooz",
+      "twitter": "https://twitter.com/b_amooz",
+      "linkedin": "https://linkedin.com/company/b-amooz"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "کافه بازار",
+        "url": "https://cafebazaar.ir/app/com.bamooz.vocab.deutsch",
+        "icon": "app"
+      },
+      {
+        "title": "RSS",
+        "url": "https://b-amooz.com/feed/",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 486,
@@ -7371,7 +8463,13 @@
       4
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/eseminarir",
+      "instagram": "https://instagram.com/eseminarir",
+      "twitter": "https://twitter.com/eseminarir",
+      "aparat": "https://aparat.com/eseminar",
+      "linkedin": "https://linkedin.com/company/e-seminar"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -7384,7 +8482,6 @@
       4
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7397,7 +8494,6 @@
       4
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7411,9 +8507,31 @@
       14
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/joinchat",
+      "instagram": "https://instagram.com/mynetbarg",
+      "twitter": "https://twitter.com/netbarg",
+      "youtube": "https://youtube.com/@netbarg",
+      "linkedin": "https://linkedin.com/company/netbarg"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "مایکت",
+        "url": "https://myket.ir/app/com.IranModernBusinesses.Netbarg",
+        "icon": "app"
+      },
+      {
+        "title": "کافه بازار",
+        "url": "https://cafebazaar.ir/app/com.IranModernBusinesses.Netbarg",
+        "icon": "app"
+      },
+      {
+        "title": "گوگل پلی",
+        "url": "https://play.google.com/store/apps/details?id=com.IranModernBusinesses.Netbarg",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 490,
@@ -7425,7 +8543,11 @@
       14
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/takhfifan",
+      "twitter": "https://twitter.com/takhfifan",
+      "linkedin": "https://linkedin.com/company/takhfifan"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -7438,7 +8560,6 @@
       62
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7451,7 +8572,12 @@
       59
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/salamati24",
+      "instagram": "https://instagram.com/salamati24",
+      "twitter": "https://twitter.com/salamati24",
+      "linkedin": "https://linkedin.com/company/salamati24"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -7464,7 +8590,6 @@
       59
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7477,7 +8602,6 @@
       59
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7490,9 +8614,24 @@
       59
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/axon_phr",
+      "instagram": "https://instagram.com/axon.pro",
+      "linkedin": "https://linkedin.com/company/axon-me"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "مایکت",
+        "url": "https://myket.ir/app/me.axon.phr.twa",
+        "icon": "app"
+      },
+      {
+        "title": "کافه بازار",
+        "url": "https://cafebazaar.ir/app/me.axon.emr.twa",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 496,
@@ -7503,7 +8642,12 @@
       59
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/ravandarmanid",
+      "instagram": "https://instagram.com/ravandarmanofficial",
+      "twitter": "https://twitter.com/ravan_darman",
+      "linkedin": "https://linkedin.com/company/ravandarman"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -7516,9 +8660,26 @@
       59
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/pezeshket",
+      "instagram": "https://instagram.com/pezeshket",
+      "youtube": "https://youtube.com/@pezeshketapplication",
+      "linkedin": "https://linkedin.com/company/pezeshket-app",
+      "github": "https://github.com/js-cookie"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "کافه بازار",
+        "url": "https://cafebazaar.ir/app/com.pezeshket",
+        "icon": "app"
+      },
+      {
+        "title": "مایکت",
+        "url": "https://myket.ir/app/com.pezeshket",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 498,
@@ -7529,9 +8690,18 @@
       59
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/haal.official",
+      "linkedin": "https://linkedin.com/company/haalir"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "گوگل پلی",
+        "url": "https://play.google.com/store/apps/details?id=com.mashverat.app",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 499,
@@ -7542,7 +8712,6 @@
       59
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7556,7 +8725,6 @@
       11
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7570,7 +8738,6 @@
       11
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7584,7 +8751,6 @@
       11
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7598,9 +8764,23 @@
       11
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/modiseh",
+      "aparat": "https://aparat.com/modiseh"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "کافه بازار",
+        "url": "https://cafebazaar.ir/app/com.golestanec.modiseh.bazarapp",
+        "icon": "app"
+      },
+      {
+        "title": "مایکت",
+        "url": "https://myket.ir/app/com.golestanec.modiseh.bazarapp",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 504,
@@ -7612,7 +8792,11 @@
       11
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/esamofficial",
+      "instagram": "https://instagram.com/esam.ir",
+      "linkedin": "https://linkedin.com/company/esam-ir"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -7625,7 +8809,6 @@
       53
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7638,7 +8821,6 @@
       53
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7651,7 +8833,6 @@
       53
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7665,7 +8846,6 @@
       8
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7679,7 +8859,9 @@
       8
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/iranconcertofficial"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -7693,7 +8875,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7707,7 +8888,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7721,7 +8901,9 @@
       50
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/sharif_uni_of_technology"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -7735,7 +8917,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7749,7 +8930,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7763,7 +8943,11 @@
       50
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/motahari_student",
+      "eitaa": "https://eitaa.com/motahari_student",
+      "aparat": "https://aparat.com/motahari_uni"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -7777,7 +8961,11 @@
       50
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/atuniversity_ir",
+      "instagram": "https://instagram.com/atuniversity.ir",
+      "eitaa": "https://eitaa.com/atuniversity"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -7791,7 +8979,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7806,7 +8993,14 @@
       50
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/tumspr",
+      "instagram": "https://instagram.com/university.tums",
+      "youtube": "https://youtube.com/@tumsmedia",
+      "eitaa": "https://eitaa.com/tumsmedia",
+      "aparat": "https://aparat.com/embed",
+      "github": "https://github.com/i18next"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -7820,7 +9014,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7834,7 +9027,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7848,7 +9040,9 @@
       50
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "aparat": "https://aparat.com/university_isfahan"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -7862,7 +9056,12 @@
       50
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/shirazu.pr",
+      "eitaa": "https://eitaa.com/shirazu_pr",
+      "rubika": "https://rubika.ir/shirazu_pr",
+      "aparat": "https://aparat.com/shiraz"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -7876,7 +9075,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7890,7 +9088,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7904,7 +9101,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7918,7 +9114,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7932,7 +9127,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7946,7 +9140,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7959,7 +9152,6 @@
       58
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7973,7 +9165,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -7987,7 +9178,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -8001,7 +9191,6 @@
       50
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -8015,7 +9204,12 @@
       50
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/azkidotcom",
+      "twitter": "https://twitter.com/azkidotcom",
+      "aparat": "https://aparat.com/azkidotcom",
+      "linkedin": "https://linkedin.com/company/azki-com"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -8029,7 +9223,12 @@
       50
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/azkidotcom",
+      "twitter": "https://twitter.com/azkidotcom",
+      "aparat": "https://aparat.com/azkidotcom",
+      "linkedin": "https://linkedin.com/company/azki-com"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -8043,9 +9242,24 @@
       50
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/bimebazarcom",
+      "twitter": "https://twitter.com/bimebazar",
+      "linkedin": "https://linkedin.com/company/bimebazar"
+    },
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "کافه بازار",
+        "url": "https://cafebazaar.ir/app/com.bimebazar.bimebazar",
+        "icon": "app"
+      },
+      {
+        "title": "مایکت",
+        "url": "https://myket.ir/app/com.bimebazar.bimebazar",
+        "icon": "app"
+      }
+    ]
   },
   {
     "id": 536,
@@ -8056,7 +9270,13 @@
       58
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/bimehdotcom",
+      "twitter": "https://twitter.com/bimehdotcom",
+      "youtube": "https://youtube.com/@bimeh_dot_com",
+      "aparat": "https://aparat.com/bimehdatcom",
+      "linkedin": "https://linkedin.com/company/bimehdotcom"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -8069,7 +9289,11 @@
       40
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "instagram": "https://instagram.com/ivira.ai",
+      "aparat": "https://aparat.com/ivira",
+      "linkedin": "https://linkedin.com/company/ivira-ai"
+    },
     "donate": null,
     "customLinks": []
   },
@@ -8082,7 +9306,6 @@
       40
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -8095,7 +9318,6 @@
       40
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
     "customLinks": []
   },
@@ -8108,9 +9330,24 @@
       40
     ],
     "recommended": false,
-    "social": {},
     "donate": null,
-    "customLinks": []
+    "customLinks": [
+      {
+        "title": "کافه بازار",
+        "url": "https://cafebazaar.ir/app/ir.roboo.pwa",
+        "icon": "app"
+      },
+      {
+        "title": "مایکت",
+        "url": "https://myket.ir/app/ir.roboo.pwa",
+        "icon": "app"
+      },
+      {
+        "title": "RSS",
+        "url": "https://roboo.ir/feed/",
+        "icon": "rss"
+      }
+    ]
   },
   {
     "id": 541,
@@ -8121,7 +9358,252 @@
       40
     ],
     "recommended": false,
-    "social": {},
+    "social": {
+      "telegram": "https://t.me/yarai_ir",
+      "instagram": "https://instagram.com/yarai.ir",
+      "linkedin": "https://linkedin.com/company/yarai"
+    },
+    "donate": null,
+    "customLinks": [
+      {
+        "title": "مایکت",
+        "url": "https://myket.ir/app/ir.yarai.chat",
+        "icon": "app"
+      }
+    ]
+  },
+  {
+    "id": 542,
+    "name": "ایواگیم",
+    "mainLink": "https://evagame.ir/category/79/farsi-patch/",
+    "description": "آرشیو فارسی‌ساز بازی از تیم‌های مختلف — پنگار، پورمز، سینزیست‌ساب و نکسوس‌گیم. برای بازی‌های روز، سریع‌ترین راه پیدا کردن پچ رایگان است.",
+    "tags": [
+      42,
+      2,
+      1
+    ],
+    "recommended": true,
+    "donate": null,
+    "customLinks": []
+  },
+  {
+    "id": 543,
+    "name": "پارسیون",
+    "mainLink": "https://parsion.ir/",
+    "description": "پلتفرم فارسی‌ساز با آرشیو رایگان و نصب یک‌کلیکی. سرور داخلی با ترافیک نیم‌بها و یک مسیر جایگزین برای دسترسی از خارج.",
+    "tags": [
+      42,
+      2,
+      1
+    ],
+    "recommended": false,
+    "donate": null,
+    "customLinks": []
+  },
+  {
+    "id": 544,
+    "name": "پارسی گیم",
+    "mainLink": "https://par30games.net/edu/subtitle/",
+    "description": "یکی از قدیمی‌ترین مراجع زیرنویس فارسی بازی در ایران؛ زیرنویس‌های Days Gone، The Last of Us و Silent Hill 2 Remake کار خود تیم است.",
+    "tags": [
+      42,
+      2,
+      48
+    ],
+    "recommended": true,
+    "social": {
+      "telegram": "https://t.me/par30game"
+    },
+    "donate": null,
+    "customLinks": []
+  },
+  {
+    "id": 545,
+    "name": "پورمز",
+    "mainLink": "https://poormaz.com/category/persian-game-subtitles/",
+    "description": "مترجم پرکار زیرنویس فارسی برای کامپیوتر و کنسول؛ آرشیو رایگانش حدود ۵۱ عنوان است و هر زیرنویس راهنمای نصب جدا دارد.",
+    "tags": [
+      42,
+      2,
+      48,
+      44
+    ],
+    "recommended": true,
+    "social": {
+      "telegram": "https://t.me/poormaz"
+    },
+    "donate": null,
+    "customLinks": []
+  },
+  {
+    "id": 546,
+    "name": "دوآل‌ساب",
+    "mainLink": "https://dualsub.ir/",
+    "description": "تخصصی‌ترین مرجع فارسی‌ساز بازی‌های استراتژی و تاریخی: Hearts of Iron IV، Crusader Kings III، Victoria 3 و Total War. رایگان و با سرور داخلی.",
+    "tags": [
+      42,
+      2,
+      1
+    ],
+    "recommended": false,
+    "donate": null,
+    "customLinks": []
+  },
+  {
+    "id": 547,
+    "name": "فن‌ساب",
+    "mainLink": "https://fansub.ir/",
+    "description": "تیم داوطلبانه‌ای که فارسی‌ساز، پچ فارسی و ماد می‌سازد. بیشتر پروژه‌ها رایگان منتشر می‌شوند و بخشی برای تأمین هزینه‌ی تیم قیمت‌گذاری شده است.",
+    "tags": [
+      42,
+      2,
+      1
+    ],
+    "recommended": false,
+    "donate": null,
+    "customLinks": []
+  },
+  {
+    "id": 548,
+    "name": "پنگار",
+    "mainLink": "https://pnegar.ir/",
+    "description": "فارسی‌ساز بازی‌های داستانی و ایندی برای کامپیوتر و اندروید، همراه با عکس و ویدیوی پیش‌نمایش هر پچ تا پیش از دانلود کیفیت ترجمه را ببینی.",
+    "tags": [
+      42,
+      2,
+      1,
+      22
+    ],
+    "recommended": true,
+    "social": {
+      "telegram": "https://t.me/pnegar_ir"
+    },
+    "donate": null,
+    "customLinks": []
+  },
+  {
+    "id": 549,
+    "name": "گیم ساب",
+    "mainLink": "https://gamesub.net/",
+    "description": "قدیمی‌ترین و بزرگ‌ترین آرشیو فارسی‌ساز ایران با حدود ۱۲۷ محصول برای کامپیوتر و پلی‌استیشن. بعضی فارسی‌سازها کامل رایگان‌اند و بقیه قیمت دارند.",
+    "tags": [
+      42,
+      2,
+      11,
+      44
+    ],
+    "recommended": true,
+    "donate": null,
+    "customLinks": []
+  },
+  {
+    "id": 550,
+    "name": "فارسی‌ساز",
+    "mainLink": "https://farsisaz.com/",
+    "description": "فروشگاه فارسی‌ساز با تمرکز روی بازی‌های داستانی و کنسول PS4 و PS5؛ از ۱۳۹۹ فعال است و سایتش فقط با IP ایران باز می‌شود.",
+    "tags": [
+      42,
+      2,
+      11,
+      44
+    ],
+    "recommended": false,
+    "social": {
+      "telegram": "https://t.me/farsisazcom"
+    },
+    "donate": null,
+    "customLinks": []
+  },
+  {
+    "id": 551,
+    "name": "فارس‌گیمینگ",
+    "mainLink": "https://farsgaming.com/",
+    "description": "لانچر اختصاصی که فارسی‌ساز و ترینر را خودکار دانلود و نصب می‌کند. در بازی‌های دارای آنتی‌چیت، نصب این‌جور ابزارها می‌تواند به بن دائمی منجر شود.",
+    "tags": [
+      42,
+      2,
+      11,
+      43
+    ],
+    "recommended": false,
+    "donate": null,
+    "customLinks": []
+  },
+  {
+    "id": 552,
+    "name": "بلو دراگون",
+    "mainLink": "https://blue-dragon.ir/",
+    "description": "فروشگاه و هاب نصب و آپدیت پچ، با ادعای سازگاری با نسخه‌های رسمی Steam و Epic و لایسنس دائمی.",
+    "tags": [
+      42,
+      2,
+      11
+    ],
+    "recommended": false,
+    "donate": null,
+    "customLinks": []
+  },
+  {
+    "id": 553,
+    "name": "الای‌مدیا",
+    "mainLink": "https://elaymedia.ir/",
+    "description": "مرجع فارسی‌ساز و زیرنویس با لینک مستقیم؛ هم پچ کامل دارد و هم زیرنویس تنها. رمز فایل‌هایش معمولاً نام دامنه‌ی خود سایت است.",
+    "tags": [
+      42,
+      2,
+      11
+    ],
+    "recommended": false,
+    "social": {
+      "telegram": "https://t.me/elaymediair"
+    },
+    "donate": null,
+    "customLinks": []
+  },
+  {
+    "id": 554,
+    "name": "فارسی گیم باز",
+    "mainLink": "https://farsizitbaz.ir/",
+    "description": "فروشگاه فارسی‌سازهای اختصاصی؛ بخشی رایگان و بخشی قیمت‌دار. بعضی عنوان‌ها را فقط همین‌جا پیدا می‌کنی چون بازنشر کار تیم‌های دیگر نیست.",
+    "tags": [
+      42,
+      2,
+      11
+    ],
+    "recommended": false,
+    "social": {
+      "telegram": "https://t.me/farsigamebaz"
+    },
+    "donate": null,
+    "customLinks": []
+  },
+  {
+    "id": 555,
+    "name": "زیرآوا",
+    "mainLink": "https://zirava.app/",
+    "description": "زیرنویس زنده‌ی فارسی روی تصویر بازی، آفلاین و رایگان، بدون حساب کاربری. برای بازی‌های قدیمی یا ایندی که هیچ فارسی‌سازی ندارند.",
+    "tags": [
+      42,
+      2,
+      7,
+      40
+    ],
+    "recommended": false,
+    "donate": null,
+    "customLinks": []
+  },
+  {
+    "id": 556,
+    "name": "پارسینما",
+    "mainLink": "https://parsinama.ir/",
+    "description": "مترجم زنده‌ی صفحه‌نمایش با هوش مصنوعی که دیالوگ بازی یا زیرنویس ویدیو را فارسی می‌کند؛ سی روز اول رایگان و بعد اشتراکی.",
+    "tags": [
+      42,
+      2,
+      7,
+      40
+    ],
+    "recommended": false,
     "donate": null,
     "customLinks": []
   }
