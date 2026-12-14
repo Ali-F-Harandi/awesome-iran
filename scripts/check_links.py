@@ -449,6 +449,9 @@ def main(argv: Iterable[str] | None = None) -> int:
     history = read_json(REDIRECTS_PATH, [])
     if not isinstance(history, list):
         history = []
+    # Whatever is already on disk must survive this run: the set is compared
+    # again right before the write and the run aborts instead of losing rows.
+    previous = {(h.get("siteId"), h.get("newUrl")) for h in history}
     known = {(h.get("siteId"), h.get("newUrl")) for h in history}
     chains = {p.site_id: p.chain for p in results}
     for record in changes:
@@ -484,6 +487,11 @@ def main(argv: Iterable[str] | None = None) -> int:
         for record in changes:
             by_id[record["siteId"]]["mainLink"] = record["newUrl"]
         sites_written = write_json(SITES_PATH, sites) if changes else False
+        missing = previous - {(h.get("siteId"), h.get("newUrl")) for h in history}
+        if missing:
+            raise SystemExit(
+                f"refusing to write: {len(missing)} redirect-history rows would be lost"
+            )
         redirects_written = write_json(REDIRECTS_PATH, history)
         # health.json is a snapshot of the whole catalogue: a partial run
         # (--only) must never shrink it to a handful of entries.

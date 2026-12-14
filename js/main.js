@@ -178,6 +178,60 @@
     }
 
     // ──────────────────────────────────
+    // Redirect history (append-only, written by the nightly link check)
+    // ──────────────────────────────────
+    // data/redirects.json is append-only: the check script never removes an
+    // entry, so every old address of a site stays reachable from the UI.
+    const REDIRECT_KIND_LABELS = {
+        cross_domain_move: 'تغییر دامنه',
+        www_normalized: 'یکسان‌سازی www',
+        canonical: 'آدرس کانونیکال',
+        path_move: 'تغییر مسیر'
+    };
+    let redirectHistory = new Map();
+
+    async function loadRedirectsData() {
+        try {
+            const res = await fetch('data/redirects.json', { cache: 'no-cache' });
+            if (!res.ok) return;
+            const list = await res.json();
+            if (!Array.isArray(list)) return;
+            const grouped = new Map();
+            list.forEach(entry => {
+                const id = Number(entry && entry.siteId);
+                if (!Number.isFinite(id) || !entry.oldUrl) return;
+                if (!grouped.has(id)) grouped.set(id, []);
+                grouped.get(id).push(entry);
+            });
+            grouped.forEach(entries => entries.sort(
+                (a, b) => String(a.detectedAt || '').localeCompare(String(b.detectedAt || ''))
+            ));
+            redirectHistory = grouped;
+        } catch (e) {
+            // redirects.json is optional: without it no history button appears
+        }
+    }
+
+    function getHistoryEntries(siteId) {
+        return redirectHistory.get(siteId) || [];
+    }
+
+    function formatFaDate(value) {
+        if (!value) return 'بدون تاریخ';
+        const date = new Date(value);
+        if (Number.isNaN(date.getTime())) return String(value).slice(0, 10);
+        try {
+            return date.toLocaleDateString('fa-IR', {
+                year: 'numeric',
+                month: 'long',
+                day: 'numeric'
+            });
+        } catch (e) {
+            return String(value).slice(0, 10);
+        }
+    }
+
+    // ──────────────────────────────────
     // Load Data
     // ──────────────────────────────────
     async function loadSitesData() {
@@ -200,7 +254,7 @@
             const response = await fetch('data/sites.json');
             if (!response.ok) throw new Error('خطا در بارگذاری داده‌ها');
             sitesData = await response.json();
-            await loadHealthData();
+            await Promise.all([loadHealthData(), loadRedirectsData()]);
             loadMetaData();
             init();
         } catch (error) {
@@ -720,13 +774,19 @@
             }
 
             const statusBadge = getStatusBadge(site.id);
+            const historyEntries = getHistoryEntries(site.id);
 
             const card = document.createElement('div');
-            card.className = `site-card visible${isExpanded ? ' expanded' : ''}${isRec ? ' recommended' : ''}${statusBadge ? ' site-down' : ''}`;
+            card.className = `site-card visible${isExpanded ? ' expanded' : ''}${isRec ? ' recommended' : ''}${statusBadge ? ' site-down' : ''}${historyEntries.length ? ' has-history' : ''}`;
             card.setAttribute('data-id', site.id);
             card.style.animationDelay = `${Math.min(index * 0.04, 1.2)}s`;
 
             const recBadge = isRec ? '<span class="recommended-badge">\u2605 پیشنهادی</span>' : '';
+            const historyBadge = historyEntries.length
+                ? `<button class="history-btn" data-history-id="${site.id}" title="نمایش آدرس‌های قبلی این سایت">` +
+                  `<i class="fa-solid fa-clock-rotate-left"></i> تاریخچه لینک‌ها` +
+                  `<span class="history-count">${historyEntries.length}</span></button>`
+                : '';
 
             const socialBadgesHtml = getSocialBadges(site.social);
 
@@ -796,7 +856,7 @@
                         </button>
                         <div class="card-info">
                             <div class="card-name">${escapeHtml(site.name)}</div>
-                            <div class="card-tags-row">${statusBadge}${recBadge}${tagsMiniHtml}</div>
+                            <div class="card-tags-row">${statusBadge}${recBadge}${historyBadge}${tagsMiniHtml}</div>
                         </div>
                         <div class="card-actions">
                             <a href="${escapeHtml(goLink)}"
@@ -866,6 +926,14 @@
                 e.stopPropagation();
                 const siteId = parseInt(this.getAttribute('data-bookmark-id'));
                 toggleBookmark(siteId);
+            });
+        });
+
+        // Redirect history button handlers
+        sitesGrid.querySelectorAll('.history-btn').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                e.stopPropagation();
+                openHistoryModal(parseInt(this.getAttribute('data-history-id'), 10));
             });
         });
 
@@ -1047,6 +1115,102 @@
             }
         }
     });
+
+    // ──────────────────────────────────
+    // Link history modal
+    // ──────────────────────────────────
+    let historyModal = null;
+
+    function ensureHistoryModal() {
+        if (historyModal) return historyModal;
+
+        const wrap = document.createElement('div');
+        wrap.className = 'history-modal';
+        wrap.setAttribute('role', 'dialog');
+        wrap.setAttribute('aria-modal', 'true');
+        wrap.setAttribute('aria-labelledby', 'historyTitle');
+        wrap.innerHTML = `
+            <div class="history-backdrop" data-history-close></div>
+            <div class="history-dialog">
+                <div class="history-head">
+                    <h2 class="history-title" id="historyTitle"></h2>
+                    <button class="history-close" data-history-close title="بستن (Esc)" aria-label="بستن">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+                <p class="history-sub"></p>
+                <div class="history-list"></div>
+                <p class="history-note">
+                    <i class="fa-solid fa-lock"></i>
+                    <span class="history-note-text">
+                        این تاریخچه فقط افزودنی است: هیچ آدرس قبلی پاک نمی‌شود و همه در
+                        <code>data/redirects.json</code> نگه‌داری می‌شوند.
+                    </span>
+                </p>
+            </div>
+        `;
+        document.body.appendChild(wrap);
+
+        wrap.addEventListener('click', function(e) {
+            if (e.target.closest('[data-history-close]')) closeHistoryModal();
+        });
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && wrap.classList.contains('open')) closeHistoryModal();
+        });
+
+        historyModal = wrap;
+        return wrap;
+    }
+
+    function openHistoryModal(siteId) {
+        const site = sitesData.find(s => s.id === siteId);
+        const entries = getHistoryEntries(siteId);
+        if (!site || !entries.length) return;
+
+        const wrap = ensureHistoryModal();
+
+        // Newest first, so the most recent move is the first thing shown.
+        const rows = entries.slice().reverse().map(entry => {
+            const kind = REDIRECT_KIND_LABELS[entry.kind] || 'تغییر آدرس';
+            const chain = Array.isArray(entry.chain) ? entry.chain : [];
+            const chainTitle = chain.length > 2
+                ? `مسیر کامل: ${chain.join('  ←  ')}`
+                : 'آدرس قبلی این سایت';
+            return `
+                <div class="history-row">
+                    <div class="history-row-top">
+                        <span class="history-date"><i class="fa-regular fa-calendar"></i> ${escapeHtml(formatFaDate(entry.detectedAt))}</span>
+                        <span class="history-kind">${escapeHtml(kind)}</span>
+                    </div>
+                    <div class="history-links">
+                        <span class="history-link-label">آدرس قبلی</span>
+                        <a class="history-url old" href="${escapeHtml(entry.oldUrl)}"
+                           target="_blank" rel="noopener noreferrer"
+                           title="${escapeHtml(chainTitle)}">${escapeHtml(entry.oldUrl)}</a>
+                        <span class="history-link-label">آدرس جدید</span>
+                        <a class="history-url new" href="${escapeHtml(entry.newUrl)}"
+                           target="_blank" rel="noopener noreferrer">${escapeHtml(entry.newUrl)}</a>
+                    </div>
+                </div>
+            `;
+        }).join('');
+
+        wrap.querySelector('.history-title').textContent = `تاریخچه لینک‌ها — ${site.name}`;
+        wrap.querySelector('.history-sub').innerHTML =
+            `آدرس فعلی در دایرکتوری: <span class="history-current" dir="ltr">${escapeHtml(site.mainLink)}</span>`;
+        wrap.querySelector('.history-list').innerHTML = rows;
+        wrap.classList.add('open');
+        document.body.classList.add('history-open');
+
+        const closeBtn = wrap.querySelector('.history-close');
+        if (closeBtn) closeBtn.focus();
+    }
+
+    function closeHistoryModal() {
+        if (!historyModal) return;
+        historyModal.classList.remove('open');
+        document.body.classList.remove('history-open');
+    }
 
     // ──────────────────────────────────
     // Initial Render
