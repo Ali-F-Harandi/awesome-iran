@@ -1,0 +1,91 @@
+name: Link health check
+
+# Checks every site in data/sites.json once a day:
+#   - follows redirects and rewrites mainLink when a site moved to a new domain
+#   - appends the old URL to data/redirects.json (append-only history)
+#   - writes a current health snapshot to data/health.json
+#   - commits the result, which then redeploys Pages via workflow_run
+
+on:
+  schedule:
+    # 02:17 UTC = 05:47 Tehran. Off the hour: GitHub queues busy crons late.
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+    inputs:
+      policy:
+        description: "سیاست بازنویسی لینک‌ها"
+        required: true
+        default: strict
+        type: choice
+        options:
+          - strict
+          - canonical
+          - all
+      dry_run:
+        description: "فقط گزارش، بدون کامیت"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: link-health
+  cancel-in-progress: false
+
+jobs:
+  check:
+    name: Probe, repair, commit
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Probe every site
+        id: probe
+        env:
+          PYTHONIOENCODING: utf-8
+          CHECK_WORKERS: "32"
+          LINK_POLICY: ${{ inputs.policy || 'strict' }}
+        run: |
+          python scripts/check_links.py \
+            --apply \
+            --policy "${LINK_POLICY}" \
+            --json-out "${RUNNER_TEMP}/link-report.json"
+
+      - name: Commit the result
+        if: github.event_name == 'schedule' || inputs.dry_run != true
+        env:
+          CHANGES: ${{ steps.probe.outputs.changes }}
+          FILES: ${{ steps.probe.outputs.files }}
+        run: |
+          set -euo pipefail
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add -- data
+
+          if git diff --cached --quiet; then
+            echo "هیچ تغییری لازم نبود." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+
+          git commit -m "chore(links): ${CHANGES} لینک به‌روز شد — ${FILES}"
+          git push || { git pull --rebase --autostash origin main && git push; }
+
+      - name: Upload the detailed report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: link-report
+          path: ${{ runner.temp }}/link-report.json
+          if-no-files-found: ignore
+          retention-days: 14

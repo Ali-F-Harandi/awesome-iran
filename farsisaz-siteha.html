@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سایت‌های فارسی‌ساز و زیرنویس فارسی بازی + کانال‌های تلگرام</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f5f0; --card:#fff; --line:#e9e3d6; --line-soft:#f0ece2;
+  --ink:#14171e; --ink2:#3a4256; --muted:#7c7a72;
+  --primary:#2f6f5e; --rust:#c97b3f;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:'Vazirmatn','Segoe UI',Tahoma,sans-serif;
+  font-size:15px; line-height:1.75;
+  background-image:
+    radial-gradient(620px 320px at 100% 0%, rgba(47,111,94,.05), transparent 70%),
+    radial-gradient(520px 300px at 0% 100%, rgba(201,123,63,.05), transparent 70%);
+  background-repeat:no-repeat;
+}
+.wrap{max-width:62rem;margin:0 auto;padding:2.4rem 1.15rem 4rem}
+@media(min-width:768px){.wrap{padding:3.4rem 2rem 5rem}}
+
+.kicker{font-size:.72rem;letter-spacing:.12em;color:var(--primary);font-weight:600;margin:0 0 .7rem}
+h1{font-size:clamp(1.5rem,4.2vw,2.25rem);line-height:1.3;margin:0 0 .7rem;font-weight:800;letter-spacing:-.01em}
+.lede{color:var(--ink2);max-width:48rem;margin:0;font-size:.95rem}
+.lede b{color:var(--ink);font-weight:600}
+
+/* legend */
+.legend{display:grid;gap:.65rem;margin:1.7rem 0 0;grid-template-columns:1fr}
+@media(min-width:740px){.legend{grid-template-columns:1fr 1fr}}
+.legend div{
+  display:flex;gap:.55rem;align-items:flex-start;background:var(--card);
+  border:1px solid var(--line);border-radius:14px;padding:.75rem .9rem;
+  box-shadow:0 2px 8px rgba(0,0,0,.03)
+}
+.legend svg{flex:0 0 18px;margin-top:.2rem}
+.legend span{font-size:.8rem;color:var(--ink2)}
+.legend strong{display:block;color:var(--ink);font-size:.86rem;margin-bottom:.1rem}
+.l1 svg{color:var(--primary)} .l2 svg{color:var(--rust)} .l3 svg{color:#3a4256} .l4 svg{color:#2f6f9e}
+
+/* quick pick */
+.pick{
+  margin:1.6rem 0 0;padding:1rem 1.15rem;border-radius:14px;
+  background:rgba(47,111,94,.06);border:1px solid rgba(47,111,94,.18)
+}
+.pick h2{font-size:.9rem;margin:0 0 .55rem;color:#215445}
+.pick ul{margin:0;padding-inline-start:1.05rem}
+.pick li{font-size:.85rem;color:var(--ink2);margin-bottom:.28rem}
+.pick b{color:var(--ink)}
+
+/* matrix */
+h2{font-size:1.05rem;margin:0 0 .3rem;font-weight:700;letter-spacing:-.01em}
+.h2sub{color:var(--muted);font-size:.78rem;margin:0 0 .85rem}
+section.block{margin-top:2.7rem}
+.matrix{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.03)}
+table{width:100%;border-collapse:collapse;font-size:.82rem}
+thead th{
+  text-align:right;font-weight:600;font-size:.7rem;color:var(--muted);
+  padding:.6rem .7rem;background:#fbf9f4;border-bottom:1px solid var(--line);white-space:nowrap
+}
+tbody td{padding:.55rem .7rem;border-bottom:1px solid var(--line-soft);vertical-align:middle}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#fbf9f4}
+td.name{font-weight:600;white-space:nowrap}
+td.name a{color:var(--ink);text-decoration:none}
+td.name a:hover{color:var(--primary)}
+td.c{text-align:center;font-size:.95rem}
+.yes{color:#256b57;font-weight:700}
+.mid{color:#96703f;font-weight:700}
+.no{color:#c3bdb0;font-weight:700}
+td.cost{color:var(--ink2);font-size:.76rem;white-space:nowrap}
+.newtag{font-size:.6rem;color:#256b57;background:rgba(47,111,94,.1);border-radius:5px;padding:.02rem .28rem;margin-inline-start:.3rem;vertical-align:middle;font-weight:500}
+
+/* toolbar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.4rem;margin:1.5rem 0 0;align-items:center}
+.toolbar input{
+  flex:1 1 11rem;min-width:9rem;font-family:inherit;font-size:.84rem;
+  padding:.48rem .75rem;border:1px solid var(--line);border-radius:10px;
+  background:var(--card);color:var(--ink);outline:none
+}
+.toolbar input:focus{border-color:var(--primary);box-shadow:0 0 0 3px rgba(47,111,94,.1)}
+.fbtn{
+  font-family:inherit;font-size:.76rem;font-weight:500;cursor:pointer;
+  padding:.4rem .7rem;border-radius:9px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink2);transition:all .15s
+}
+.fbtn:hover{border-color:var(--primary);color:var(--primary)}
+.fbtn.on{background:var(--primary);color:#fff;border-color:var(--primary)}
+
+/* site rows */
+.group{margin-top:2.2rem}
+.ghead{display:flex;align-items:baseline;gap:.55rem;flex-wrap:wrap;margin-bottom:.15rem}
+.ghead h3{font-size:.98rem;margin:0;font-weight:700}
+.ghead .note{font-size:.75rem;color:var(--muted)}
+.sites{border-top:1px solid var(--line);margin-top:.5rem}
+.site{padding:1.05rem .85rem;margin:0 -.85rem;border-bottom:1px solid var(--line-soft);transition:background .15s}
+.site:hover{background:rgba(255,255,255,.75)}
+.site:last-child{border-bottom:0}
+.srow{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.idx{
+  font-family:'JetBrains Mono',monospace;font-size:.68rem;color:var(--muted);
+  border:1px solid var(--line);border-radius:7px;width:1.55rem;height:1.55rem;
+  display:inline-flex;align-items:center;justify-content:center;flex:0 0 1.55rem;background:#fbf9f4
+}
+.sname{font-weight:700;font-size:.96rem}
+.sname a{color:var(--ink);text-decoration:none}
+.sname a:hover{color:var(--primary)}
+.chip{
+  font-size:.66rem;padding:.1rem .42rem;border-radius:999px;
+  border:1px solid var(--line);color:var(--ink2);background:#fbf9f4;white-space:nowrap
+}
+.chip.free{color:#256b57;border-color:rgba(47,111,94,.3);background:rgba(47,111,94,.06)}
+.chip.paid{color:#8d5a2b;border-color:rgba(201,123,63,.3);background:rgba(201,123,63,.06)}
+.chip.hub{color:#3a4256;border-color:#d9d3c5;background:#f4f1e9}
+.chip.warn{color:#8a3b2a;border-color:rgba(190,80,60,.3);background:rgba(190,80,60,.05)}
+.chip.mem{color:#2f6f9e;border-color:rgba(47,111,158,.25);background:rgba(47,111,158,.06);font-family:'JetBrains Mono',monospace;font-size:.64rem}
+.desc{margin:.45rem 0 0;font-size:.86rem;color:var(--ink2);max-width:48rem}
+.desc em{font-style:normal;color:var(--ink);font-weight:600}
+.go{
+  display:inline-block;margin-top:.45rem;font-size:.76rem;color:var(--primary);
+  text-decoration:none;border-bottom:1px solid rgba(47,111,94,.35);
+  direction:ltr;unicode-bidi:isolate
+}
+.go:hover{color:#215445;border-bottom-color:#215445}
+.golinks{display:flex;flex-wrap:wrap;gap:.15rem 1.15rem;margin-top:.45rem}
+.golinks .go{margin-top:0}
+.hidden{display:none}
+
+/* steps */
+.steps{list-style:none;padding:0;margin:1rem 0 0;position:relative}
+.steps::before{content:"";position:absolute;right:7px;top:6px;bottom:6px;width:2px;background:rgba(47,111,94,.3)}
+.steps li{position:relative;padding:0 1.9rem .95rem 0}
+.steps li::before{
+  content:"";position:absolute;right:1px;top:6px;width:13px;height:13px;border-radius:50%;
+  background:var(--card);border:2px solid var(--primary)
+}
+.steps strong{display:block;font-size:.88rem;margin-bottom:.1rem}
+.steps p{margin:0;font-size:.83rem;color:var(--ink2)}
+
+.note-block{margin-top:2.4rem;padding:1rem 1.15rem;border-radius:14px;background:var(--card);border:1px solid rgba(201,123,63,.3)}
+.note-block h2{font-size:.92rem;color:#8a5320;margin-bottom:.5rem}
+.note-block ul{margin:0;padding-inline-start:1.05rem}
+.note-block li{font-size:.85rem;color:var(--ink2);margin-bottom:.35rem}
+.note-block li b{color:var(--ink)}
+
+footer{margin-top:2.6rem;padding-top:1.1rem;border-top:1px solid var(--line);font-size:.74rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <p class="kicker">بازی · فارسی‌سازی، زیرنویس و کانال‌ها</p>
+  <h1>سایت‌های فارسی‌ساز و زیرنویس فارسی بازی</h1>
+  <p class="lede">
+    بازی‌هایی که فارسی نمی‌شوند، با یک «پچ» فارسی می‌شوند. این فهرست سایت‌هایی است که این پچ‌ها را می‌سازند یا پخش می‌کنند —
+    از آرشیوهای رایگان تا فروشگاه‌های پولی، دو ابزاری که بدون پچ هم زیرنویس فارسی روی بازی می‌گذارند،
+    و در آخر <b>کانال‌های تلگرام</b> که معمولاً از سایت‌ها سریع‌تر منتشر می‌کنند.
+  </p>
+
+  <div class="legend">
+    <div class="l1">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg>
+      <span><strong>پچ فارسی‌ساز</strong>متن منوها و دیالوگ‌ها را داخل فایل‌های بازی عوض می‌کند.</span>
+    </div>
+    <div class="l2">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v14H3z"/><path d="M7 19v-2M12 19v-2M17 19v-2"/></svg>
+      <span><strong>فروشگاه</strong>همان پچ، ولی پولی و معمولاً با پشتیبانی و آپدیت.</span>
+    </div>
+    <div class="l3">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18"/></svg>
+      <span><strong>لایه‌ی زنده</strong>بدون دست‌زدن به بازی، زیرنویس را روی تصویر می‌گذارد.</span>
+    </div>
+    <div class="l4">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 4 3 11l6 2.2L11.4 20 21 4z"/></svg>
+      <span><strong>کانال تلگرام</strong>فایل یا لینک پچ را همان‌جا می‌گذارد؛ معمولاً بی‌واسطه و رایگان‌تر.</span>
+    </div>
+  </div>
+
+  <div class="pick">
+    <h2>اگر وقت نداری، این پنج خط را بخوان</h2>
+    <ul>
+      <li><b>رایگان و سریع:</b> ایواگیم، پارسیون، پارسی گیم و پنگار بهترین آرشیو رایگان را دارند.</li>
+      <li><b>بازی بزرگ و کنسول (PS4/PS5):</b> گیم ساب و فارسی‌ساز — پولی، ولی تنوع و سرعت انتشارشان از همه بیشتر است.</li>
+      <li><b>بازی استراتژی (HOI4، CK3، Victoria، Total War):</b> دوآل‌ساب، تخصصی و رایگان.</li>
+      <li><b>فارسی‌ساز وجود نداشت:</b> زیرآوا را نصب کن؛ آفلاین و رایگان زیرنویس زنده روی بازی می‌گذارد.</li>
+      <li><b>تازه‌ترین پچ‌های رایگان:</b> کانال‌های تلگرام بخش آخر — به‌خصوص FarsiBaz و «فارسی ساز رایگان pc» که فایل را مستقیم می‌گذارند.</li>
+    </ul>
+  </div>
+
+  <section class="block">
+    <h2>یک نگاه: کدام سایت چه دارد</h2>
+    <p class="h2sub">✓ دارد · ≈ محدود یا فقط بعضی بازی‌ها · — ندارد</p>
+    <div class="matrix">
+      <table>
+        <thead>
+          <tr>
+            <th>سایت</th>
+            <th style="text-align:center">رایگان</th>
+            <th style="text-align:center">کنسول</th>
+            <th style="text-align:center">نصب خودکار</th>
+            <th>حجم آرشیو</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td class="name"><a href="https://gamesub.net/" target="_blank" rel="noopener">GameSub</a></td><td class="c yes">✓</td><td class="c yes">✓</td><td class="c no">—</td><td class="cost">بزرگ‌ترین (~۱۲۷)</td></tr>
+          <tr><td class="name"><a href="https://farsisaz.com/" target="_blank" rel="noopener">FarsiSaz</a></td><td class="c mid">≈</td><td class="c yes">✓</td><td class="c no">—</td><td class="cost">بزرگ</td></tr>
+          <tr><td class="name"><a href="https://fansub.ir/" target="_blank" rel="noopener">FanSub</a></td><td class="c yes">✓</td><td class="c mid">≈</td><td class="c no">—</td><td class="cost">متوسط، روبه‌رشد</td></tr>
+          <tr><td class="name"><a href="https://farsgaming.com/" target="_blank" rel="noopener">FarsGaming</a></td><td class="c mid">≈</td><td class="c no">—</td><td class="c yes">✓</td><td class="cost">متوسط</td></tr>
+          <tr><td class="name"><a href="https://parsion.ir/" target="_blank" rel="noopener">Parsion</a></td><td class="c yes">✓</td><td class="c no">—</td><td class="c yes">✓</td><td class="cost">متوسط</td></tr>
+          <tr><td class="name"><a href="https://blue-dragon.ir/" target="_blank" rel="noopener">Blue Dragon</a></td><td class="c mid">≈</td><td class="c no">—</td><td class="c yes">✓</td><td class="cost">متوسط</td></tr>
+          <tr><td class="name"><a href="https://elaymedia.ir/" target="_blank" rel="noopener">ElayMedia</a></td><td class="c mid">≈</td><td class="c mid">≈</td><td class="c no">—</td><td class="cost">متوسط</td></tr>
+          <tr><td class="name"><a href="https://evagame.ir/category/79/farsi-patch/" target="_blank" rel="noopener">Evagame</a></td><td class="c yes">✓</td><td class="c mid">≈</td><td class="c no">—</td><td class="cost">بزرگ و متنوع</td></tr>
+          <tr><td class="name"><a href="https://dualsub.ir/" target="_blank" rel="noopener">DualSub</a></td><td class="c yes">✓</td><td class="c no">—</td><td class="c no">—</td><td class="cost">تخصصی استراتژی</td></tr>
+          <tr><td class="name"><a href="https://par30games.net/edu/subtitle/" target="_blank" rel="noopener">Par30Games</a></td><td class="c yes">✓</td><td class="c mid">≈</td><td class="c no">—</td><td class="cost">بزرگ</td></tr>
+          <tr><td class="name"><a href="https://poormaz.com/category/persian-game-subtitles/" target="_blank" rel="noopener">Poormaz</a></td><td class="c yes">✓</td><td class="c yes">✓</td><td class="c no">—</td><td class="cost">~۵۱ عنوان</td></tr>
+          <tr><td class="name"><a href="https://pnegar.ir/" target="_blank" rel="noopener">Pnegar<span class="newtag">تازه</span></a></td><td class="c yes">✓</td><td class="c no">—</td><td class="c no">—</td><td class="cost">PC + اندروید</td></tr>
+          <tr><td class="name"><a href="https://farsizitbaz.ir/" target="_blank" rel="noopener">FarsiGameBaz<span class="newtag">تازه</span></a></td><td class="c mid">≈</td><td class="c no">—</td><td class="c no">—</td><td class="cost">متوسط</td></tr>
+          <tr><td class="name"><a href="https://zirava.app/" target="_blank" rel="noopener">Zirava</a></td><td class="c yes">✓</td><td class="c no">—</td><td class="c yes">✓</td><td class="cost">هر بازی ویندوز</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <div class="toolbar">
+    <input id="q" type="search" placeholder="جست‌وجوی نام سایت یا کانال…" aria-label="جست‌وجو">
+    <button class="fbtn on" data-f="all">همه</button>
+    <button class="fbtn" data-f="free">رایگان</button>
+    <button class="fbtn" data-f="paid">فروشگاهی</button>
+    <button class="fbtn" data-f="live">لایه‌ی زنده</button>
+    <button class="fbtn" data-f="tg">کانال تلگرام</button>
+  </div>
+
+  <!-- ===== رایگان ===== -->
+  <section class="group" data-group>
+    <div class="ghead">
+      <h3>آرشیوهای رایگان</h3>
+      <span class="note">بدون خرید، بیشترشان با سرور داخلی</span>
+    </div>
+    <div class="sites">
+
+      <article class="site" data-tags="free">
+        <div class="srow">
+          <span class="idx">۱</span>
+          <span class="sname"><a href="https://evagame.ir/category/79/farsi-patch/" target="_blank" rel="noopener" dir="ltr">Evagame</a></span>
+          <span class="chip free">رایگان</span>
+          <span class="chip">آرشیو پچ‌های تیم‌های مختلف</span>
+        </div>
+        <p class="desc">بخش فارسی‌سازش عملاً یک آگهی‌بورد از تیم‌های دیگر است: <em>پنگار</em>، <em>POORMAZ</em>، <em>گیم‌فن</em>، <em>سینزیت‌ساب</em> و نکسوس‌گیم. برای بازی‌های روز سریع‌ترین راه پیدا کردن پچ رایگان است، چون هر تیمی که چیزی منتشر کند همین‌جا بازنشر می‌شود. کانال تلگرامش هم فعال است.</p>
+        <a class="go" href="https://evagame.ir/category/79/farsi-patch/" target="_blank" rel="noopener">evagame.ir/farsi-patch</a>
+      </article>
+
+      <article class="site" data-tags="free">
+        <div class="srow">
+          <span class="idx">۲</span>
+          <span class="sname"><a href="https://parsion.ir/" target="_blank" rel="noopener" dir="ltr">Parsion</a></span>
+          <span class="chip free">رایگان</span>
+          <span class="chip">نصب یک‌کلیکی</span>
+        </div>
+        <p class="desc">پلتفرم فارسی‌ساز با ادعای آرشیو رایگان و نصب با یک کلیک. دو زیرساخت دانلود دارد: سرور داخلی با ترافیک نیم‌بها و یک مسیر Cloudflare برای وقتی که از خارج وصل می‌شوی. برای کسی که نمی‌خواهد با فایل‌های بازی دست‌وپنجه نرم کند، ساده‌ترین گزینه است.</p>
+        <a class="go" href="https://parsion.ir/" target="_blank" rel="noopener">parsion.ir</a>
+      </article>
+
+      <article class="site" data-tags="free">
+        <div class="srow">
+          <span class="idx">۳</span>
+          <span class="sname"><a href="https://par30games.net/edu/subtitle/" target="_blank" rel="noopener" dir="ltr">Par30Games</a></span>
+          <span class="chip free">رایگان</span>
+          <span class="chip">خودش ترجمه می‌کند</span>
+        </div>
+        <p class="desc">یکی از قدیمی‌ترین‌ها در زیرنویس فارسی PC؛ زیرنویس‌های Days Gone، The Last of Us، Silent Hill 2 Remake و AC Mirage از خود تیم‌شان است و همه رایگان. دقت کن فقط از بخش <em>زیرنویس</em> استفاده کنی، چون بخش اصلی سایت دانلود کامل بازی است.</p>
+        <div class="golinks">
+          <a class="go" href="https://par30games.net/edu/subtitle/" target="_blank" rel="noopener">par30games.net/subtitle</a>
+          <a class="go" href="https://t.me/par30game" target="_blank" rel="noopener">کانال تلگرام ↗</a>
+        </div>
+      </article>
+
+      <article class="site" data-tags="free">
+        <div class="srow">
+          <span class="idx">۴</span>
+          <span class="sname"><a href="https://poormaz.com/category/persian-game-subtitles/" target="_blank" rel="noopener" dir="ltr">Poormaz</a></span>
+          <span class="chip free">رایگان</span>
+          <span class="chip">PC + PS4/PS5 + Xbox</span>
+        </div>
+        <p class="desc">یکی از مترجم‌های اصلی و پرکار است، نه فقط بازنشرکننده. آرشیو رایگانش حدود ۵۱ عنوان است (از Hollow Knight: Silksong و Silent Hill f تا Gears of War: E-Day) و هرکدام راهنمای نصب جدا دارد. زیرنویس‌هایش را در ایواگیم و بقیه هم می‌بینی.</p>
+        <div class="golinks">
+          <a class="go" href="https://poormaz.com/category/persian-game-subtitles/" target="_blank" rel="noopener">poormaz.com</a>
+          <a class="go" href="https://t.me/poormaz" target="_blank" rel="noopener">کانال تلگرام ↗</a>
+        </div>
+      </article>
+
+      <article class="site" data-tags="free">
+        <div class="srow">
+          <span class="idx">۵</span>
+          <span class="sname"><a href="https://dualsub.ir/" target="_blank" rel="noopener" dir="ltr">DualSub</a></span>
+          <span class="chip free">رایگان</span>
+          <span class="chip">استراتژی و تاریخی</span>
+        </div>
+        <p class="desc">تخصصی‌ترین سایت این فهرست، و برای یک ژانر خاص بی‌رقیب: <em>Hearts of Iron IV</em>، <em>Crusader Kings III</em>، <em>Victoria 3</em>، <em>Europa Universalis V</em>، <em>Civilization VII</em> و Total War. پچ‌هایش را خودش می‌سازد، رایگان است و سرورش داخل ایران با ترافیک نیم‌بها.</p>
+        <a class="go" href="https://dualsub.ir/" target="_blank" rel="noopener">dualsub.ir</a>
+      </article>
+
+      <article class="site" data-tags="free">
+        <div class="srow">
+          <span class="idx">۶</span>
+          <span class="sname"><a href="https://fansub.ir/" target="_blank" rel="noopener" dir="ltr">FanSub</a></span>
+          <span class="chip free">رایگان (بخشی پولی)</span>
+          <span class="chip">تیم داوطلبانه</span>
+        </div>
+        <p class="desc">گروهی از علاقه‌مندان که <em>fanmade</em> کار می‌کنند: فارسی‌ساز، پچ فارسی و ماد. بیشتر پروژه‌ها رایگان منتشر می‌شوند و بخشی برای تأمین هزینه‌ی تیم قیمت‌گذاری شده. چون تیم کوچکی است، انتشارهایش دیرتر از فروشگاه‌های بزرگ می‌آید ولی کیفیت ترجمه‌اش معمولاً تمیز است.</p>
+        <a class="go" href="https://fansub.ir/" target="_blank" rel="noopener">fansub.ir</a>
+      </article>
+
+      <article class="site" data-tags="free">
+        <div class="srow">
+          <span class="idx">۷</span>
+          <span class="sname"><a href="https://pnegar.ir/" target="_blank" rel="noopener" dir="ltr">Pnegar</a></span>
+          <span class="chip free">رایگان</span>
+          <span class="chip">PC + اندروید</span>
+          <span class="chip">با پیش‌نمایش</span>
+        </div>
+        <p class="desc">تیم «پنگار | پارسی‌نگار» که اسمش را روی پچ خیلی از بازی‌های ایندی و داستانی می‌بینی، سایت مستقل خودش را دارد. بیشتر آرشیوش رایگان است و برای هر پچ <em>عکس و ویدیوی فارسی‌ساز</em> می‌گذارد تا قبل از دانلود ببینی ترجمه چه شکلی است — چیزی که اکثر سایت‌های دیگر ندارند. مسیر پچ‌ها زیر <em>/farsisaz/</em> است و درگاه دانلودش روی سرور داخلی می‌چرخد. کنار PC، چند فارسی‌ساز اندروید هم دارد.</p>
+        <div class="golinks">
+          <a class="go" href="https://pnegar.ir/" target="_blank" rel="noopener">pnegar.ir</a>
+          <a class="go" href="https://t.me/pnegar_ir" target="_blank" rel="noopener">کانال تلگرام ↗</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===== فروشگاهی ===== -->
+  <section class="group" data-group>
+    <div class="ghead">
+      <h3>فروشگاه‌ها (پولی، با پشتیبانی)</h3>
+      <span class="note">انتشار سریع‌تر بازی‌های روز، آپدیت بعد از پچ بازی</span>
+    </div>
+    <div class="sites">
+
+      <article class="site" data-tags="paid">
+        <div class="srow">
+          <span class="idx">۸</span>
+          <span class="sname"><a href="https://gamesub.net/" target="_blank" rel="noopener" dir="ltr">GameSub</a></span>
+          <span class="chip paid">فروشگاهی + رایگان</span>
+          <span class="chip">PC · PS3 · PS4 · Xbox</span>
+        </div>
+        <p class="desc">قدیمی‌ترین و شناخته‌شده‌ترین نام این حوزه و بزرگ‌ترین آرشیو (حدود ۱۲۷ محصول). مدلش ترکیبی است: بعضی فارسی‌سازها کامل رایگان‌اند (مثل Resident Evil Village) و بقیه ۵۰ تا ۱۳۰ هزار تومان. برای PC و PS پچ جدا دارد. رمز فایل‌های زیپ معمولاً <em>gamesub</em> است.</p>
+        <a class="go" href="https://gamesub.net/" target="_blank" rel="noopener">gamesub.net</a>
+      </article>
+
+      <article class="site" data-tags="paid">
+        <div class="srow">
+          <span class="idx">۹</span>
+          <span class="sname"><a href="https://farsisaz.com/" target="_blank" rel="noopener" dir="ltr">FarsiSaz</a></span>
+          <span class="chip paid">فروشگاهی</span>
+          <span class="chip">کنسول‌محورتر</span>
+        </div>
+        <p class="desc">از ۱۳۹۹ فعال است و بیشتر روی بازی‌های داستانی و کنسول (PS4/PS5) تمرکز دارد؛ عنوان‌هایی مثل Elden Ring، God of War Ragnarok و Dark Souls III. تقریباً همه‌ی محصولاتش قیمت دارند (حدود ۹۹ تا ۲۹۹ هزار تومان) و بعضی بازی‌های روز را سریع‌تر از همه ترجمه می‌کند. سایتش فقط با IP ایران باز می‌شود.</p>
+        <div class="golinks">
+          <a class="go" href="https://farsisaz.com/" target="_blank" rel="noopener">farsisaz.com</a>
+          <a class="go" href="https://t.me/farsisazcom" target="_blank" rel="noopener">کانال تلگرام ↗</a>
+        </div>
+      </article>
+
+      <article class="site" data-tags="paid">
+        <div class="srow">
+          <span class="idx">۱۰</span>
+          <span class="sname"><a href="https://farsgaming.com/" target="_blank" rel="noopener" dir="ltr">FarsGaming</a></span>
+          <span class="chip paid">فروشگاهی + رایگان</span>
+          <span class="chip">لانچر اختصاصی</span>
+        </div>
+        <p class="desc">تفاوتش در نرم‌افزار است: یک لانچر (نسخه ۲٫۸٫۲) که فارسی‌ساز و ترینر را خودش دانلود و نصب می‌کند، بدون دستکاری دستی فایل‌ها. خودشان هشدار داده‌اند که در بازی‌های دارای آنتی‌چیت، نصب این‌جور ابزارها می‌تواند به بن دائمی منجر شود — این را جدی بگیر.</p>
+        <a class="go" href="https://farsgaming.com/" target="_blank" rel="noopener">farsgaming.com</a>
+      </article>
+
+      <article class="site" data-tags="paid">
+        <div class="srow">
+          <span class="idx">۱۱</span>
+          <span class="sname"><a href="https://blue-dragon.ir/" target="_blank" rel="noopener" dir="ltr">Blue Dragon</a></span>
+          <span class="chip paid">فروشگاهی</span>
+          <span class="chip">سازگار با Steam/Epic</span>
+        </div>
+        <p class="desc">فروشگاه + هاب اختصاصی برای نصب و آپدیت پچ، با ادعای سازگاری با نسخه‌های رسمی Steam و Epic و لایسنس دائمی. اگر بازی‌هایت را قانونی خریده‌ای، این نوع ابزار کم‌ریسک‌تر از پچ‌های دستی است چون فونت و فایل‌ها را خودش مدیریت می‌کند.</p>
+        <a class="go" href="https://blue-dragon.ir/" target="_blank" rel="noopener">blue-dragon.ir</a>
+      </article>
+
+      <article class="site" data-tags="paid">
+        <div class="srow">
+          <span class="idx">۱۲</span>
+          <span class="sname"><a href="https://elaymedia.ir/" target="_blank" rel="noopener" dir="ltr">ElayMedia</a></span>
+          <span class="chip paid">فروشگاهی</span>
+          <span class="chip">فارسی‌ساز + زیرنویس</span>
+        </div>
+        <p class="desc">مرجع فارسی‌ساز و زیرنویس با لینک مستقیم؛ هم پچ کامل دارد هم زیرنویس تنها. بیشتر محصولاتش قیمت دارند و رمز فایل‌ها معمولاً نام دامنه‌ی خود سایت است (<em>elaymedia.ir</em>) — همین را در صفحه‌ی سؤالاتش هم نوشته.</p>
+        <div class="golinks">
+          <a class="go" href="https://elaymedia.ir/" target="_blank" rel="noopener">elaymedia.ir</a>
+          <a class="go" href="https://t.me/elaymediair" target="_blank" rel="noopener">کانال تلگرام ↗</a>
+        </div>
+      </article>
+
+      <article class="site" data-tags="paid">
+        <div class="srow">
+          <span class="idx">۱۳</span>
+          <span class="sname"><a href="https://farsizitbaz.ir/" target="_blank" rel="noopener" dir="ltr">FarsiGameBaz</a></span>
+          <span class="chip paid">فروشگاهی + رایگان</span>
+          <span class="chip">فارسی‌ساز اختصاصی</span>
+        </div>
+        <p class="desc">«فارسی گیم باز» روی دامنه‌ی <em>.ir</em> با ساختار فروشگاهی (ووکامرس/المنتور) کار می‌کند: بخشی از فارسی‌سازها رایگان‌اند و بخشی قیمت دارند. تمرکزش روی <em>فارسی‌سازهای اختصاصی خودش</em> است، نه بازنشر کار تیم‌های دیگر — برای همین بعضی عنوان‌ها را فقط همین‌جا پیدا می‌کنی. انتشار هر پچ را اول در کانال تلگرامش اعلام می‌کند.</p>
+        <div class="golinks">
+          <a class="go" href="https://farsizitbaz.ir/" target="_blank" rel="noopener">farsizitbaz.ir</a>
+          <a class="go" href="https://t.me/farsigamebaz" target="_blank" rel="noopener">کانال تلگرام ↗</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===== لایه زنده ===== -->
+  <section class="group" data-group>
+    <div class="ghead">
+      <h3>بدون پچ: زیرنویس زنده روی تصویر</h3>
+      <span class="note">برای بازی‌هایی که فارسی‌پذیر نیستند</span>
+    </div>
+    <div class="sites">
+
+      <article class="site" data-tags="live">
+        <div class="srow">
+          <span class="idx">۱۴</span>
+          <span class="sname"><a href="https://zirava.app/" target="_blank" rel="noopener" dir="ltr">Zirava</a></span>
+          <span class="chip free">رایگان و آفلاین</span>
+          <span class="chip">ویندوز ۱۰/۱۱</span>
+        </div>
+        <p class="desc">صدای انگلیسی بازی را روی همان کامپیوتر می‌شنود و زنده به زیرنویس فارسی تبدیل می‌کند؛ بعد از دانلود اولیه‌ی مدل، به اینترنت نیاز ندارد و حساب کاربری هم نمی‌خواهد. بهترین راه‌حل برای بازی‌های قدیمی یا ایندی که هیچ‌کس فارسی‌شان نکرده. بازی را Borderless اجرا کن تا پنجره‌ی زیرنویس روی تصویر بیاید.</p>
+        <a class="go" href="https://zirava.app/" target="_blank" rel="noopener">zirava.app</a>
+      </article>
+
+      <article class="site" data-tags="live paid">
+        <div class="srow">
+          <span class="idx">۱۵</span>
+          <span class="sname"><a href="https://parsinama.ir/" target="_blank" rel="noopener" dir="ltr">ParsiNama</a></span>
+          <span class="chip paid">۳۰ روز اول رایگان</span>
+          <span class="chip">اشتراکی</span>
+        </div>
+        <p class="desc">مترجم زنده‌ی صفحه‌نمایش با هوش مصنوعی: دیالوگ بازی یا زیرنویس ویدیو را به فارسی روان برمی‌گرداند. ثبت‌نام کنی ۳۰ روز لایسنس رایگان می‌گیری، بعدش اشتراکی است. کیفیتش از زیرآوا بالاتر است ولی رایگانِ همیشگی نیست.</p>
+        <a class="go" href="https://parsinama.ir/" target="_blank" rel="noopener">parsinama.ir</a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===== کانال‌های تلگرام ===== -->
+  <section class="group" data-group id="telegram">
+    <div class="ghead">
+      <h3>کانال‌های تلگرام</h3>
+      <span class="note">سریع‌ترین راه؛ فایل یا لینک پچ، بی‌واسطه</span>
+    </div>
+    <div class="sites">
+
+      <article class="site" data-tags="tg">
+        <div class="srow">
+          <span class="idx">۱۶</span>
+          <span class="sname"><a href="https://t.me/Farsibaz" target="_blank" rel="noopener" dir="ltr">FarsiBaz</a></span>
+          <span class="chip hub">هاب خبری</span>
+          <span class="chip mem">۱۹٬۰۴۲ عضو</span>
+        </div>
+        <p class="desc">حرفه‌ای‌ترین هاب این فهرست. انتشار فارسی‌سازهای <em>همه‌ی</em> تیم‌ها را بازنشر می‌کند و هر پست را با هشتگ تیم و پلتفرم برچسب می‌زند (<em>#SineZitSub</em>، <em>#modding_arena</em>، <em>#pc</em>، <em>#PS5</em>) — پس با یک جست‌وجوی هشتگ، کل کار یک تیم را می‌بینی. ربات جست‌وجوی اختصاصی (<em>@Farsibaz_Bot</em>) و گروه پرسش‌وپاسخ (<em>@FarsibazG1</em>) هم دارد. خودش میزبان فایل نیست و به سایت سازنده لینک می‌دهد.</p>
+        <a class="go" href="https://t.me/Farsibaz" target="_blank" rel="noopener">t.me/Farsibaz</a>
+      </article>
+
+      <article class="site" data-tags="tg">
+        <div class="srow">
+          <span class="idx">۱۷</span>
+          <span class="sname"><a href="https://t.me/bazi_pars" target="_blank" rel="noopener" dir="ltr">فارسی ساز رایگان pc</a></span>
+          <span class="chip free">دانلود مستقیم</span>
+          <span class="chip mem">۱۴٬۲۸۹ عضو</span>
+        </div>
+        <p class="desc">اسمش دقیقاً همان چیزی است که هست: فقط فارسی‌ساز رایگان، و فایل را داخل خود تلگرام می‌گذارد نه لینک به سایت. اگر از باز کردن ده سایت خسته شده‌ای، اینجا سریع‌ترین مسیر به فایل است. گروه نظرات و پیشنهادها (<em>@bazi_parsgoro</em>) هم کنارش فعال است. چون فایل مستقیم می‌آید، حتماً قبل از باز کردن، حجم و پسوند را چک کن.</p>
+        <a class="go" href="https://t.me/bazi_pars" target="_blank" rel="noopener">t.me/bazi_pars</a>
+      </article>
+
+      <article class="site" data-tags="tg">
+        <div class="srow">
+          <span class="idx">۱۸</span>
+          <span class="sname"><a href="https://t.me/par30game" target="_blank" rel="noopener" dir="ltr">پارسی گیم</a></span>
+          <span class="chip">کانال رسمی سایت</span>
+          <span class="chip mem">۲۶٬۹۲۲ عضو</span>
+        </div>
+        <p class="desc">کانال رسمی <em>Par30Games</em>؛ زیرنویس‌های تازه‌ی سایتشان را همان‌جا اعلام می‌کند و ادعای «محتوای رسانه‌ای بازی» هم دارد — ویدیو، موسیقی و کلیپ بازی. برای دنبال کردن زیرنویس‌های خود این تیم (Silent Hill 2 Remake، AC Mirage، Days Gone) مفید است.</p>
+        <a class="go" href="https://t.me/par30game" target="_blank" rel="noopener">t.me/par30game</a>
+      </article>
+
+      <article class="site" data-tags="tg">
+        <div class="srow">
+          <span class="idx">۱۹</span>
+          <span class="sname"><a href="https://t.me/farsisazcom" target="_blank" rel="noopener" dir="ltr">FarsiSaz</a></span>
+          <span class="chip">کانال رسمی سایت</span>
+          <span class="chip mem">۲۲٬۱۷۹ عضو</span>
+        </div>
+        <p class="desc">کانال رسمی <em>farsisaz.com</em>. محصولات پولی را معرفی می‌کند، ولی گاهی فارسی‌ساز کامل رایگان هم می‌گذارد (مثل Resident Evil 4 Remake). آپدیت و اصلاح پچ‌های قبلی را هم همین‌جا اعلام می‌کند — اگر از سایتشان خریدی، این کانال جای پیگیری نسخه‌ی جدید است.</p>
+        <a class="go" href="https://t.me/farsisazcom" target="_blank" rel="noopener">t.me/farsisazcom</a>
+      </article>
+
+      <article class="site" data-tags="tg">
+        <div class="srow">
+          <span class="idx">۲۰</span>
+          <span class="sname"><a href="https://t.me/Game_host1" target="_blank" rel="noopener" dir="ltr">Game Host | فارسی ساز</a></span>
+          <span class="chip hub">آرشیو + بازنشر</span>
+          <span class="chip mem">۸٬۳۹۵ عضو</span>
+        </div>
+        <p class="desc">خودش را «مرجع معرفی بازی و آرشیو فارسی‌سازهای رایگان» معرفی می‌کند: بازنشر فارسی‌ساز و <em>ترجمه‌ی درخواستی از هر سبک</em>. کنارش آموزش، ترفند، ابزار و ادیت‌های دلی و نوستالژیک هم می‌گذارد، پس کمی شلوغ‌تر از یک آرشیو خالص است. برای درخواست ترجمه‌ی بازی‌ای که کسی سراغش نرفته، یکی از چند گزینه‌ی خوب است.</p>
+        <a class="go" href="https://t.me/Game_host1" target="_blank" rel="noopener">t.me/Game_host1</a>
+      </article>
+
+      <article class="site" data-tags="tg">
+        <div class="srow">
+          <span class="idx">۲۱</span>
+          <span class="sname"><a href="https://t.me/poormaz" target="_blank" rel="noopener" dir="ltr">Poormaz</a></span>
+          <span class="chip">کانال رسمی سایت</span>
+          <span class="chip mem">۶٬۸۱۰ عضو</span>
+        </div>
+        <p class="desc">کانال رسمی <em>poormaz.com</em>: جدیدترین اخبار بازی، زیرنویس‌های فارسی خودش، و استریم. اگر فقط کار یک مترجم را دنبال می‌کنی و سایت‌های واسطه را نمی‌خواهی، همین کافی است.</p>
+        <a class="go" href="https://t.me/poormaz" target="_blank" rel="noopener">t.me/poormaz</a>
+      </article>
+
+      <article class="site" data-tags="tg">
+        <div class="srow">
+          <span class="idx">۲۲</span>
+          <span class="sname"><a href="https://t.me/pnegar_ir" target="_blank" rel="noopener" dir="ltr">پنگار | پارسی‌نگار</a></span>
+          <span class="chip free">کانال رسمی سایت</span>
+          <span class="chip mem">۳٬۵۵۵ عضو</span>
+        </div>
+        <p class="desc">کانال رسمی <em>pnegar.ir</em>. هر فارسی‌ساز رایگان را اول همین‌جا با تصویر و توضیح منتشر می‌کند و بعد در سایت می‌گذارد؛ برای PC و اندروید. حجم عضو کم است ولی نسبت پست‌های مفید به تبلیغ در آن بالا — تمیزترین کانال این فهرست.</p>
+        <div class="golinks">
+          <a class="go" href="https://t.me/pnegar_ir" target="_blank" rel="noopener">t.me/pnegar_ir</a>
+          <a class="go" href="https://pnegar.ir/" target="_blank" rel="noopener">سایت ↗</a>
+        </div>
+      </article>
+
+      <article class="site" data-tags="tg">
+        <div class="srow">
+          <span class="idx">۲۳</span>
+          <span class="sname"><a href="https://t.me/farsigamebaz" target="_blank" rel="noopener" dir="ltr">FARSIGAMEBAZ</a></span>
+          <span class="chip">کانال رسمی سایت</span>
+          <span class="chip mem">۲٬۴۳۶ عضو</span>
+        </div>
+        <p class="desc">کانال رسمی <em>farsizitbaz.ir</em> («فارسی گیم باز»). فارسی‌سازهای اختصاصی خودشان را اینجا معرفی می‌کند، به‌همراه اخبار و روند توسعه‌ی پروژه‌ها — یعنی قبل از انتشار کامل هم می‌فهمی روی چه بازی‌ای کار می‌کنند.</p>
+        <a class="go" href="https://t.me/farsigamebaz" target="_blank" rel="noopener">t.me/farsigamebaz</a>
+      </article>
+
+      <article class="site" data-tags="tg">
+        <div class="srow">
+          <span class="idx">۲۴</span>
+          <span class="sname"><a href="https://t.me/GameFarsiii" target="_blank" rel="noopener" dir="ltr">فارسی ساز بازی کامپیوتر</a></span>
+          <span class="chip">کانال شخصی</span>
+          <span class="chip mem">۲٬۳۸۸ عضو</span>
+        </div>
+        <p class="desc">کانال کوچک‌تر و ساده: فارسی‌ساز به‌همراه محتوای جانبی گیمینگ، بدون سایت پشتیبان. گروه گفت‌وگو دارد (<em>@GameFarsiiii</em>). وقتی کانال‌های بزرگ چیزی را پوشش نمی‌دهند، گاهی این‌جا پیدایش می‌کنی — ولی برای بازی‌های مهم، همان منبع اصلی مطمئن‌تر است.</p>
+        <a class="go" href="https://t.me/GameFarsiii" target="_blank" rel="noopener">t.me/GameFarsiii</a>
+      </article>
+
+      <article class="site" data-tags="tg">
+        <div class="srow">
+          <span class="idx">۲۵</span>
+          <span class="sname"><a href="https://t.me/elaymediair" target="_blank" rel="noopener" dir="ltr">Elay Media</a></span>
+          <span class="chip">کانال رسمی سایت</span>
+          <span class="chip mem">۱٬۷۰۵ عضو</span>
+        </div>
+        <p class="desc">کانال رسمی <em>elaymedia.ir</em>. کوچک‌ترین کانال این فهرست، ولی مستقیم‌ترین: برای هر محصول فارسی‌ساز و زیرنویس، پست جدا با لینک سایت می‌گذارد و آدرس پشتیبانی (<em>elaymediair@gmail.com</em>) و شبکه‌های اجتماعی‌اش را همان بالا پین کرده.</p>
+        <a class="go" href="https://t.me/elaymediair" target="_blank" rel="noopener">t.me/elaymediair</a>
+      </article>
+
+    </div>
+  </section>
+
+  <div class="note-block">
+    <h2>درباره‌ی کانال‌های تلگرام</h2>
+    <ul>
+      <li><b>آمار عضو لحظه‌ای نیست.</b> اعداد بالا در دسامبر ۲۰۲۶ (آذر ۱۴۰۵) از صفحه‌ی عمومی هر کانال خوانده شده؛ کم و زیاد می‌شود و دلیل بر کیفیت هم نیست — کانال ۸۵ هزار نفری مود بازی، از کانال ۳ هزار نفری یک تیم واقعی بی‌ارزش‌تر است.</li>
+      <li><b>کانال، فایل ناشناس است.</b> برخلاف سایت، اینجا کسی مسئول سالم بودن فایل نیست. فایل <em>.zip</em> یا <em>.exe</em>ای که اسمش را نمی‌شناسی را باز نکن؛ اول در کانال یا گروه سازنده بپرس.</li>
+      <li><b>کانال‌هایی که بیشترشان بازی کرک‌شده پخش می‌کنند را عمداً نیاورده‌ام.</b> معیار این فهرست، ساخت یا بازنشر <em>فارسی‌ساز</em> بود، نه دانلود بازی. به‌همین دلیل چند کانال بزرگ و پرعضو هم حذف شدند.</li>
+      <li><b>تلگرام بدون فیلترشکن باز نمی‌شود.</b> اگر دسترسی نداری، همان آرشیوهای رایگان بالا کار را راه می‌اندازند؛ بیشتر این کانال‌ها نسخه‌ی وب هم دارند (<em>t.me/s/نام‌کانال</em>).</li>
+    </ul>
+  </div>
+
+  <!-- ===== تیم‌ها ===== -->
+  <section class="block">
+    <h2>به اسم تیم هم جست‌وجو کن</h2>
+    <p class="h2sub">اسم تیم روی فایل پچ، بهترین راه پیدا کردن نسخه‌ی اصلی و سالم است</p>
+    <div class="matrix">
+      <table>
+        <thead>
+          <tr><th>تیم</th><th>شناخته‌شده برای</th><th>معمولاً رایگان؟</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="name"><a href="https://pnegar.ir/" target="_blank" rel="noopener">پنگار (Pnegar)</a></td><td class="cost" style="white-space:normal">بازی‌های داستانی و ایندی، نسخه‌ی کامل بومی‌شده</td><td class="c yes">✓</td></tr>
+          <tr><td class="name">POORMAZ</td><td class="cost" style="white-space:normal">زیرنویس PC و کنسول؛ آرشیو شخصی و سایت مستقل</td><td class="c yes">✓</td></tr>
+          <tr><td class="name">سینزیت‌ساب (SineZitSub)</td><td class="cost" style="white-space:normal">پچ‌های کوچک و متوسط، انتشار در تلگرام</td><td class="c yes">✓</td></tr>
+          <tr><td class="name">FarsiGameBaz / فارسی گیم باز</td><td class="cost" style="white-space:normal">فارسی‌ساز اختصاصی و فروشگاهی</td><td class="c mid">≈</td></tr>
+          <tr><td class="name">گیم‌فن / GameFan</td><td class="cost" style="white-space:normal">بازی‌های بزرگ روز، همکاری با فروشگاه‌ها</td><td class="c mid">≈</td></tr>
+          <tr><td class="name">نکسوس‌گیم / گیم‌هاست</td><td class="cost" style="white-space:normal">عنوان‌های AAA، نسخه‌ی حرفه‌ای و پولی</td><td class="c mid">≈</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ===== نصب ===== -->
+  <section class="block">
+    <h2>قبل از نصب پچ، این پنج کار را بکن</h2>
+    <p class="h2sub">نصب فارسی‌ساز یکی از کم‌خطرترین دستکاری‌های بازیه، اگر این‌ها را رعایت کنی</p>
+    <ol class="steps">
+      <li><strong>نسخه‌ی بازی را با نسخه‌ی پچ یکی کن</strong><p>پچ‌ها برای build مشخصی ساخته می‌شوند؛ بعد از آپدیت بازی، پچ قدیمی متن‌ها را خراب یا سفید می‌کند.</p></li>
+      <li><strong>از پوشه‌ی فایل‌های متنی بکاپ بگیر</strong><p>سریع‌ترین راه برگشت این است که همان چند فایلی که پچ جایگزین می‌کند را قبلش کپی کنی.</p></li>
+      <li><strong>در بازی آنلاین با آنتی‌چیت نصب نکن</strong><p>هر فایلی که داخل پوشه‌ی بازی عوض شود، دلیل کافی برای بن دائمی است. فارسی‌ساز فقط برای بخش تک‌نفره.</p></li>
+      <li><strong>رمز فایل زیپ را از خود سایت بردار</strong><p>رمز معمولاً نام دامنه یا اسم تیم است و در صفحه‌ی محصول نوشته شده؛ از سایت‌های واسطه دانلود نکن.</p></li>
+      <li><strong>اگر متن فارسی به‌هم‌ریخته بود، فونت را عوض کن</strong><p>بعضی پچ‌ها فونت فارسی همراه ندارند؛ نسخه‌ی به‌روزتر همان پچ این مشکل را حل کرده است.</p></li>
+    </ol>
+  </section>
+
+  <div class="note-block">
+    <h2>سه نکته‌ی صادقانه</h2>
+    <ul>
+      <li><b>این ترجمه‌ها رسمی نیستند.</b> هیچ‌کدام مجوز ناشر را ندارند؛ بعضی بازی‌ها (مثل کارهای سونی و نینتندو) به فارسی‌سازی سخت‌گیرند. تصمیم با خودت است.</li>
+      <li><b>بخش زیادی از این سایت‌ها نسخه‌ی کامل بازی هم می‌گذارند.</b> من فقط به بخش فارسی‌ساز و زیرنویسشان لینک داده‌ام؛ برای بازی‌هایی که دوست داری، نسخه‌ی قانونی بخر تا فارسی‌ساز هم رویش درست بنشیند.</li>
+      <li><b>کیفیت ترجمه یکسان نیست.</b> دو سایت ممکن است برای یک بازی دو پچ با کیفیت خیلی متفاوت بدهند؛ قبل از نصب، کامنت‌های صفحه‌ی محصول را بخوان — معمولاً همان‌جا نوشته شده کدام نسخه خراب است.</li>
+    </ul>
+  </div>
+
+  <footer>
+    ۱۵ سایت و ۱۰ کانال تلگرام · وضعیت دامنه‌ها و کانال‌ها در دسامبر ۲۰۲۶ (آذر ۱۴۰۵) با درخواست HTTP تست شد و همه پاسخ دادند · آمار عضو از صفحه‌ی عمومی کانال‌ها خوانده شده و تقریبی است · همه‌ی لینک‌ها در تب جدید باز می‌شوند · قیمت‌ها تقریبی و متغیرند.
+  </footer>
+
+</div>
+
+<script>
+(function(){
+  var q = document.getElementById('q');
+  var btns = [].slice.call(document.querySelectorAll('.fbtn'));
+  var sites = [].slice.call(document.querySelectorAll('.site'));
+  var groups = [].slice.call(document.querySelectorAll('[data-group]'));
+  var f = 'all';
+
+  function apply(){
+    var term = (q.value || '').trim().toLowerCase();
+    sites.forEach(function(el){
+      var tags = el.getAttribute('data-tags') || '';
+      var okTag = f === 'all' || tags.indexOf(f) !== -1;
+      var okTerm = !term || el.textContent.toLowerCase().indexOf(term) !== -1;
+      el.classList.toggle('hidden', !(okTag && okTerm));
+    });
+    groups.forEach(function(g){
+      g.classList.toggle('hidden', g.querySelectorAll('.site:not(.hidden)').length === 0);
+    });
+  }
+
+  btns.forEach(function(b){
+    b.addEventListener('click', function(){
+      btns.forEach(function(x){ x.classList.remove('on'); });
+      b.classList.add('on');
+      f = b.getAttribute('data-f');
+      apply();
+    });
+  });
+  q.addEventListener('input', apply);
+})();
+</script>
+</body>
+</html>

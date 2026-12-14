@@ -59,7 +59,10 @@ awesome-iran/
 │           └── ...
 ├── .github/
 │   └── workflows/
-│       └── deploy.yml      # GitHub Pages auto-deploy
+│       ├── deploy.yml       # GitHub Pages auto-deploy
+│       └── link-health.yml  # Nightly link / redirect check
+├── scripts/
+│   └── check_links.py       # The checker behind link-health.yml
 └── README.md
 ```
 
@@ -234,3 +237,105 @@ A pre-built ZIP archive of the entire project is included as `awesome-iran.zip` 
 ## 📄 License
 
 This project is provided for educational and community use. Feel free to adapt and share.
+
+## 🩺 Link health & redirects (automated)
+
+Sites die and change domains. `scripts/check_links.py` walks every entry in
+`data/sites.json`, follows its redirects, and repairs what it can — once a day,
+inside GitHub Actions, with no external service and no secrets beyond the
+default `GITHUB_TOKEN`.
+
+### What the nightly job does
+
+1. Requests every `mainLink` (up to 6 redirect hops, 15 s timeout, 2 retries on
+   transport errors only).
+2. Classifies the answer: `ok`, `moved` (with a sub-kind), `blocked`, `dead`,
+   `timeout`, `dns`, `tls`.
+3. Rewrites `mainLink` **only** for the change kinds the active policy allows.
+4. Appends every rewrite to `data/redirects.json` — the previous URL is never
+   lost.
+5. Writes `data/health.json`, a snapshot of the whole catalogue.
+6. Commits the three files if anything changed; `deploy.yml` then redeploys
+   Pages via `workflow_run`, because a push made with `GITHUB_TOKEN` does not
+   trigger other workflows on its own.
+
+The run page (`Actions → Link health check → Summary`) always shows the counts
+and the full list of broken sites, even when nothing is committed. A detailed
+per-site report is attached as the `link-report` artifact for 14 days.
+
+### Files
+
+| File | Role | Written when |
+| --- | --- | --- |
+| `data/sites.json` | The catalogue. `mainLink` is the only field the bot edits. | A link actually moved |
+| `data/redirects.json` | Append-only history: `siteId`, `name`, `oldUrl`, `newUrl`, `kind`, `detectedAt`, `chain` | Every applied move |
+| `data/health.json` | Current status of every site, keyed by id | Every full run |
+
+`health.json` deliberately stores no timings and no per-site timestamp, so a
+quiet day produces **no diff at all** instead of 541 changed lines.
+
+### Policies
+
+| Policy | Rewrites | Use when |
+| --- | --- | --- |
+| `strict` *(default)* | only a move to a **different site** — `animex.click` → `animex.pro` | Always, unless you have a reason |
+| `canonical` | also `http → https`, subdomain and path normalisation | You want tidier URLs |
+| `all` | everything, including adding/dropping `www.` | Almost never — see below |
+
+Most redirects in a Persian site list are just `www.`: of 541 sites, **97**
+answer `301` only to add `www.` to their own host. Browsers follow that for
+free, so under `strict` those links are left exactly as you wrote them. Set
+`policy: all` from the manual dispatch form only if you really want 97 URLs
+rewritten.
+
+### Pinning a site
+
+If a site rotates domains on purpose (streaming mirrors do this weekly) and you
+would rather keep your own link, add a flag to that entry. The bot will then
+report the move but leave the entry alone:
+
+```json
+{
+  "id": 19,
+  "name": "دنیای سریال (سریال بلاگ)",
+  "mainLink": "https://donyayeserial.com/",
+  "pinLink": true,
+  "unfilteredLink": "https://serialblog1.top/",
+  "...": "بقیه فیلدها بدون تغییر"
+}
+```
+
+Three entries ship pinned, because an automatic rewrite there would be a
+mistake rather than a repair:
+
+| # | سایت | چرا |
+| --- | --- | --- |
+| 19 | دنیای سریال | آینه‌هایش را می‌چرخاند؛ در دو اسکن با فاصله‌ی ۱۰ دقیقه دو مقصد مختلف داد |
+| 320 | نئوبک | مقصد یک زیرصفحه است (`iotneo.net/neocloud/`)، نه صفحه‌ی اصلی سایت |
+| 419 | بانک رفاه | مقصد یک زیردامنه‌ی موقت‌نما است (`refah-bank.rkb24.ir`) |
+
+Remove the flag whenever you decide the new address is the right one. Unknown
+fields are ignored by `main.js`, so a pinned entry renders exactly as before.
+
+### Running it locally
+
+```bash
+python scripts/check_links.py                  # report only, touches nothing
+python scripts/check_links.py --apply          # write the three data files
+python scripts/check_links.py --only 25,190    # a few sites, for debugging
+python scripts/check_links.py --policy all     # preview a different policy
+```
+
+Stdlib only, Python 3.9+. `CHECK_WORKERS` (default `24`) controls concurrency.
+
+### One honest caveat
+
+GitHub's runners live in Azure datacenters outside Iran, and a fair number of
+Iranian sites answer `403`, `429` or a Cloudflare challenge to foreign IPs. The
+script classifies those as **`blocked`**, not `dead`, precisely so a geo-block
+never looks like a dead site — but it also means "`ok`" under-counts what an
+Iranian visitor would see. For measurements that match reality inside Iran, run
+the same script on an Iranian host (your Arvan box) and compare, or run it on a
+self-hosted runner. The redirect detection itself is unaffected by this, because
+a `301` is served before any geo logic.
+

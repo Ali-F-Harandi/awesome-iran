@@ -5,6 +5,13 @@ on:
     branches:
       - main
   workflow_dispatch:
+  # A push made with the built-in GITHUB_TOKEN does not start other workflows,
+  # so the nightly link check cannot trigger this deploy through `push`.
+  # Reacting to its completion is the documented way around that.
+  workflow_run:
+    workflows: ["Link health check"]
+    types:
+      - completed
 
 permissions:
   contents: read
@@ -17,6 +24,7 @@ concurrency:
 
 jobs:
   deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

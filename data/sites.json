@@ -368,6 +368,7 @@
     "id": 19,
     "name": "دنیای سریال (سریال بلاگ)",
     "mainLink": "https://donyayeserial.com/",
+    "pinLink": true,
     "unfilteredLink": "https://serialblog.top/",
     "description": "دانلود فیلم و سریال های خارجی بدون سانسور به همراه زیرنویس و دوبله فارسی کاملا رایگان. آرشیو جامع با بیش از ۱۰ هزار عنوان.",
     "tags": [
@@ -5085,6 +5086,7 @@
     "id": 320,
     "name": "نئوبک",
     "mainLink": "https://neoback.ir",
+    "pinLink": true,
     "description": "فضای توسعه نئو؛ راهنمای استفاده از فضای کدنویسی نئو برای آماده‌سازی سریع محیط توسعه بدون دردسر نصب و تنظیمات.",
     "tags": [
       18,
@@ -6440,6 +6442,7 @@
     "id": 419,
     "name": "بانک رفاه",
     "mainLink": "https://refah-bank.ir",
+    "pinLink": true,
     "description": "بانک رفاه، خدمات بانکی کارگران.",
     "tags": [
       58,
