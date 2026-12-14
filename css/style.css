@@ -565,6 +565,37 @@ body {
     border-color: #b45309;
 }
 
+/* ── Down Badge ────────────────────── */
+/* Comes from data/health.json, written by the nightly link check. */
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    padding: 3px 10px;
+    border-radius: 50px;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: -0.1px;
+    white-space: nowrap;
+    cursor: help;
+    border: 1px solid #fca5a5;
+    background: linear-gradient(135deg, #fee2e2, #fecaca);
+    color: #b91c1c;
+}
+[data-theme="dark"] .status-badge.down {
+    background: linear-gradient(135deg, #450a0a, #7f1d1d);
+    color: #fca5a5;
+    border-color: #b91c1c;
+}
+.site-card.site-down {
+    border-left: 3px solid #ef4444;
+}
+/* The list view hides the tag row until a card expands; the down badge is
+   the one thing in that row that has to stay visible. */
+.sites-grid.list-view .site-card.site-down .card-tags-row {
+    display: flex;
+}
+
 /* ── Card Main Row ────────────────── */
 .card-main {
     display: flex;

@@ -1,0 +1,186 @@
+[
+  {
+    "siteId": 25,
+    "name": "انیمکس",
+    "oldUrl": "https://animex.click",
+    "newUrl": "https://animex.pro/",
+    "kind": "cross_domain_move",
+    "detectedAt": "2026-12-14",
+    "chain": [
+      "https://animex.click",
+      "https://animex.pro/"
+    ]
+  },
+  {
+    "siteId": 158,
+    "name": "پایانه‌ها",
+    "oldUrl": "https://payaneha.ir",
+    "newUrl": "https://payasafar.com/",
+    "kind": "cross_domain_move",
+    "detectedAt": "2026-12-14",
+    "chain": [
+      "https://payaneha.ir",
+      "http://payasafar.com",
+      "https://payasafar.com/"
+    ]
+  },
+  {
+    "siteId": 169,
+    "name": "کتابراه",
+    "oldUrl": "https://ketabrah.ir",
+    "newUrl": "https://ketabrah.com/",
+    "kind": "cross_domain_move",
+    "detectedAt": "2026-12-14",
+    "chain": [
+      "https://ketabrah.ir",
+      "https://ketabrah.com/"
+    ]
+  },
+  {
+    "siteId": 190,
+    "name": "یکتانت",
+    "oldUrl": "https://yektanet.com",
+    "newUrl": "https://www.yektanet.ir/",
+    "kind": "cross_domain_move",
+    "detectedAt": "2026-12-14",
+    "chain": [
+      "https://yektanet.com",
+      "https://www.yektanet.ir/"
+    ]
+  },
+  {
+    "siteId": 195,
+    "name": "آچاره",
+    "oldUrl": "https://achareh.ir",
+    "newUrl": "https://achareh.co/superapp",
+    "kind": "cross_domain_move",
+    "detectedAt": "2026-12-14",
+    "chain": [
+      "https://achareh.ir",
+      "https://achareh.co/",
+      "https://achareh.co/superapp"
+    ]
+  },
+  {
+    "siteId": 214,
+    "name": "هاست‌ایران",
+    "oldUrl": "https://hostiran.com",
+    "newUrl": "https://hostiran.net/",
+    "kind": "cross_domain_move",
+    "detectedAt": "2026-12-14",
+    "chain": [
+      "https://hostiran.com",
+      "https://hostiran.net/"
+    ]
+  },
+  {
+    "siteId": 220,
+    "name": "ورزش سه",
+    "oldUrl": "https://varzesh3.com",
+    "newUrl": "https://www.varzesh3.ir/",
+    "kind": "cross_domain_move",
+    "detectedAt": "2026-12-14",
+    "chain": [
+      "https://varzesh3.com",
+      "https://www.varzesh3.com/",
+      "https://www.varzesh3.ir/"
+    ]
+  },
+  {
+    "siteId": 246,
+    "name": "سفرمارکت",
+    "oldUrl": "https://safarmarket.ir",
+    "newUrl": "https://safarmarket.com/",
+    "kind": "cross_domain_move",
+    "detectedAt": "2026-12-14",
+    "chain": [
+      "https://safarmarket.ir",
+      "https://safarmarket.com"
+    ]
+  },
+  {
+    "siteId": 253,
+    "name": "سروش‌پلاس",
+    "oldUrl": "https://splus.ir",
+    "newUrl": "https://soroushplus.com/",
+    "kind": "cross_domain_move",
+    "detectedAt": "2026-12-14",
+    "chain": [
+      "https://splus.ir",
+      "https://soroushplus.com/"
+    ]
+  },
+  {
+    "siteId": 272,
+    "name": "دکتردکتر",
+    "oldUrl": "https://drdr.ir",
+    "newUrl": "https://roobera.com/",
+    "kind": "cross_domain_move",
+    "detectedAt": "2026-12-14",
+    "chain": [
+      "https://drdr.ir",
+      "https://roobera.com/"
+    ]
+  },
+  {
+    "siteId": 332,
+    "name": "گپ جی‌پی‌تی",
+    "oldUrl": "https://gapgpt.app",
+    "newUrl": "https://gapgpt.ir/",
+    "kind": "cross_domain_move",
+    "detectedAt": "2026-12-14",
+    "chain": [
+      "https://gapgpt.app",
+      "https://gapgpt.ir/"
+    ]
+  },
+  {
+    "siteId": 350,
+    "name": "مانهوا تاور",
+    "oldUrl": "https://manhwa-tower.ir",
+    "newUrl": "https://mt98.ir/",
+    "kind": "cross_domain_move",
+    "detectedAt": "2026-12-14",
+    "chain": [
+      "https://manhwa-tower.ir",
+      "https://Mt98.ir/"
+    ]
+  },
+  {
+    "siteId": 510,
+    "name": "دانشگاه آزاد اسلامی",
+    "oldUrl": "https://iau.ac.ir",
+    "newUrl": "https://iau.ir/fa",
+    "kind": "cross_domain_move",
+    "detectedAt": "2026-12-14",
+    "chain": [
+      "https://iau.ac.ir",
+      "https://iau.ir/fa"
+    ]
+  },
+  {
+    "siteId": 532,
+    "name": "بیمه آسیا",
+    "oldUrl": "https://bimehasia.com",
+    "newUrl": "https://bimehasia.ir/",
+    "kind": "cross_domain_move",
+    "detectedAt": "2026-12-14",
+    "chain": [
+      "https://bimehasia.com",
+      "https://bimehasia.ir/"
+    ]
+  },
+  {
+    "siteId": 533,
+    "name": "بیمیتو",
+    "oldUrl": "https://bimito.com",
+    "newUrl": "https://www.azki.com/",
+    "kind": "cross_domain_move",
+    "detectedAt": "2026-12-14",
+    "chain": [
+      "https://bimito.com",
+      "https://azki.com/",
+      "https://www.azki.com/"
+    ]
+  }
+]

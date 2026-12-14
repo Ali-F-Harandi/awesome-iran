@@ -421,6 +421,7 @@
     "id": 19,
     "name": "دنیای سریال (سریال بلاگ)",
     "mainLink": "https://donyayeserial.com/",
+    "pinLink": true,
     "unfilteredLink": "https://serialblog.top/",
     "description": "دانلود فیلم و سریال های خارجی بدون سانسور به همراه زیرنویس و دوبله فارسی کاملا رایگان. آرشیو جامع با بیش از ۱۰ هزار عنوان.",
     "tags": [
@@ -652,7 +653,7 @@
   {
     "id": 25,
     "name": "انیمکس",
-    "mainLink": "https://animex.click",
+    "mainLink": "https://animex.pro/",
     "description": "دانلود انیمه، فیلم و سریال کره‌ای با لینک مستقیم و زیرنویس فارسی. آرشیو جامع انیمه‌ها و سریال‌های آسیایی با کیفیت بالا.",
     "tags": [
       35,
@@ -2861,7 +2862,7 @@
   {
     "id": 158,
     "name": "پایانه‌ها",
-    "mainLink": "https://payaneha.ir",
+    "mainLink": "https://payasafar.com/",
     "description": "سامانه خرید بلیط اتوبوس برون‌شهری آنلاین.",
     "tags": [
       56
@@ -3037,7 +3038,7 @@
   {
     "id": 169,
     "name": "کتابراه",
-    "mainLink": "https://ketabrah.ir",
+    "mainLink": "https://ketabrah.com/",
     "description": "کتابراه مرجع قانونی دانلود کتاب الکترونیک و کتاب صوتی با هزاران عنوان از نویسندگان و ناشران برتر که از طریق موبایل، تبلت و وب قابل دسترسی است.",
     "tags": [
       23,
@@ -3064,6 +3065,7 @@
     "id": 170,
     "name": "زوبین",
     "mainLink": "https://zoobin.net",
+    "pinLink": true,
     "description": "راهنمای خرید و مقایسه قیمت کالاهای دیجیتال.",
     "tags": [
       14,
@@ -3479,7 +3481,7 @@
   {
     "id": 190,
     "name": "یکتانت",
-    "mainLink": "https://yektanet.com",
+    "mainLink": "https://www.yektanet.ir/",
     "description": "بزرگترین پلتفرم تبلیغات آنلاین ایران. دسترسی به بیش از ۱۰۰ میلیون کاربر در معتبرترین رسانه‌های ایران",
     "tags": [
       58,
@@ -3566,7 +3568,7 @@
   {
     "id": 195,
     "name": "آچاره",
-    "mainLink": "https://achareh.ir",
+    "mainLink": "https://achareh.co/superapp",
     "description": "خدمات آنلاین و تعمیرات در منزل. بزرگ‌ترین اپلیکیشن خدمات شامل نظافت، تاسیسات، برقکاری، اسباب‌کشی و تعمیرات لوازم خانگی",
     "tags": [
       53,
@@ -3909,7 +3911,7 @@
   {
     "id": 214,
     "name": "هاست‌ایران",
-    "mainLink": "https://hostiran.com",
+    "mainLink": "https://hostiran.net/",
     "description": "ارائه‌دهنده خدمات هاست ابری و میزبانی وب با کیفیت ممتاز در ایران. هاست، دامنه، خدمات ابری، سرور مجازی و سرور اختصاصی",
     "tags": [
       60,
@@ -4016,7 +4018,7 @@
   {
     "id": 220,
     "name": "ورزش سه",
-    "mainLink": "https://varzesh3.com",
+    "mainLink": "https://www.varzesh3.ir/",
     "description": "پایگاه اطلاع‌رسانی ورزشی برای فارسی‌زبانان که اخبار حوزه ورزش شامل فوتبال، والیبال، بسکتبال و نتایج بازی‌ها و جداول لیگ‌های ورزشی را به‌صورت زنده ارائه می‌کند.",
     "tags": [
       57
@@ -4488,7 +4490,7 @@
   {
     "id": 246,
     "name": "سفرمارکت",
-    "mainLink": "https://safarmarket.ir",
+    "mainLink": "https://safarmarket.com/",
     "description": "سفرمارکت مارکت‌پلیس فروش بلیط هواپیما با تضمین کمترین قیمت. امکان مقایسه ۴۵ آژانس معتبر و خرید بهترین بلیط هواپیما. همچنین فروش بلیط قطار، تور و هتل.",
     "tags": [
       56
@@ -4598,7 +4600,7 @@
   {
     "id": 253,
     "name": "سروش‌پلاس",
-    "mainLink": "https://splus.ir",
+    "mainLink": "https://soroushplus.com/",
     "description": "پیام‌رسان سروش‌پلاس با بیش از ۳۵ میلیون کاربر، اپلیکیشن پیام‌رسان موبایل و دسکتاپ مبتنی بر ابر با تمرکز بر امنیت و سرعت. امکان چت شخصی و گروهی، کانال و تماس صوتی و تصویری.",
     "tags": [
       54,
@@ -4989,7 +4991,7 @@
   {
     "id": 272,
     "name": "دکتردکتر",
-    "mainLink": "https://drdr.ir",
+    "mainLink": "https://roobera.com/",
     "description": "سامانه نوبت‌دهی دکتردکتر؛ روش ساده گرفتن نوبت پزشک، مشاوره تلفنی یا آنلاین و خدمات آزمایشگاهی در محل.",
     "tags": [
       59
@@ -5908,6 +5910,7 @@
     "id": 320,
     "name": "نئوبک",
     "mainLink": "https://neoback.ir",
+    "pinLink": true,
     "description": "فضای توسعه نئو؛ راهنمای استفاده از فضای کدنویسی نئو برای آماده‌سازی سریع محیط توسعه بدون دردسر نصب و تنظیمات.",
     "tags": [
       18,
@@ -6067,7 +6070,7 @@
   {
     "id": 332,
     "name": "گپ جی‌پی‌تی",
-    "mainLink": "https://gapgpt.app",
+    "mainLink": "https://gapgpt.ir/",
     "description": "گپ جی‌پی‌تی یک سرویس رایگان چت با هوش مصنوعی فارسی است که امکان گفتگو با GPT-4o و ChatGPT-4 و همچنین تولید تصویر را بدون هزینه فراهم می‌کند.",
     "tags": [
       40
@@ -6337,7 +6340,7 @@
   {
     "id": 350,
     "name": "مانهوا تاور",
-    "mainLink": "https://manhwa-tower.ir",
+    "mainLink": "https://mt98.ir/",
     "description": "مرجع جدیدترین مانهواهای ترجمه‌شده فارسی با کیفیت بالا. دنبال کردن مانهواهای محبوب، نقد و بررسی و دانلود راحت.",
     "tags": [
       23,
@@ -7519,6 +7522,7 @@
     "id": 419,
     "name": "بانک رفاه",
     "mainLink": "https://refah-bank.ir",
+    "pinLink": true,
     "description": "بانک رفاه، خدمات بانکی کارگران.",
     "tags": [
       58,
@@ -8868,7 +8872,7 @@
   {
     "id": 510,
     "name": "دانشگاه آزاد اسلامی",
-    "mainLink": "https://iau.ac.ir",
+    "mainLink": "https://iau.ir/fa",
     "description": "دانشگاه آزاد اسلامی، بزرگترین دانشگاه کشور.",
     "tags": [
       4,
@@ -9184,7 +9188,7 @@
   {
     "id": 532,
     "name": "بیمه آسیا",
-    "mainLink": "https://bimehasia.com",
+    "mainLink": "https://bimehasia.ir/",
     "description": "بیمه آسیا، خدمات بیمه‌ای.",
     "tags": [
       58,
@@ -9197,7 +9201,7 @@
   {
     "id": 533,
     "name": "بیمیتو",
-    "mainLink": "https://bimito.com",
+    "mainLink": "https://www.azki.com/",
     "description": "",
     "tags": [
       58,

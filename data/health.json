@@ -1,0 +1,2476 @@
+{
+  "generatedAt": "2026-12-14T10:23:09Z",
+  "total": 556,
+  "summary": {
+    "ok": 322,
+    "www_normalized": 97,
+    "dead": 40,
+    "tls": 28,
+    "timeout": 19,
+    "cross_domain_move": 19,
+    "path_move": 18,
+    "blocked": 10,
+    "subdomain_move": 2,
+    "scheme_upgrade": 1
+  },
+  "sites": {
+    "1": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.downloadha.com/"
+    },
+    "2": {
+      "status": "moved",
+      "http": 302,
+      "finalUrl": "https://www.aparat.com/home"
+    },
+    "3": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.filimo.com/"
+    },
+    "4": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.namava.ir/main"
+    },
+    "5": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.digikala.com/"
+    },
+    "6": {
+      "status": "ok",
+      "http": 200
+    },
+    "7": {
+      "status": "dead",
+      "http": null,
+      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)"
+    },
+    "8": {
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
+    },
+    "9": {
+      "status": "ok",
+      "http": 200
+    },
+    "10": {
+      "status": "ok",
+      "http": 200
+    },
+    "11": {
+      "status": "ok",
+      "http": 200
+    },
+    "12": {
+      "status": "ok",
+      "http": 200
+    },
+    "13": {
+      "status": "ok",
+      "http": 200
+    },
+    "14": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.sheypoor.com/"
+    },
+    "15": {
+      "status": "ok",
+      "http": 200
+    },
+    "16": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://neshan.org/maps"
+    },
+    "17": {
+      "status": "ok",
+      "http": 200
+    },
+    "18": {
+      "status": "dead",
+      "http": null,
+      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)"
+    },
+    "19": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://donyayeserial-new1.top/"
+    },
+    "20": {
+      "status": "ok",
+      "http": 200
+    },
+    "21": {
+      "status": "ok",
+      "http": 200
+    },
+    "22": {
+      "status": "ok",
+      "http": 200
+    },
+    "23": {
+      "status": "ok",
+      "http": 200
+    },
+    "24": {
+      "status": "ok",
+      "http": 200
+    },
+    "25": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://animex.pro/"
+    },
+    "26": {
+      "status": "dead",
+      "http": null,
+      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)"
+    },
+    "27": {
+      "status": "ok",
+      "http": 200
+    },
+    "28": {
+      "status": "ok",
+      "http": 200
+    },
+    "29": {
+      "status": "ok",
+      "http": 200
+    },
+    "30": {
+      "status": "ok",
+      "http": 200
+    },
+    "31": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.rismoon.com/"
+    },
+    "32": {
+      "status": "ok",
+      "http": 200
+    },
+    "33": {
+      "status": "dead",
+      "http": null,
+      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)"
+    },
+    "34": {
+      "status": "ok",
+      "http": 200
+    },
+    "35": {
+      "status": "ok",
+      "http": 200
+    },
+    "36": {
+      "status": "ok",
+      "http": 200
+    },
+    "37": {
+      "status": "dead",
+      "http": null,
+      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)"
+    },
+    "38": {
+      "status": "dead",
+      "http": null,
+      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)"
+    },
+    "39": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.time.ir/"
+    },
+    "40": {
+      "status": "ok",
+      "http": 200
+    },
+    "41": {
+      "status": "ok",
+      "http": 200
+    },
+    "42": {
+      "status": "ok",
+      "http": 200
+    },
+    "43": {
+      "status": "dead",
+      "http": null,
+      "note": "connection failed: [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1081)"
+    },
+    "44": {
+      "status": "ok",
+      "http": 200
+    },
+    "45": {
+      "status": "ok",
+      "http": 200
+    },
+    "46": {
+      "status": "ok",
+      "http": 200
+    },
+    "47": {
+      "status": "ok",
+      "http": 200
+    },
+    "48": {
+      "status": "ok",
+      "http": 200
+    },
+    "49": {
+      "status": "ok",
+      "http": 200
+    },
+    "50": {
+      "status": "ok",
+      "http": 200
+    },
+    "51": {
+      "status": "ok",
+      "http": 200
+    },
+    "52": {
+      "status": "ok",
+      "http": 200
+    },
+    "53": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://pastehub.ir/"
+    },
+    "54": {
+      "status": "ok",
+      "http": 200
+    },
+    "55": {
+      "status": "ok",
+      "http": 200
+    },
+    "56": {
+      "status": "dead",
+      "http": null,
+      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)"
+    },
+    "57": {
+      "status": "ok",
+      "http": 200
+    },
+    "58": {
+      "status": "dead",
+      "http": 404,
+      "note": "HTTP 404"
+    },
+    "59": {
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
+    },
+    "60": {
+      "status": "ok",
+      "http": 200
+    },
+    "61": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://nixfile.com/fa/"
+    },
+    "62": {
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
+    },
+    "63": {
+      "status": "blocked",
+      "http": 503,
+      "note": "HTTP 503"
+    },
+    "64": {
+      "status": "blocked",
+      "http": 503,
+      "note": "HTTP 503"
+    },
+    "65": {
+      "status": "blocked",
+      "http": 503,
+      "note": "HTTP 503"
+    },
+    "66": {
+      "status": "ok",
+      "http": 200
+    },
+    "67": {
+      "status": "ok",
+      "http": 200
+    },
+    "68": {
+      "status": "ok",
+      "http": 200
+    },
+    "69": {
+      "status": "dead",
+      "http": null,
+      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)"
+    },
+    "70": {
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
+    },
+    "71": {
+      "status": "ok",
+      "http": 200
+    },
+    "72": {
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
+    },
+    "73": {
+      "status": "moved",
+      "http": 302,
+      "finalUrl": "https://www.daneshpaz.top/profile/"
+    },
+    "74": {
+      "status": "ok",
+      "http": 200
+    },
+    "75": {
+      "status": "ok",
+      "http": 200
+    },
+    "76": {
+      "status": "ok",
+      "http": 200
+    },
+    "77": {
+      "status": "ok",
+      "http": 200
+    },
+    "78": {
+      "status": "ok",
+      "http": 200
+    },
+    "79": {
+      "status": "ok",
+      "http": 200
+    },
+    "80": {
+      "status": "dead",
+      "http": 307,
+      "note": "redirect loop"
+    },
+    "81": {
+      "status": "ok",
+      "http": 200
+    },
+    "82": {
+      "status": "blocked",
+      "http": 403,
+      "note": "HTTP 403"
+    },
+    "83": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.yasdl.com/"
+    },
+    "84": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.farsroid.com/"
+    },
+    "85": {
+      "status": "ok",
+      "http": 200
+    },
+    "86": {
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
+    },
+    "87": {
+      "status": "ok",
+      "http": 200
+    },
+    "88": {
+      "status": "ok",
+      "http": 200
+    },
+    "89": {
+      "status": "ok",
+      "http": 200
+    },
+    "90": {
+      "status": "ok",
+      "http": 200
+    },
+    "91": {
+      "status": "blocked",
+      "http": 403,
+      "note": "HTTP 403"
+    },
+    "92": {
+      "status": "ok",
+      "http": 200
+    },
+    "93": {
+      "status": "ok",
+      "http": 200
+    },
+    "94": {
+      "status": "ok",
+      "http": 200
+    },
+    "95": {
+      "status": "ok",
+      "http": 200
+    },
+    "96": {
+      "status": "ok",
+      "http": 200
+    },
+    "97": {
+      "status": "ok",
+      "http": 200
+    },
+    "98": {
+      "status": "moved",
+      "http": 302,
+      "finalUrl": "https://my.gov.ir/dashboard"
+    },
+    "99": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.leader.ir/"
+    },
+    "100": {
+      "status": "ok",
+      "http": 200
+    },
+    "101": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.sabteahval.ir/"
+    },
+    "102": {
+      "status": "ok",
+      "http": 200
+    },
+    "103": {
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
+    },
+    "104": {
+      "status": "ok",
+      "http": 200
+    },
+    "105": {
+      "status": "ok",
+      "http": 200
+    },
+    "106": {
+      "status": "ok",
+      "http": 200
+    },
+    "107": {
+      "status": "tls",
+      "http": null,
+      "note": "certificate: certificate has expired"
+    },
+    "108": {
+      "status": "ok",
+      "http": 200
+    },
+    "109": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://zardfilm.in/home/"
+    },
+    "110": {
+      "status": "ok",
+      "http": 200
+    },
+    "111": {
+      "status": "dead",
+      "http": null,
+      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)"
+    },
+    "112": {
+      "status": "blocked",
+      "http": 503,
+      "note": "HTTP 503"
+    },
+    "113": {
+      "status": "ok",
+      "http": 200
+    },
+    "114": {
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
+    },
+    "115": {
+      "status": "ok",
+      "http": 200
+    },
+    "116": {
+      "status": "ok",
+      "http": 200
+    },
+    "117": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://open.musilon.com/"
+    },
+    "118": {
+      "status": "ok",
+      "http": 200
+    },
+    "119": {
+      "status": "ok",
+      "http": 200
+    },
+    "120": {
+      "status": "dead",
+      "http": null,
+      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)"
+    },
+    "121": {
+      "status": "tls",
+      "http": null,
+      "note": "certificate: unable to get local issuer certificate"
+    },
+    "122": {
+      "status": "ok",
+      "http": 200
+    },
+    "123": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.androidha.com/"
+    },
+    "124": {
+      "status": "ok",
+      "http": 200
+    },
+    "125": {
+      "status": "ok",
+      "http": 200
+    },
+    "126": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.p30day.ir/"
+    },
+    "127": {
+      "status": "ok",
+      "http": 200
+    },
+    "128": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.gapfilm.ir/"
+    },
+    "129": {
+      "status": "ok",
+      "http": 200
+    },
+    "130": {
+      "status": "ok",
+      "http": 200
+    },
+    "131": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.digitoon.tv/"
+    },
+    "132": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.irancartoon.com/site/"
+    },
+    "133": {
+      "status": "dead",
+      "http": null,
+      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)"
+    },
+    "134": {
+      "status": "ok",
+      "http": 200
+    },
+    "135": {
+      "status": "ok",
+      "http": 200
+    },
+    "136": {
+      "status": "ok",
+      "http": 200
+    },
+    "137": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.bamaclass.com/"
+    },
+    "138": {
+      "status": "ok",
+      "http": 200
+    },
+    "139": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.amoozesh.ir/"
+    },
+    "140": {
+      "status": "moved",
+      "http": 307,
+      "finalUrl": "https://www.zoomit.ir/"
+    },
+    "141": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.zoomon.ir/"
+    },
+    "142": {
+      "status": "moved",
+      "http": 307,
+      "finalUrl": "https://www.pedal.ir/"
+    },
+    "143": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.filmzi.com/"
+    },
+    "144": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.mehrnews.com/"
+    },
+    "145": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.irna.ir/"
+    },
+    "146": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.isna.ir/"
+    },
+    "147": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.ilna.ir/"
+    },
+    "148": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.shana.ir/"
+    },
+    "149": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.khabaronline.ir/"
+    },
+    "150": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.asriran.com/"
+    },
+    "151": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.yjc.ir/"
+    },
+    "152": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.kojaro.com/"
+    },
+    "153": {
+      "status": "moved",
+      "http": 302,
+      "finalUrl": "https://www.alibaba.ir/"
+    },
+    "154": {
+      "status": "ok",
+      "http": 200
+    },
+    "155": {
+      "status": "ok",
+      "http": 200
+    },
+    "156": {
+      "status": "ok",
+      "http": 200
+    },
+    "157": {
+      "status": "ok",
+      "http": 200
+    },
+    "158": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://payasafar.com/"
+    },
+    "159": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.raja.ir:443/"
+    },
+    "160": {
+      "status": "ok",
+      "http": 200
+    },
+    "161": {
+      "status": "dead",
+      "http": 301,
+      "note": "redirect loop"
+    },
+    "162": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.irantic.com/"
+    },
+    "163": {
+      "status": "ok",
+      "http": 200
+    },
+    "164": {
+      "status": "dead",
+      "http": 301,
+      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)"
+    },
+    "165": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.anten.ir/"
+    },
+    "166": {
+      "status": "ok",
+      "http": 200
+    },
+    "167": {
+      "status": "ok",
+      "http": 200
+    },
+    "168": {
+      "status": "ok",
+      "http": 200
+    },
+    "169": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://ketabrah.com/"
+    },
+    "170": {
+      "status": "moved",
+      "http": 302,
+      "finalUrl": "https://www.zoomit.ir/product/"
+    },
+    "171": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.technolife.com/"
+    },
+    "172": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.okala.com/"
+    },
+    "173": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.tosantechno.com/fa/"
+    },
+    "174": {
+      "status": "ok",
+      "http": 200
+    },
+    "175": {
+      "status": "ok",
+      "http": 200
+    },
+    "176": {
+      "status": "ok",
+      "http": 200
+    },
+    "177": {
+      "status": "ok",
+      "http": 200
+    },
+    "178": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.mydigipay.com/"
+    },
+    "179": {
+      "status": "tls",
+      "http": null,
+      "note": "certificate: unable to get local issuer certificate"
+    },
+    "180": {
+      "status": "ok",
+      "http": 200
+    },
+    "181": {
+      "status": "ok",
+      "http": 200
+    },
+    "182": {
+      "status": "dead",
+      "http": null,
+      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)"
+    },
+    "183": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.zarinpal.com/"
+    },
+    "184": {
+      "status": "tls",
+      "http": null,
+      "note": "certificate: certificate has expired"
+    },
+    "185": {
+      "status": "dead",
+      "http": 307,
+      "note": "redirect loop"
+    },
+    "186": {
+      "status": "ok",
+      "http": 200
+    },
+    "187": {
+      "status": "ok",
+      "http": 200
+    },
+    "188": {
+      "status": "moved",
+      "http": 302,
+      "finalUrl": "https://www.sabavision.com/"
+    },
+    "189": {
+      "status": "ok",
+      "http": 200
+    },
+    "190": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.yektanet.ir/"
+    },
+    "191": {
+      "status": "ok",
+      "http": 200
+    },
+    "192": {
+      "status": "ok",
+      "http": 200
+    },
+    "193": {
+      "status": "ok",
+      "http": 200
+    },
+    "194": {
+      "status": "ok",
+      "http": 200
+    },
+    "195": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://achareh.co/superapp"
+    },
+    "196": {
+      "status": "moved",
+      "http": 307,
+      "finalUrl": "https://sanjagh.pro/cities/%D8%AA%D9%87%D8%B1%D8%A7%D9%86"
+    },
+    "197": {
+      "status": "ok",
+      "http": 200
+    },
+    "198": {
+      "status": "ok",
+      "http": 200
+    },
+    "199": {
+      "status": "ok",
+      "http": 200
+    },
+    "200": {
+      "status": "ok",
+      "http": 200
+    },
+    "201": {
+      "status": "ok",
+      "http": 200
+    },
+    "202": {
+      "status": "ok",
+      "http": 200
+    },
+    "203": {
+      "status": "ok",
+      "http": 200
+    },
+    "204": {
+      "status": "ok",
+      "http": 200
+    },
+    "205": {
+      "status": "ok",
+      "http": 200
+    },
+    "206": {
+      "status": "ok",
+      "http": 200
+    },
+    "207": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.netafraz.com/"
+    },
+    "208": {
+      "status": "ok",
+      "http": 200
+    },
+    "209": {
+      "status": "ok",
+      "http": 200
+    },
+    "210": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.arvancloud.ir/fa"
+    },
+    "211": {
+      "status": "ok",
+      "http": 200
+    },
+    "212": {
+      "status": "ok",
+      "http": 200
+    },
+    "213": {
+      "status": "ok",
+      "http": 200
+    },
+    "214": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://hostiran.net/"
+    },
+    "215": {
+      "status": "ok",
+      "http": 200
+    },
+    "216": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.e-estekhdam.com/"
+    },
+    "217": {
+      "status": "ok",
+      "http": 200
+    },
+    "218": {
+      "status": "ok",
+      "http": 200
+    },
+    "219": {
+      "status": "dead",
+      "http": null,
+      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)"
+    },
+    "220": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.varzesh3.ir/"
+    },
+    "221": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.tarafdari.com/"
+    },
+    "222": {
+      "status": "ok",
+      "http": 200
+    },
+    "223": {
+      "status": "ok",
+      "http": 200
+    },
+    "224": {
+      "status": "ok",
+      "http": 200
+    },
+    "225": {
+      "status": "ok",
+      "http": 200
+    },
+    "226": {
+      "status": "ok",
+      "http": 200
+    },
+    "227": {
+      "status": "ok",
+      "http": 200
+    },
+    "228": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.limoonad.com/"
+    },
+    "229": {
+      "status": "ok",
+      "http": 200
+    },
+    "230": {
+      "status": "ok",
+      "http": 200
+    },
+    "231": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.daneshjooyar.com/"
+    },
+    "232": {
+      "status": "ok",
+      "http": 200
+    },
+    "233": {
+      "status": "ok",
+      "http": 200
+    },
+    "234": {
+      "status": "ok",
+      "http": 200
+    },
+    "235": {
+      "status": "ok",
+      "http": 200
+    },
+    "236": {
+      "status": "ok",
+      "http": 200
+    },
+    "237": {
+      "status": "ok",
+      "http": 200
+    },
+    "238": {
+      "status": "ok",
+      "http": 200
+    },
+    "239": {
+      "status": "ok",
+      "http": 200
+    },
+    "240": {
+      "status": "ok",
+      "http": 200
+    },
+    "241": {
+      "status": "ok",
+      "http": 200
+    },
+    "242": {
+      "status": "ok",
+      "http": 200
+    },
+    "243": {
+      "status": "ok",
+      "http": 200
+    },
+    "244": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.flytoday.ir/"
+    },
+    "245": {
+      "status": "ok",
+      "http": 200
+    },
+    "246": {
+      "status": "moved",
+      "http": 302,
+      "finalUrl": "https://safarmarket.com"
+    },
+    "247": {
+      "status": "ok",
+      "http": 200
+    },
+    "248": {
+      "status": "ok",
+      "http": 200
+    },
+    "249": {
+      "status": "ok",
+      "http": 200
+    },
+    "250": {
+      "status": "dead",
+      "http": null,
+      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)"
+    },
+    "251": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.heyvagroup.com/"
+    },
+    "252": {
+      "status": "ok",
+      "http": 200
+    },
+    "253": {
+      "status": "moved",
+      "http": 308,
+      "finalUrl": "https://soroushplus.com/"
+    },
+    "254": {
+      "status": "ok",
+      "http": 200
+    },
+    "255": {
+      "status": "ok",
+      "http": 200
+    },
+    "256": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.mp4.ir/"
+    },
+    "257": {
+      "status": "ok",
+      "http": 200
+    },
+    "258": {
+      "status": "moved",
+      "http": 308,
+      "finalUrl": "https://enama.ir/home/latest"
+    },
+    "259": {
+      "status": "ok",
+      "http": 200
+    },
+    "260": {
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
+    },
+    "261": {
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
+    },
+    "262": {
+      "status": "ok",
+      "http": 200
+    },
+    "263": {
+      "status": "ok",
+      "http": 200
+    },
+    "264": {
+      "status": "ok",
+      "http": 200
+    },
+    "265": {
+      "status": "dead",
+      "http": null,
+      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)"
+    },
+    "266": {
+      "status": "ok",
+      "http": 200
+    },
+    "267": {
+      "status": "ok",
+      "http": 200
+    },
+    "268": {
+      "status": "ok",
+      "http": 200
+    },
+    "269": {
+      "status": "ok",
+      "http": 200
+    },
+    "270": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.drsaina.com/"
+    },
+    "271": {
+      "status": "ok",
+      "http": 200
+    },
+    "272": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://roobera.com/"
+    },
+    "273": {
+      "status": "ok",
+      "http": 200
+    },
+    "274": {
+      "status": "ok",
+      "http": 200
+    },
+    "275": {
+      "status": "ok",
+      "http": 200
+    },
+    "276": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.paziresh24.com/"
+    },
+    "277": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.alodoctor.com/"
+    },
+    "278": {
+      "status": "ok",
+      "http": 200
+    },
+    "279": {
+      "status": "ok",
+      "http": 200
+    },
+    "280": {
+      "status": "ok",
+      "http": 200
+    },
+    "281": {
+      "status": "moved",
+      "http": 307,
+      "finalUrl": "https://www.zoomg.ir/"
+    },
+    "282": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.citna.ir/"
+    },
+    "283": {
+      "status": "ok",
+      "http": 200
+    },
+    "284": {
+      "status": "ok",
+      "http": 200
+    },
+    "285": {
+      "status": "ok",
+      "http": 200
+    },
+    "286": {
+      "status": "ok",
+      "http": 200
+    },
+    "287": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.delino.com/"
+    },
+    "288": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.digikalajet.com/"
+    },
+    "289": {
+      "status": "dead",
+      "http": 307,
+      "note": "redirect loop"
+    },
+    "290": {
+      "status": "ok",
+      "http": 200
+    },
+    "291": {
+      "status": "ok",
+      "http": 200
+    },
+    "292": {
+      "status": "ok",
+      "http": 200
+    },
+    "293": {
+      "status": "ok",
+      "http": 200
+    },
+    "294": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.khanoumi.com/"
+    },
+    "295": {
+      "status": "ok",
+      "http": 200
+    },
+    "296": {
+      "status": "ok",
+      "http": 200
+    },
+    "297": {
+      "status": "ok",
+      "http": 200
+    },
+    "298": {
+      "status": "moved",
+      "http": 302,
+      "finalUrl": "https://www.banimode.com/"
+    },
+    "299": {
+      "status": "ok",
+      "http": 200
+    },
+    "300": {
+      "status": "ok",
+      "http": 200
+    },
+    "301": {
+      "status": "ok",
+      "http": 200
+    },
+    "302": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.eboo.ir/"
+    },
+    "303": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.bahesab.ir/"
+    },
+    "304": {
+      "status": "ok",
+      "http": 200
+    },
+    "305": {
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
+    },
+    "306": {
+      "status": "ok",
+      "http": 200
+    },
+    "307": {
+      "status": "ok",
+      "http": 200
+    },
+    "308": {
+      "status": "ok",
+      "http": 200
+    },
+    "309": {
+      "status": "ok",
+      "http": 200
+    },
+    "310": {
+      "status": "ok",
+      "http": 200
+    },
+    "311": {
+      "status": "ok",
+      "http": 200
+    },
+    "312": {
+      "status": "ok",
+      "http": 200
+    },
+    "313": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.ninisite.com/"
+    },
+    "314": {
+      "status": "ok",
+      "http": 200
+    },
+    "315": {
+      "status": "ok",
+      "http": 200
+    },
+    "316": {
+      "status": "ok",
+      "http": 200
+    },
+    "317": {
+      "status": "dead",
+      "http": 307,
+      "note": "redirect loop"
+    },
+    "318": {
+      "status": "ok",
+      "http": 200
+    },
+    "319": {
+      "status": "ok",
+      "http": 200
+    },
+    "320": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://iotneo.net/neocloud/"
+    },
+    "321": {
+      "status": "dead",
+      "http": null,
+      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)"
+    },
+    "322": {
+      "status": "ok",
+      "http": 200
+    },
+    "323": {
+      "status": "dead",
+      "http": null,
+      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)"
+    },
+    "324": {
+      "status": "dead",
+      "http": null,
+      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)"
+    },
+    "325": {
+      "status": "moved",
+      "http": 302,
+      "finalUrl": "https://mail.iran.ir/nui/"
+    },
+    "326": {
+      "status": "moved",
+      "http": 302,
+      "finalUrl": "https://www.chmail.ir/nui/"
+    },
+    "327": {
+      "status": "ok",
+      "http": 200
+    },
+    "328": {
+      "status": "moved",
+      "http": 302,
+      "finalUrl": "https://bertinamail.com/login"
+    },
+    "329": {
+      "status": "ok",
+      "http": 200
+    },
+    "330": {
+      "status": "blocked",
+      "http": 301,
+      "note": "HTTP 409"
+    },
+    "331": {
+      "status": "ok",
+      "http": 200
+    },
+    "332": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://gapgpt.ir/"
+    },
+    "333": {
+      "status": "ok",
+      "http": 200
+    },
+    "334": {
+      "status": "ok",
+      "http": 200
+    },
+    "335": {
+      "status": "ok",
+      "http": 200
+    },
+    "336": {
+      "status": "ok",
+      "http": 200
+    },
+    "337": {
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
+    },
+    "338": {
+      "status": "dead",
+      "http": null,
+      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)"
+    },
+    "339": {
+      "status": "tls",
+      "http": null,
+      "note": "certificate: Hostname mismatch, certificate is not valid for 'niazroid.ir'."
+    },
+    "340": {
+      "status": "ok",
+      "http": 200
+    },
+    "341": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.alldriver.ir/"
+    },
+    "342": {
+      "status": "ok",
+      "http": 200
+    },
+    "343": {
+      "status": "ok",
+      "http": 200
+    },
+    "344": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.magbaazi.ir/"
+    },
+    "345": {
+      "status": "ok",
+      "http": 200
+    },
+    "346": {
+      "status": "ok",
+      "http": 200
+    },
+    "347": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.moderndls.com/"
+    },
+    "348": {
+      "status": "ok",
+      "http": 200
+    },
+    "349": {
+      "status": "ok",
+      "http": 200
+    },
+    "350": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://Mt98.ir/"
+    },
+    "351": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.ravkadeh.ir/"
+    },
+    "352": {
+      "status": "ok",
+      "http": 200
+    },
+    "353": {
+      "status": "ok",
+      "http": 200
+    },
+    "354": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.iranketab.ir/"
+    },
+    "355": {
+      "status": "dead",
+      "http": null,
+      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)"
+    },
+    "356": {
+      "status": "ok",
+      "http": 200
+    },
+    "357": {
+      "status": "ok",
+      "http": 200
+    },
+    "358": {
+      "status": "ok",
+      "http": 200
+    },
+    "359": {
+      "status": "ok",
+      "http": 200
+    },
+    "360": {
+      "status": "ok",
+      "http": 200
+    },
+    "361": {
+      "status": "ok",
+      "http": 200
+    },
+    "362": {
+      "status": "ok",
+      "http": 200
+    },
+    "363": {
+      "status": "dead",
+      "http": null,
+      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)"
+    },
+    "364": {
+      "status": "moved",
+      "http": 302,
+      "finalUrl": "https://tdmmo.xyz/login"
+    },
+    "365": {
+      "status": "dead",
+      "http": null,
+      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)"
+    },
+    "366": {
+      "status": "ok",
+      "http": 200
+    },
+    "367": {
+      "status": "blocked",
+      "http": 521,
+      "note": "HTTP 521"
+    },
+    "368": {
+      "status": "tls",
+      "http": null,
+      "note": "certificate: Hostname mismatch, certificate is not valid for 'uploadgirl.ir'."
+    },
+    "369": {
+      "status": "ok",
+      "http": 200
+    },
+    "370": {
+      "status": "dead",
+      "http": null,
+      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)"
+    },
+    "371": {
+      "status": "ok",
+      "http": 200
+    },
+    "372": {
+      "status": "ok",
+      "http": 200
+    },
+    "373": {
+      "status": "ok",
+      "http": 200
+    },
+    "374": {
+      "status": "ok",
+      "http": 200
+    },
+    "375": {
+      "status": "ok",
+      "http": 200
+    },
+    "376": {
+      "status": "ok",
+      "http": 200
+    },
+    "377": {
+      "status": "ok",
+      "http": 200
+    },
+    "378": {
+      "status": "ok",
+      "http": 200
+    },
+    "379": {
+      "status": "tls",
+      "http": null,
+      "note": "certificate: Hostname mismatch, certificate is not valid for 'chap.sch.ir'."
+    },
+    "380": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.uptvs.com/"
+    },
+    "381": {
+      "status": "tls",
+      "http": null,
+      "note": "certificate: unable to get local issuer certificate"
+    },
+    "382": {
+      "status": "dead",
+      "http": 301,
+      "note": "redirect loop"
+    },
+    "383": {
+      "status": "ok",
+      "http": 200
+    },
+    "384": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.ostadcar.ir/"
+    },
+    "385": {
+      "status": "moved",
+      "http": 302,
+      "finalUrl": "https://www.mizito.ir/"
+    },
+    "386": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.awatcloud.com/"
+    },
+    "387": {
+      "status": "moved",
+      "http": 302,
+      "finalUrl": "https://www.skyroom.online/"
+    },
+    "388": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.owj.io/"
+    },
+    "389": {
+      "status": "ok",
+      "http": 200
+    },
+    "390": {
+      "status": "ok",
+      "http": 200
+    },
+    "391": {
+      "status": "ok",
+      "http": 200
+    },
+    "392": {
+      "status": "ok",
+      "http": 200
+    },
+    "393": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.sharghdaily.com/"
+    },
+    "394": {
+      "status": "ok",
+      "http": 200
+    },
+    "395": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.entekhab.ir/"
+    },
+    "396": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.eghtesadonline.com/"
+    },
+    "397": {
+      "status": "ok",
+      "http": 200
+    },
+    "398": {
+      "status": "ok",
+      "http": 200
+    },
+    "399": {
+      "status": "ok",
+      "http": 200
+    },
+    "400": {
+      "status": "moved",
+      "http": 302,
+      "finalUrl": "https://inn.ir/news"
+    },
+    "401": {
+      "status": "dead",
+      "http": 307,
+      "note": "redirect loop"
+    },
+    "402": {
+      "status": "ok",
+      "http": 200
+    },
+    "403": {
+      "status": "ok",
+      "http": 200
+    },
+    "404": {
+      "status": "ok",
+      "http": 200
+    },
+    "405": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.rightel.ir/"
+    },
+    "406": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.shatel.ir/"
+    },
+    "407": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.tci.ir/"
+    },
+    "408": {
+      "status": "moved",
+      "http": 302,
+      "finalUrl": "https://www.hiweb.ir/"
+    },
+    "409": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.parsonline.com/"
+    },
+    "410": {
+      "status": "ok",
+      "http": 200
+    },
+    "411": {
+      "status": "ok",
+      "http": 200
+    },
+    "412": {
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
+    },
+    "413": {
+      "status": "ok",
+      "http": 200
+    },
+    "414": {
+      "status": "ok",
+      "http": 200
+    },
+    "415": {
+      "status": "ok",
+      "http": 200
+    },
+    "416": {
+      "status": "tls",
+      "http": null,
+      "note": "certificate: self-signed certificate in certificate chain"
+    },
+    "417": {
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
+    },
+    "418": {
+      "status": "tls",
+      "http": null,
+      "note": "certificate: unable to get local issuer certificate"
+    },
+    "419": {
+      "status": "moved",
+      "http": 302,
+      "finalUrl": "https://refah-bank.rkb24.ir"
+    },
+    "420": {
+      "status": "ok",
+      "http": 200
+    },
+    "421": {
+      "status": "timeout",
+      "http": 301,
+      "note": "no answer in 15s"
+    },
+    "422": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.bank-maskan.ir/"
+    },
+    "423": {
+      "status": "tls",
+      "http": null,
+      "note": "certificate: unable to get local issuer certificate"
+    },
+    "424": {
+      "status": "ok",
+      "http": 200
+    },
+    "425": {
+      "status": "tls",
+      "http": null,
+      "note": "certificate: self-signed certificate in certificate chain"
+    },
+    "426": {
+      "status": "tls",
+      "http": null,
+      "note": "certificate: self-signed certificate in certificate chain"
+    },
+    "427": {
+      "status": "moved",
+      "http": 302,
+      "finalUrl": "https://bsi.ir/Pages/Home.aspx"
+    },
+    "428": {
+      "status": "ok",
+      "http": 200
+    },
+    "429": {
+      "status": "tls",
+      "http": null,
+      "note": "certificate: unable to get local issuer certificate"
+    },
+    "430": {
+      "status": "ok",
+      "http": 200
+    },
+    "431": {
+      "status": "tls",
+      "http": null,
+      "note": "certificate: unable to get local issuer certificate"
+    },
+    "432": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.edbi.ir/"
+    },
+    "433": {
+      "status": "ok",
+      "http": 200
+    },
+    "434": {
+      "status": "tls",
+      "http": null,
+      "note": "certificate: self-signed certificate in certificate chain"
+    },
+    "435": {
+      "status": "tls",
+      "http": null,
+      "note": "certificate: unable to get local issuer certificate"
+    },
+    "436": {
+      "status": "tls",
+      "http": null,
+      "note": "certificate: unable to get local issuer certificate"
+    },
+    "437": {
+      "status": "ok",
+      "http": 200
+    },
+    "438": {
+      "status": "ok",
+      "http": 200
+    },
+    "439": {
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
+    },
+    "440": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.rqbank.ir/"
+    },
+    "441": {
+      "status": "ok",
+      "http": 200
+    },
+    "442": {
+      "status": "ok",
+      "http": 200
+    },
+    "443": {
+      "status": "dead",
+      "http": null,
+      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)"
+    },
+    "444": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.plan.ir/"
+    },
+    "445": {
+      "status": "ok",
+      "http": 200
+    },
+    "446": {
+      "status": "tls",
+      "http": null,
+      "note": "certificate: certificate has expired"
+    },
+    "447": {
+      "status": "blocked",
+      "http": 503,
+      "note": "HTTP 503"
+    },
+    "448": {
+      "status": "ok",
+      "http": 200
+    },
+    "449": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://avapedia.com/discover/"
+    },
+    "450": {
+      "status": "tls",
+      "http": null,
+      "note": "certificate: unable to get local issuer certificate"
+    },
+    "451": {
+      "status": "tls",
+      "http": null,
+      "note": "certificate: unable to get local issuer certificate"
+    },
+    "452": {
+      "status": "moved",
+      "http": 302,
+      "finalUrl": "https://e3.tax.gov.ir/Pages/HomePage"
+    },
+    "453": {
+      "status": "ok",
+      "http": 200
+    },
+    "454": {
+      "status": "moved",
+      "http": 307,
+      "finalUrl": "https://my.gov.ir/dashboard"
+    },
+    "455": {
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
+    },
+    "456": {
+      "status": "ok",
+      "http": 200
+    },
+    "457": {
+      "status": "ok",
+      "http": 200
+    },
+    "458": {
+      "status": "ok",
+      "http": 200
+    },
+    "459": {
+      "status": "ok",
+      "http": 200
+    },
+    "460": {
+      "status": "ok",
+      "http": 200
+    },
+    "461": {
+      "status": "ok",
+      "http": 200
+    },
+    "462": {
+      "status": "dead",
+      "http": 302,
+      "note": "HTTP 500"
+    },
+    "463": {
+      "status": "tls",
+      "http": null,
+      "note": "certificate: unable to get local issuer certificate"
+    },
+    "464": {
+      "status": "tls",
+      "http": null,
+      "note": "certificate: Hostname mismatch, certificate is not valid for 'cra.ir'."
+    },
+    "465": {
+      "status": "tls",
+      "http": null,
+      "note": "certificate: self-signed certificate"
+    },
+    "466": {
+      "status": "dead",
+      "http": 502,
+      "note": "HTTP 502"
+    },
+    "467": {
+      "status": "tls",
+      "http": null,
+      "note": "certificate: unable to get local issuer certificate"
+    },
+    "468": {
+      "status": "blocked",
+      "http": 301,
+      "note": "HTTP 503"
+    },
+    "469": {
+      "status": "ok",
+      "http": 200
+    },
+    "470": {
+      "status": "dead",
+      "http": null,
+      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)"
+    },
+    "471": {
+      "status": "ok",
+      "http": 200
+    },
+    "472": {
+      "status": "ok",
+      "http": 200
+    },
+    "473": {
+      "status": "ok",
+      "http": 200
+    },
+    "474": {
+      "status": "ok",
+      "http": 200
+    },
+    "475": {
+      "status": "ok",
+      "http": 200
+    },
+    "476": {
+      "status": "ok",
+      "http": 200
+    },
+    "477": {
+      "status": "ok",
+      "http": 200
+    },
+    "478": {
+      "status": "ok",
+      "http": 200
+    },
+    "479": {
+      "status": "ok",
+      "http": 200
+    },
+    "480": {
+      "status": "ok",
+      "http": 200
+    },
+    "481": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.pateh.com/"
+    },
+    "482": {
+      "status": "ok",
+      "http": 200
+    },
+    "483": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.booking.ir/"
+    },
+    "484": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.jajiga.com/"
+    },
+    "485": {
+      "status": "ok",
+      "http": 200
+    },
+    "486": {
+      "status": "ok",
+      "http": 200
+    },
+    "487": {
+      "status": "tls",
+      "http": null,
+      "note": "certificate: unable to get local issuer certificate"
+    },
+    "488": {
+      "status": "ok",
+      "http": 200
+    },
+    "489": {
+      "status": "ok",
+      "http": 200
+    },
+    "490": {
+      "status": "moved",
+      "http": 307,
+      "finalUrl": "https://takhfifan.com/tehran"
+    },
+    "491": {
+      "status": "ok",
+      "http": 200
+    },
+    "492": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.salamati24.com/fa"
+    },
+    "493": {
+      "status": "ok",
+      "http": 200
+    },
+    "494": {
+      "status": "ok",
+      "http": 200
+    },
+    "495": {
+      "status": "ok",
+      "http": 200
+    },
+    "496": {
+      "status": "ok",
+      "http": 200
+    },
+    "497": {
+      "status": "ok",
+      "http": 200
+    },
+    "498": {
+      "status": "ok",
+      "http": 200
+    },
+    "499": {
+      "status": "ok",
+      "http": 200
+    },
+    "500": {
+      "status": "ok",
+      "http": 200
+    },
+    "501": {
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
+    },
+    "502": {
+      "status": "ok",
+      "http": 200
+    },
+    "503": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.modiseh.com/"
+    },
+    "504": {
+      "status": "ok",
+      "http": 200
+    },
+    "505": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.noormags.ir/"
+    },
+    "506": {
+      "status": "ok",
+      "http": 200
+    },
+    "507": {
+      "status": "ok",
+      "http": 200
+    },
+    "508": {
+      "status": "ok",
+      "http": 200
+    },
+    "509": {
+      "status": "dead",
+      "http": 301,
+      "note": "redirect loop"
+    },
+    "510": {
+      "status": "moved",
+      "http": 302,
+      "finalUrl": "https://iau.ir/fa"
+    },
+    "511": {
+      "status": "ok",
+      "http": 200
+    },
+    "512": {
+      "status": "moved",
+      "http": 302,
+      "finalUrl": "https://www.sharif.ir/"
+    },
+    "513": {
+      "status": "ok",
+      "http": 200
+    },
+    "514": {
+      "status": "ok",
+      "http": 200
+    },
+    "515": {
+      "status": "moved",
+      "http": 302,
+      "finalUrl": "https://motahari.ac.ir/fa"
+    },
+    "516": {
+      "status": "moved",
+      "http": 302,
+      "finalUrl": "https://atu.ac.ir/fa"
+    },
+    "517": {
+      "status": "ok",
+      "http": 200
+    },
+    "518": {
+      "status": "dead",
+      "http": 307,
+      "note": "redirect loop"
+    },
+    "519": {
+      "status": "ok",
+      "http": 200
+    },
+    "520": {
+      "status": "ok",
+      "http": 200
+    },
+    "521": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.ui.ac.ir"
+    },
+    "522": {
+      "status": "ok",
+      "http": 200
+    },
+    "523": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.uast.ac.ir/fa"
+    },
+    "524": {
+      "status": "tls",
+      "http": null,
+      "note": "certificate: unable to get local issuer certificate"
+    },
+    "525": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://iraninsurance.ir/home"
+    },
+    "526": {
+      "status": "ok",
+      "http": 200
+    },
+    "527": {
+      "status": "ok",
+      "http": 200
+    },
+    "528": {
+      "status": "ok",
+      "http": 200
+    },
+    "529": {
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
+    },
+    "530": {
+      "status": "ok",
+      "http": 200
+    },
+    "531": {
+      "status": "ok",
+      "http": 200
+    },
+    "532": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://bimehasia.ir/"
+    },
+    "533": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.azki.com/"
+    },
+    "534": {
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.azki.com/"
+    },
+    "535": {
+      "status": "dead",
+      "http": 307,
+      "note": "redirect loop"
+    },
+    "536": {
+      "status": "ok",
+      "http": 200
+    },
+    "537": {
+      "status": "ok",
+      "http": 200
+    },
+    "538": {
+      "status": "ok",
+      "http": 200
+    },
+    "539": {
+      "status": "tls",
+      "http": null,
+      "note": "certificate: certificate has expired"
+    },
+    "540": {
+      "status": "ok",
+      "http": 200
+    },
+    "541": {
+      "status": "ok",
+      "http": 200
+    },
+    "542": {
+      "status": "ok",
+      "http": 200
+    },
+    "543": {
+      "status": "ok",
+      "http": 200
+    },
+    "544": {
+      "status": "ok",
+      "http": 200
+    },
+    "545": {
+      "status": "ok",
+      "http": 200
+    },
+    "546": {
+      "status": "ok",
+      "http": 200
+    },
+    "547": {
+      "status": "ok",
+      "http": 200
+    },
+    "548": {
+      "status": "ok",
+      "http": 200
+    },
+    "549": {
+      "status": "ok",
+      "http": 200
+    },
+    "550": {
+      "status": "ok",
+      "http": 200
+    },
+    "551": {
+      "status": "ok",
+      "http": 200
+    },
+    "552": {
+      "status": "ok",
+      "http": 200
+    },
+    "553": {
+      "status": "ok",
+      "http": 200
+    },
+    "554": {
+      "status": "ok",
+      "http": 200
+    },
+    "555": {
+      "status": "ok",
+      "http": 200
+    },
+    "556": {
+      "status": "ok",
+      "http": 200
+    }
+  }
+}

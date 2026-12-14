@@ -139,6 +139,45 @@
     }
 
     // ──────────────────────────────────
+    // Health status from the nightly link check
+    // ──────────────────────────────────
+    // Only statuses that are true no matter where the check ran. "blocked",
+    // "timeout" and "dns" are usually just a geo/DNS wall in front of the
+    // GitHub runner, not a broken site, so they are never shown as down.
+    const DOWN_HEALTH_STATUSES = { dead: 'از کار افتاده', tls: 'خطای گواهی SSL' };
+    const HEALTH_MAX_AGE_MS = 3 * 24 * 60 * 60 * 1000;
+    let healthSites = new Map();
+    let healthCheckedOn = '';
+
+    async function loadHealthData() {
+        try {
+            const res = await fetch('data/health.json', { cache: 'no-cache' });
+            if (!res.ok) return;
+            const data = await res.json();
+            if (!data || !data.sites || !data.generatedAt) return;
+            const generated = Date.parse(data.generatedAt);
+            // A stale report would keep a "down" label on a site that has since
+            // recovered, so an old snapshot is ignored entirely.
+            if (!generated || Date.now() - generated > HEALTH_MAX_AGE_MS) return;
+            healthCheckedOn = String(data.generatedAt).slice(0, 10);
+            healthSites = new Map(
+                Object.entries(data.sites).map(([id, entry]) => [Number(id), entry])
+            );
+        } catch (e) {
+            // health.json is optional: without it the directory behaves as before
+        }
+    }
+
+    function getStatusBadge(siteId) {
+        const entry = healthSites.get(siteId);
+        const label = entry && DOWN_HEALTH_STATUSES[entry.status];
+        if (!label) return '';
+        const code = entry.http ? ` — کد ${entry.http}` : '';
+        const title = `${label}${code} · بررسی ${healthCheckedOn}`;
+        return `<span class="status-badge down" title="${escapeHtml(title)}">قطع شده</span>`;
+    }
+
+    // ──────────────────────────────────
     // Load Data
     // ──────────────────────────────────
     async function loadSitesData() {
@@ -161,6 +200,7 @@
             const response = await fetch('data/sites.json');
             if (!response.ok) throw new Error('خطا در بارگذاری داده‌ها');
             sitesData = await response.json();
+            await loadHealthData();
             loadMetaData();
             init();
         } catch (error) {
@@ -679,8 +719,10 @@
                 }
             }
 
+            const statusBadge = getStatusBadge(site.id);
+
             const card = document.createElement('div');
-            card.className = `site-card visible${isExpanded ? ' expanded' : ''}${isRec ? ' recommended' : ''}`;
+            card.className = `site-card visible${isExpanded ? ' expanded' : ''}${isRec ? ' recommended' : ''}${statusBadge ? ' site-down' : ''}`;
             card.setAttribute('data-id', site.id);
             card.style.animationDelay = `${Math.min(index * 0.04, 1.2)}s`;
 
@@ -754,7 +796,7 @@
                         </button>
                         <div class="card-info">
                             <div class="card-name">${escapeHtml(site.name)}</div>
-                            <div class="card-tags-row">${recBadge}${tagsMiniHtml}</div>
+                            <div class="card-tags-row">${statusBadge}${recBadge}${tagsMiniHtml}</div>
                         </div>
                         <div class="card-actions">
                             <a href="${escapeHtml(goLink)}"
