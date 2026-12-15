@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-14T10:46:52Z",
+  "generatedAt": "2026-12-15T21:53:21Z",
   "total": 556,
   "summary": {
-    "ok": 290,
-    "www_normalized": 85,
+    "ok": 289,
+    "www_normalized": 83,
     "timeout": 77,
-    "dns": 27,
-    "blocked": 27,
-    "dead": 22,
+    "blocked": 29,
+    "dns": 26,
+    "dead": 24,
     "path_move": 12,
     "tls": 12,
     "cross_domain_move": 2,
@@ -54,9 +54,8 @@
       "http": 200
     },
     "9": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "10": {
       "status": "ok",
@@ -215,9 +214,8 @@
       "http": 200
     },
     "46": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "47": {
       "status": "ok",
@@ -431,8 +429,9 @@
       "note": "no answer in 15s"
     },
     "95": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "96": {
       "status": "ok",
@@ -702,9 +701,8 @@
       "finalUrl": "https://www.alibaba.ir/"
     },
     "154": {
-      "status": "blocked",
-      "http": 503,
-      "note": "HTTP 503"
+      "status": "ok",
+      "http": 200
     },
     "155": {
       "status": "ok",
@@ -783,9 +781,9 @@
       "finalUrl": "https://www.technolife.com/"
     },
     "172": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.okala.com/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "173": {
       "status": "moved",
@@ -879,8 +877,9 @@
       "note": "HTTP 403"
     },
     "193": {
-      "status": "ok",
-      "http": 200
+      "status": "dead",
+      "http": 500,
+      "note": "HTTP 500"
     },
     "194": {
       "status": "ok",
@@ -1052,8 +1051,9 @@
       "http": 200
     },
     "234": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "235": {
       "status": "ok",
@@ -1074,9 +1074,8 @@
       "note": "no answer in 15s"
     },
     "239": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "240": {
       "status": "ok",
@@ -1208,9 +1207,9 @@
       "http": 200
     },
     "270": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.drsaina.com/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "271": {
       "status": "ok",
@@ -1238,9 +1237,9 @@
       "finalUrl": "https://www.paziresh24.com/"
     },
     "277": {
-      "status": "timeout",
+      "status": "moved",
       "http": 301,
-      "note": "no answer in 15s"
+      "finalUrl": "https://www.alodoctor.com/"
     },
     "278": {
       "status": "ok",
@@ -1547,9 +1546,9 @@
       "http": 200
     },
     "347": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.moderndls.com/"
+      "status": "blocked",
+      "http": 418,
+      "note": "HTTP 418"
     },
     "348": {
       "status": "ok",
@@ -2067,8 +2066,9 @@
       "note": "no answer in 15s"
     },
     "460": {
-      "status": "ok",
-      "http": 200
+      "status": "dead",
+      "http": 502,
+      "note": "HTTP 502"
     },
     "461": {
       "status": "dead",
@@ -2248,8 +2248,9 @@
       "http": 200
     },
     "500": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 403,
+      "note": "HTTP 403"
     },
     "501": {
       "status": "timeout",
@@ -2284,9 +2285,8 @@
       "http": 200
     },
     "508": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "509": {
       "status": "dead",
@@ -2299,8 +2299,9 @@
       "note": "HTTP 403"
     },
     "511": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 403,
+      "note": "HTTP 403"
     },
     "512": {
       "status": "timeout",
@@ -2323,9 +2324,9 @@
       "finalUrl": "https://motahari.ac.ir/fa"
     },
     "516": {
-      "status": "dns",
+      "status": "timeout",
       "http": null,
-      "note": "domain does not resolve"
+      "note": "no answer in 15s"
     },
     "517": {
       "status": "ok",
