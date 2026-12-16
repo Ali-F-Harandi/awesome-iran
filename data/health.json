@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-15T21:53:21Z",
+  "generatedAt": "2026-12-16T13:38:49Z",
   "total": 556,
   "summary": {
-    "ok": 289,
-    "www_normalized": 83,
-    "timeout": 77,
+    "ok": 286,
+    "timeout": 85,
+    "www_normalized": 80,
     "blocked": 29,
     "dns": 26,
-    "dead": 24,
+    "dead": 22,
     "path_move": 12,
-    "tls": 12,
-    "cross_domain_move": 2,
+    "tls": 11,
+    "cross_domain_move": 3,
     "scheme_upgrade": 1,
     "subdomain_move": 1
   },
@@ -178,9 +178,9 @@
       "note": "domain does not resolve"
     },
     "38": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.namasha.com/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "39": {
       "status": "moved",
@@ -251,8 +251,9 @@
       "http": 200
     },
     "55": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "56": {
       "status": "ok",
@@ -370,8 +371,9 @@
       "http": 200
     },
     "82": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 403,
+      "note": "HTTP 403"
     },
     "83": {
       "status": "moved",
@@ -379,9 +381,9 @@
       "finalUrl": "https://www.yasdl.com/"
     },
     "84": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.farsroid.com/"
+      "status": "blocked",
+      "http": 403,
+      "note": "HTTP 403"
     },
     "85": {
       "status": "ok",
@@ -409,9 +411,9 @@
       "http": 200
     },
     "91": {
-      "status": "blocked",
-      "http": 403,
-      "note": "HTTP 403"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "92": {
       "status": "dead",
@@ -429,9 +431,8 @@
       "note": "no answer in 15s"
     },
     "95": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "96": {
       "status": "ok",
@@ -681,14 +682,14 @@
       "finalUrl": "https://www.khabaronline.ir/"
     },
     "150": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.asriran.com/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "151": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.yjc.ir/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "152": {
       "status": "moved",
@@ -701,8 +702,9 @@
       "finalUrl": "https://www.alibaba.ir/"
     },
     "154": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 503,
+      "note": "HTTP 503"
     },
     "155": {
       "status": "ok",
@@ -781,9 +783,9 @@
       "finalUrl": "https://www.technolife.com/"
     },
     "172": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.okala.com/"
     },
     "173": {
       "status": "moved",
@@ -877,9 +879,8 @@
       "note": "HTTP 403"
     },
     "193": {
-      "status": "dead",
-      "http": 500,
-      "note": "HTTP 500"
+      "status": "ok",
+      "http": 200
     },
     "194": {
       "status": "ok",
@@ -1069,9 +1070,8 @@
       "http": 200
     },
     "238": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "239": {
       "status": "ok",
@@ -1207,9 +1207,9 @@
       "http": 200
     },
     "270": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.drsaina.com/"
     },
     "271": {
       "status": "ok",
@@ -1242,8 +1242,9 @@
       "finalUrl": "https://www.alodoctor.com/"
     },
     "278": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "279": {
       "status": "ok",
@@ -1425,9 +1426,9 @@
       "http": 200
     },
     "320": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://iotneo.net/neocloud/"
     },
     "321": {
       "status": "dns",
@@ -1546,9 +1547,9 @@
       "http": 200
     },
     "347": {
-      "status": "blocked",
-      "http": 418,
-      "note": "HTTP 418"
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.moderndls.com/"
     },
     "348": {
       "status": "ok",
@@ -1641,9 +1642,9 @@
       "note": "HTTP 521"
     },
     "368": {
-      "status": "tls",
+      "status": "timeout",
       "http": null,
-      "note": "certificate: Hostname mismatch, certificate is not valid for 'uploadgirl.ir'."
+      "note": "no answer in 15s"
     },
     "369": {
       "status": "ok",
@@ -1720,9 +1721,9 @@
       "finalUrl": "https://www.mizito.ir/"
     },
     "386": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.awatcloud.com/"
     },
     "387": {
       "status": "moved",
@@ -1761,14 +1762,14 @@
       "http": 200
     },
     "395": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.entekhab.ir/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "396": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.eghtesadonline.com/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "397": {
       "status": "ok",
@@ -1865,9 +1866,9 @@
       "note": "no answer in 15s"
     },
     "418": {
-      "status": "dead",
+      "status": "timeout",
       "http": null,
-      "note": "connection failed: [Errno 111] Connection refused"
+      "note": "no answer in 15s"
     },
     "419": {
       "status": "timeout",
@@ -2032,8 +2033,9 @@
       "note": "no answer in 15s"
     },
     "453": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "454": {
       "status": "timeout",
@@ -2066,9 +2068,8 @@
       "note": "no answer in 15s"
     },
     "460": {
-      "status": "dead",
-      "http": 502,
-      "note": "HTTP 502"
+      "status": "ok",
+      "http": 200
     },
     "461": {
       "status": "dead",
@@ -2299,9 +2300,8 @@
       "note": "HTTP 403"
     },
     "511": {
-      "status": "blocked",
-      "http": 403,
-      "note": "HTTP 403"
+      "status": "ok",
+      "http": 200
     },
     "512": {
       "status": "timeout",
@@ -2329,8 +2329,9 @@
       "note": "no answer in 15s"
     },
     "517": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "518": {
       "status": "dead",
@@ -2406,13 +2407,14 @@
       "note": "no answer in 15s"
     },
     "533": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "534": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.azki.com/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "535": {
       "status": "dead",
@@ -2482,8 +2484,9 @@
       "http": 200
     },
     "551": {
-      "status": "ok",
-      "http": 200
+      "status": "dead",
+      "http": null,
+      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)"
     },
     "552": {
       "status": "ok",
