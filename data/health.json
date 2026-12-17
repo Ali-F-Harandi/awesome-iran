@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-16T13:38:49Z",
+  "generatedAt": "2026-12-17T08:39:03Z",
   "total": 556,
   "summary": {
-    "ok": 286,
+    "ok": 288,
     "timeout": 85,
-    "www_normalized": 80,
-    "blocked": 29,
-    "dns": 26,
-    "dead": 22,
+    "www_normalized": 81,
+    "dns": 28,
+    "blocked": 27,
+    "dead": 20,
     "path_move": 12,
-    "tls": 11,
+    "tls": 10,
     "cross_domain_move": 3,
     "scheme_upgrade": 1,
     "subdomain_move": 1
@@ -122,8 +122,9 @@
       "http": 200
     },
     "25": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "26": {
       "status": "dns",
@@ -197,8 +198,9 @@
       "note": "no answer in 15s"
     },
     "42": {
-      "status": "ok",
-      "http": 200
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "43": {
       "status": "timeout",
@@ -381,9 +383,9 @@
       "finalUrl": "https://www.yasdl.com/"
     },
     "84": {
-      "status": "blocked",
-      "http": 403,
-      "note": "HTTP 403"
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.farsroid.com/"
     },
     "85": {
       "status": "ok",
@@ -702,9 +704,8 @@
       "finalUrl": "https://www.alibaba.ir/"
     },
     "154": {
-      "status": "blocked",
-      "http": 503,
-      "note": "HTTP 503"
+      "status": "ok",
+      "http": 200
     },
     "155": {
       "status": "ok",
@@ -1242,9 +1243,8 @@
       "finalUrl": "https://www.alodoctor.com/"
     },
     "278": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "279": {
       "status": "ok",
@@ -1512,9 +1512,9 @@
       "note": "domain does not resolve"
     },
     "339": {
-      "status": "tls",
+      "status": "dns",
       "http": null,
-      "note": "certificate: Hostname mismatch, certificate is not valid for 'niazroid.ir'."
+      "note": "domain does not resolve"
     },
     "340": {
       "status": "ok",
@@ -1596,9 +1596,8 @@
       "http": 200
     },
     "358": {
-      "status": "dead",
-      "http": null,
-      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)"
+      "status": "ok",
+      "http": 200
     },
     "359": {
       "status": "ok",
@@ -2119,7 +2118,7 @@
     "470": {
       "status": "dead",
       "http": null,
-      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)"
+      "note": "connection failed: [Errno 104] Connection reset by peer"
     },
     "471": {
       "status": "timeout",
@@ -2300,8 +2299,9 @@
       "note": "HTTP 403"
     },
     "511": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "512": {
       "status": "timeout",
@@ -2329,9 +2329,8 @@
       "note": "no answer in 15s"
     },
     "517": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "518": {
       "status": "dead",
@@ -2417,9 +2416,8 @@
       "note": "no answer in 15s"
     },
     "535": {
-      "status": "dead",
-      "http": 307,
-      "note": "redirect loop"
+      "status": "ok",
+      "http": 200
     },
     "536": {
       "status": "ok",
