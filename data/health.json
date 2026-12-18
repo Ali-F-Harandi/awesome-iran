@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-17T08:39:03Z",
+  "generatedAt": "2026-12-18T08:30:30Z",
   "total": 556,
   "summary": {
-    "ok": 288,
-    "timeout": 85,
+    "ok": 291,
+    "timeout": 84,
     "www_normalized": 81,
-    "dns": 28,
-    "blocked": 27,
-    "dead": 20,
-    "path_move": 12,
+    "blocked": 29,
+    "dns": 27,
+    "dead": 18,
+    "path_move": 11,
     "tls": 10,
     "cross_domain_move": 3,
     "scheme_upgrade": 1,
@@ -122,9 +122,8 @@
       "http": 200
     },
     "25": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "26": {
       "status": "dns",
@@ -198,9 +197,8 @@
       "note": "no answer in 15s"
     },
     "42": {
-      "status": "dns",
-      "http": null,
-      "note": "domain does not resolve"
+      "status": "ok",
+      "http": 200
     },
     "43": {
       "status": "timeout",
@@ -704,8 +702,9 @@
       "finalUrl": "https://www.alibaba.ir/"
     },
     "154": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 503,
+      "note": "HTTP 503"
     },
     "155": {
       "status": "ok",
@@ -734,9 +733,9 @@
       "http": 200
     },
     "161": {
-      "status": "dead",
+      "status": "moved",
       "http": 301,
-      "note": "redirect loop"
+      "finalUrl": "https://www.tiwall.com/"
     },
     "162": {
       "status": "dead",
@@ -789,9 +788,9 @@
       "finalUrl": "https://www.okala.com/"
     },
     "173": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.tosantechno.com/fa/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "174": {
       "status": "ok",
@@ -1053,9 +1052,8 @@
       "http": 200
     },
     "234": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "235": {
       "status": "ok",
@@ -1310,9 +1308,8 @@
       "note": "HTTP 403"
     },
     "293": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "294": {
       "status": "moved",
@@ -1788,9 +1785,8 @@
       "finalUrl": "https://inn.ir/news"
     },
     "401": {
-      "status": "dead",
-      "http": 307,
-      "note": "redirect loop"
+      "status": "ok",
+      "http": 200
     },
     "402": {
       "status": "ok",
@@ -2012,9 +2008,9 @@
       "http": 200
     },
     "449": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://avapedia.com/discover/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "450": {
       "status": "timeout",
@@ -2118,7 +2114,7 @@
     "470": {
       "status": "dead",
       "http": null,
-      "note": "connection failed: [Errno 104] Connection reset by peer"
+      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)"
     },
     "471": {
       "status": "timeout",
@@ -2299,9 +2295,9 @@
       "note": "HTTP 403"
     },
     "511": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "blocked",
+      "http": 403,
+      "note": "HTTP 403"
     },
     "512": {
       "status": "timeout",
@@ -2329,8 +2325,9 @@
       "note": "no answer in 15s"
     },
     "517": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "518": {
       "status": "dead",
