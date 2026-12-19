@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-18T08:30:30Z",
+  "generatedAt": "2026-12-19T08:06:36Z",
   "total": 556,
   "summary": {
-    "ok": 291,
-    "timeout": 84,
+    "ok": 288,
     "www_normalized": 81,
-    "blocked": 29,
-    "dns": 27,
-    "dead": 18,
+    "timeout": 81,
+    "blocked": 34,
+    "dns": 28,
+    "dead": 19,
     "path_move": 11,
     "tls": 10,
-    "cross_domain_move": 3,
+    "cross_domain_move": 2,
     "scheme_upgrade": 1,
     "subdomain_move": 1
   },
@@ -97,9 +97,9 @@
       "note": "domain does not resolve"
     },
     "19": {
-      "status": "moved",
+      "status": "blocked",
       "http": 301,
-      "finalUrl": "https://donyayeserial-new1.top/"
+      "note": "HTTP 418"
     },
     "20": {
       "status": "ok",
@@ -222,8 +222,9 @@
       "http": 200
     },
     "48": {
-      "status": "ok",
-      "http": 200
+      "status": "dead",
+      "http": null,
+      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)"
     },
     "49": {
       "status": "ok",
@@ -306,12 +307,14 @@
       "http": 200
     },
     "67": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 403,
+      "note": "HTTP 403"
     },
     "68": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 403,
+      "note": "HTTP 403"
     },
     "69": {
       "status": "dns",
@@ -324,8 +327,9 @@
       "note": "domain does not resolve"
     },
     "71": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 403,
+      "note": "HTTP 403"
     },
     "72": {
       "status": "dns",
@@ -333,9 +337,9 @@
       "note": "domain does not resolve"
     },
     "73": {
-      "status": "moved",
-      "http": 302,
-      "finalUrl": "https://www.daneshpaz.top/profile/"
+      "status": "blocked",
+      "http": 403,
+      "note": "HTTP 403"
     },
     "74": {
       "status": "ok",
@@ -702,9 +706,8 @@
       "finalUrl": "https://www.alibaba.ir/"
     },
     "154": {
-      "status": "blocked",
-      "http": 503,
-      "note": "HTTP 503"
+      "status": "ok",
+      "http": 200
     },
     "155": {
       "status": "ok",
@@ -788,9 +791,9 @@
       "finalUrl": "https://www.okala.com/"
     },
     "173": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.tosantechno.com/fa/"
     },
     "174": {
       "status": "ok",
@@ -1668,8 +1671,9 @@
       "http": 200
     },
     "375": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "376": {
       "status": "ok",
@@ -1722,9 +1726,8 @@
       "finalUrl": "https://www.awatcloud.com/"
     },
     "387": {
-      "status": "moved",
-      "http": 302,
-      "finalUrl": "https://www.skyroom.online/"
+      "status": "ok",
+      "http": 200
     },
     "388": {
       "status": "moved",
@@ -2008,9 +2011,9 @@
       "http": 200
     },
     "449": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://avapedia.com/discover/"
     },
     "450": {
       "status": "timeout",
@@ -2320,14 +2323,13 @@
       "finalUrl": "https://motahari.ac.ir/fa"
     },
     "516": {
-      "status": "timeout",
+      "status": "dns",
       "http": null,
-      "note": "no answer in 15s"
+      "note": "domain does not resolve"
     },
     "517": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "518": {
       "status": "dead",
@@ -2471,8 +2473,9 @@
       "http": 200
     },
     "549": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 403,
+      "note": "HTTP 403"
     },
     "550": {
       "status": "ok",
