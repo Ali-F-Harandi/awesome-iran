@@ -182,5 +182,17 @@
       "https://azki.com/",
       "https://www.azki.com/"
     ]
+  },
+  {
+    "siteId": 25,
+    "name": "انیمکس",
+    "oldUrl": "https://animex.pro/",
+    "newUrl": "https://animex.ing/",
+    "kind": "cross_domain_move",
+    "detectedAt": "2026-12-20",
+    "chain": [
+      "https://animex.pro/",
+      "https://animex.ing/"
+    ]
   }
 ]

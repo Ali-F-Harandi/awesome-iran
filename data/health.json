@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-19T08:06:36Z",
+  "generatedAt": "2026-12-20T08:24:31Z",
   "total": 556,
   "summary": {
-    "ok": 288,
-    "www_normalized": 81,
-    "timeout": 81,
-    "blocked": 34,
+    "ok": 285,
+    "timeout": 84,
+    "www_normalized": 80,
+    "blocked": 33,
     "dns": 28,
-    "dead": 19,
+    "dead": 20,
     "path_move": 11,
     "tls": 10,
-    "cross_domain_move": 2,
+    "cross_domain_move": 3,
     "scheme_upgrade": 1,
     "subdomain_move": 1
   },
@@ -122,8 +122,9 @@
       "http": 200
     },
     "25": {
-      "status": "ok",
-      "http": 200
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://animex.ing/"
     },
     "26": {
       "status": "dns",
@@ -288,14 +289,14 @@
       "note": "domain does not resolve"
     },
     "63": {
-      "status": "blocked",
-      "http": 503,
-      "note": "HTTP 503"
+      "status": "dead",
+      "http": null,
+      "note": "connection failed: [Errno 104] Connection reset by peer"
     },
     "64": {
-      "status": "blocked",
-      "http": 503,
-      "note": "HTTP 503"
+      "status": "dead",
+      "http": null,
+      "note": "connection failed: [Errno 104] Connection reset by peer"
     },
     "65": {
       "status": "blocked",
@@ -385,18 +386,18 @@
       "finalUrl": "https://www.yasdl.com/"
     },
     "84": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.farsroid.com/"
+      "status": "blocked",
+      "http": 403,
+      "note": "HTTP 403"
     },
     "85": {
       "status": "ok",
       "http": 200
     },
     "86": {
-      "status": "dead",
-      "http": 307,
-      "note": "redirect loop"
+      "status": "tls",
+      "http": null,
+      "note": "certificate: unable to get local issuer certificate"
     },
     "87": {
       "status": "ok",
@@ -828,8 +829,9 @@
       "note": "no answer in 15s"
     },
     "181": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 403,
+      "note": "HTTP 403"
     },
     "182": {
       "status": "dns",
@@ -865,8 +867,9 @@
       "finalUrl": "https://www.sabavision.com/fa"
     },
     "189": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 418,
+      "note": "HTTP 418"
     },
     "190": {
       "status": "ok",
@@ -1266,8 +1269,9 @@
       "finalUrl": "https://www.citna.ir/"
     },
     "283": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "284": {
       "status": "ok",
@@ -1570,8 +1574,9 @@
       "finalUrl": "https://www.ravkadeh.ir/"
     },
     "352": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "353": {
       "status": "ok",
@@ -2090,9 +2095,9 @@
       "note": "connection failed: [Errno 101] Network is unreachable"
     },
     "465": {
-      "status": "tls",
+      "status": "timeout",
       "http": null,
-      "note": "certificate: self-signed certificate"
+      "note": "no answer in 15s"
     },
     "466": {
       "status": "blocked",
@@ -2298,9 +2303,8 @@
       "note": "HTTP 403"
     },
     "511": {
-      "status": "blocked",
-      "http": 403,
-      "note": "HTTP 403"
+      "status": "ok",
+      "http": 200
     },
     "512": {
       "status": "timeout",
@@ -2473,9 +2477,8 @@
       "http": 200
     },
     "549": {
-      "status": "blocked",
-      "http": 403,
-      "note": "HTTP 403"
+      "status": "ok",
+      "http": 200
     },
     "550": {
       "status": "ok",
