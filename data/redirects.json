@@ -194,5 +194,17 @@
       "https://animex.pro/",
       "https://animex.ing/"
     ]
+  },
+  {
+    "siteId": 42,
+    "name": "ایران‌صدا",
+    "oldUrl": "https://iranseda.ir",
+    "newUrl": "https://sepehrtv.ir/iranseda",
+    "kind": "cross_domain_move",
+    "detectedAt": "2026-12-21",
+    "chain": [
+      "https://iranseda.ir",
+      "https://sepehrtv.ir/iranseda"
+    ]
   }
 ]

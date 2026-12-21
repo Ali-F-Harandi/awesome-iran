@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-20T08:24:31Z",
+  "generatedAt": "2026-12-21T09:10:36Z",
   "total": 556,
   "summary": {
-    "ok": 285,
-    "timeout": 84,
-    "www_normalized": 80,
-    "blocked": 33,
+    "ok": 286,
+    "www_normalized": 83,
+    "timeout": 80,
+    "blocked": 34,
     "dns": 28,
-    "dead": 20,
+    "dead": 19,
     "path_move": 11,
     "tls": 10,
     "cross_domain_move": 3,
@@ -118,13 +118,13 @@
       "http": 200
     },
     "24": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "25": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://animex.ing/"
+      "status": "ok",
+      "http": 200
     },
     "26": {
       "status": "dns",
@@ -179,9 +179,9 @@
       "note": "domain does not resolve"
     },
     "38": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.namasha.com/"
     },
     "39": {
       "status": "moved",
@@ -198,8 +198,9 @@
       "note": "no answer in 15s"
     },
     "42": {
-      "status": "ok",
-      "http": 200
+      "status": "moved",
+      "http": 302,
+      "finalUrl": "https://sepehrtv.ir/iranseda"
     },
     "43": {
       "status": "timeout",
@@ -223,9 +224,8 @@
       "http": 200
     },
     "48": {
-      "status": "dead",
-      "http": null,
-      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)"
+      "status": "ok",
+      "http": 200
     },
     "49": {
       "status": "ok",
@@ -271,8 +271,9 @@
       "note": "HTTP 404"
     },
     "59": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 439,
+      "note": "HTTP 439"
     },
     "60": {
       "status": "ok",
@@ -291,7 +292,7 @@
     "63": {
       "status": "dead",
       "http": null,
-      "note": "connection failed: [Errno 104] Connection reset by peer"
+      "note": "connection failed: [Errno 111] Connection refused"
     },
     "64": {
       "status": "dead",
@@ -386,18 +387,18 @@
       "finalUrl": "https://www.yasdl.com/"
     },
     "84": {
-      "status": "blocked",
-      "http": 403,
-      "note": "HTTP 403"
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.farsroid.com/"
     },
     "85": {
       "status": "ok",
       "http": 200
     },
     "86": {
-      "status": "tls",
-      "http": null,
-      "note": "certificate: unable to get local issuer certificate"
+      "status": "dead",
+      "http": 410,
+      "note": "HTTP 410"
     },
     "87": {
       "status": "ok",
@@ -417,7 +418,7 @@
     },
     "91": {
       "status": "timeout",
-      "http": null,
+      "http": 301,
       "note": "no answer in 15s"
     },
     "92": {
@@ -707,8 +708,9 @@
       "finalUrl": "https://www.alibaba.ir/"
     },
     "154": {
-      "status": "ok",
-      "http": 200
+      "status": "dead",
+      "http": null,
+      "note": "connection failed: [Errno 111] Connection refused"
     },
     "155": {
       "status": "ok",
@@ -1269,9 +1271,8 @@
       "finalUrl": "https://www.citna.ir/"
     },
     "283": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "284": {
       "status": "ok",
@@ -1506,9 +1507,8 @@
       "http": 200
     },
     "337": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "338": {
       "status": "dns",
@@ -1574,13 +1574,13 @@
       "finalUrl": "https://www.ravkadeh.ir/"
     },
     "352": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
-    },
-    "353": {
       "status": "ok",
       "http": 200
+    },
+    "353": {
+      "status": "blocked",
+      "http": 403,
+      "note": "HTTP 403"
     },
     "354": {
       "status": "moved",
@@ -1636,9 +1636,8 @@
       "note": "domain does not resolve"
     },
     "366": {
-      "status": "dead",
-      "http": null,
-      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)"
+      "status": "ok",
+      "http": 200
     },
     "367": {
       "status": "blocked",
@@ -1646,9 +1645,9 @@
       "note": "HTTP 521"
     },
     "368": {
-      "status": "timeout",
+      "status": "tls",
       "http": null,
-      "note": "no answer in 15s"
+      "note": "certificate: Hostname mismatch, certificate is not valid for 'uploadgirl.ir'."
     },
     "369": {
       "status": "ok",
@@ -1731,8 +1730,9 @@
       "finalUrl": "https://www.awatcloud.com/"
     },
     "387": {
-      "status": "ok",
-      "http": 200
+      "status": "moved",
+      "http": 302,
+      "finalUrl": "https://www.skyroom.online/"
     },
     "388": {
       "status": "moved",
@@ -2007,9 +2007,8 @@
       "note": "certificate: certificate has expired"
     },
     "447": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "448": {
       "status": "ok",
@@ -2076,8 +2075,8 @@
     },
     "461": {
       "status": "dead",
-      "http": 504,
-      "note": "HTTP 504"
+      "http": null,
+      "note": "connection failed: [Errno 111] Connection refused"
     },
     "462": {
       "status": "timeout",
@@ -2134,9 +2133,9 @@
       "http": 200
     },
     "473": {
-      "status": "blocked",
-      "http": 403,
-      "note": "HTTP 403"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "474": {
       "status": "dns",
@@ -2303,8 +2302,9 @@
       "note": "HTTP 403"
     },
     "511": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 403,
+      "note": "HTTP 403"
     },
     "512": {
       "status": "timeout",
@@ -2332,8 +2332,9 @@
       "note": "domain does not resolve"
     },
     "517": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "518": {
       "status": "dead",
@@ -2431,9 +2432,8 @@
       "http": 200
     },
     "538": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "539": {
       "status": "tls",
@@ -2469,8 +2469,9 @@
       "http": 200
     },
     "547": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "548": {
       "status": "ok",
@@ -2485,18 +2486,16 @@
       "http": 200
     },
     "551": {
-      "status": "dead",
-      "http": null,
-      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)"
+      "status": "ok",
+      "http": 200
     },
     "552": {
       "status": "ok",
       "http": 200
     },
     "553": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "554": {
       "status": "ok",
