@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-21T09:10:36Z",
+  "generatedAt": "2026-12-22T09:11:37Z",
   "total": 556,
   "summary": {
-    "ok": 286,
-    "www_normalized": 83,
-    "timeout": 80,
-    "blocked": 34,
+    "ok": 291,
+    "www_normalized": 81,
+    "timeout": 79,
+    "blocked": 30,
     "dns": 28,
-    "dead": 19,
-    "path_move": 11,
-    "tls": 10,
-    "cross_domain_move": 3,
+    "dead": 20,
+    "path_move": 12,
+    "tls": 11,
+    "cross_domain_move": 2,
     "scheme_upgrade": 1,
     "subdomain_move": 1
   },
@@ -99,7 +99,7 @@
     "19": {
       "status": "blocked",
       "http": 301,
-      "note": "HTTP 418"
+      "note": "HTTP 403"
     },
     "20": {
       "status": "ok",
@@ -118,9 +118,8 @@
       "http": 200
     },
     "24": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "25": {
       "status": "ok",
@@ -179,9 +178,9 @@
       "note": "domain does not resolve"
     },
     "38": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.namasha.com/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "39": {
       "status": "moved",
@@ -198,9 +197,8 @@
       "note": "no answer in 15s"
     },
     "42": {
-      "status": "moved",
-      "http": 302,
-      "finalUrl": "https://sepehrtv.ir/iranseda"
+      "status": "ok",
+      "http": 200
     },
     "43": {
       "status": "timeout",
@@ -271,9 +269,8 @@
       "note": "HTTP 404"
     },
     "59": {
-      "status": "blocked",
-      "http": 439,
-      "note": "HTTP 439"
+      "status": "ok",
+      "http": 200
     },
     "60": {
       "status": "ok",
@@ -292,7 +289,7 @@
     "63": {
       "status": "dead",
       "http": null,
-      "note": "connection failed: [Errno 111] Connection refused"
+      "note": "connection failed: [Errno 104] Connection reset by peer"
     },
     "64": {
       "status": "dead",
@@ -352,8 +349,9 @@
       "http": 200
     },
     "76": {
-      "status": "ok",
-      "http": 200
+      "status": "moved",
+      "http": 302,
+      "finalUrl": "https://melovaz.ir/cgi-sys/suspendedpage.cgi"
     },
     "77": {
       "status": "ok",
@@ -417,9 +415,9 @@
       "http": 200
     },
     "91": {
-      "status": "timeout",
+      "status": "moved",
       "http": 301,
-      "note": "no answer in 15s"
+      "finalUrl": "https://www.pirategames.ir/"
     },
     "92": {
       "status": "dead",
@@ -512,9 +510,9 @@
       "note": "domain does not resolve"
     },
     "112": {
-      "status": "dns",
+      "status": "dead",
       "http": null,
-      "note": "domain does not resolve"
+      "note": "connection failed: [Errno 101] Network is unreachable"
     },
     "113": {
       "status": "ok",
@@ -869,9 +867,8 @@
       "finalUrl": "https://www.sabavision.com/fa"
     },
     "189": {
-      "status": "blocked",
-      "http": 418,
-      "note": "HTTP 418"
+      "status": "ok",
+      "http": 200
     },
     "190": {
       "status": "ok",
@@ -1244,9 +1241,9 @@
       "finalUrl": "https://www.paziresh24.com/"
     },
     "277": {
-      "status": "moved",
+      "status": "timeout",
       "http": 301,
-      "finalUrl": "https://www.alodoctor.com/"
+      "note": "no answer in 15s"
     },
     "278": {
       "status": "ok",
@@ -1279,8 +1276,9 @@
       "http": 200
     },
     "285": {
-      "status": "ok",
-      "http": 200
+      "status": "dead",
+      "http": 502,
+      "note": "HTTP 502"
     },
     "286": {
       "status": "blocked",
@@ -1364,8 +1362,9 @@
       "finalUrl": "https://www.bahesab.ir/"
     },
     "304": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "305": {
       "status": "timeout",
@@ -1706,9 +1705,9 @@
       "http": 200
     },
     "382": {
-      "status": "blocked",
-      "http": 301,
-      "note": "HTTP 403"
+      "status": "tls",
+      "http": null,
+      "note": "certificate: certificate has expired"
     },
     "383": {
       "status": "ok",
@@ -1725,9 +1724,8 @@
       "finalUrl": "https://www.mizito.ir/"
     },
     "386": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.awatcloud.com/"
+      "status": "ok",
+      "http": 200
     },
     "387": {
       "status": "moved",
@@ -2074,9 +2072,9 @@
       "http": 200
     },
     "461": {
-      "status": "dead",
+      "status": "dns",
       "http": null,
-      "note": "connection failed: [Errno 111] Connection refused"
+      "note": "domain does not resolve"
     },
     "462": {
       "status": "timeout",
@@ -2302,9 +2300,8 @@
       "note": "HTTP 403"
     },
     "511": {
-      "status": "blocked",
-      "http": 403,
-      "note": "HTTP 403"
+      "status": "ok",
+      "http": 200
     },
     "512": {
       "status": "timeout",
@@ -2332,9 +2329,8 @@
       "note": "domain does not resolve"
     },
     "517": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "518": {
       "status": "dead",
@@ -2469,9 +2465,8 @@
       "http": 200
     },
     "547": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "548": {
       "status": "ok",
