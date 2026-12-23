@@ -206,5 +206,17 @@
       "https://iranseda.ir",
       "https://sepehrtv.ir/iranseda"
     ]
+  },
+  {
+    "siteId": 305,
+    "name": "دلگرم",
+    "oldUrl": "https://delgarm.ir",
+    "newUrl": "https://www.delgarm.com/",
+    "kind": "cross_domain_move",
+    "detectedAt": "2026-12-23",
+    "chain": [
+      "https://delgarm.ir",
+      "https://www.delgarm.com/"
+    ]
   }
 ]
