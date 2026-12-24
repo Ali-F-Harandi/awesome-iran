@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-23T08:58:19Z",
+  "generatedAt": "2026-12-24T09:03:53Z",
   "total": 556,
   "summary": {
-    "ok": 289,
-    "timeout": 81,
-    "www_normalized": 80,
-    "blocked": 33,
+    "ok": 273,
+    "timeout": 102,
+    "www_normalized": 78,
+    "blocked": 29,
     "dns": 27,
-    "dead": 18,
-    "path_move": 12,
+    "dead": 20,
+    "path_move": 11,
     "tls": 11,
     "cross_domain_move": 3,
     "scheme_upgrade": 1,
@@ -54,8 +54,9 @@
       "http": 200
     },
     "9": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "10": {
       "status": "ok",
@@ -97,9 +98,9 @@
       "note": "domain does not resolve"
     },
     "19": {
-      "status": "blocked",
+      "status": "moved",
       "http": 301,
-      "note": "HTTP 403"
+      "finalUrl": "https://donyayeserial-new1.top/"
     },
     "20": {
       "status": "ok",
@@ -118,12 +119,14 @@
       "http": 200
     },
     "24": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "25": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "26": {
       "status": "dns",
@@ -178,9 +181,9 @@
       "note": "domain does not resolve"
     },
     "38": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.namasha.com/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "39": {
       "status": "moved",
@@ -230,12 +233,14 @@
       "http": 200
     },
     "50": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "51": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "52": {
       "status": "ok",
@@ -247,8 +252,9 @@
       "finalUrl": "https://pastehub.ir/"
     },
     "54": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "55": {
       "status": "timeout",
@@ -269,9 +275,8 @@
       "note": "HTTP 404"
     },
     "59": {
-      "status": "blocked",
-      "http": 439,
-      "note": "HTTP 439"
+      "status": "ok",
+      "http": 200
     },
     "60": {
       "status": "ok",
@@ -350,9 +355,8 @@
       "http": 200
     },
     "76": {
-      "status": "moved",
-      "http": 302,
-      "finalUrl": "https://melovaz.ir/cgi-sys/suspendedpage.cgi"
+      "status": "ok",
+      "http": 200
     },
     "77": {
       "status": "ok",
@@ -444,8 +448,9 @@
       "http": 200
     },
     "97": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "98": {
       "status": "timeout",
@@ -484,8 +489,9 @@
       "http": 200
     },
     "106": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "107": {
       "status": "tls",
@@ -539,8 +545,9 @@
       "finalUrl": "https://open.musilon.com/"
     },
     "118": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "119": {
       "status": "ok",
@@ -611,8 +618,9 @@
       "note": "domain does not resolve"
     },
     "134": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "135": {
       "status": "ok",
@@ -623,18 +631,18 @@
       "http": 200
     },
     "137": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.bamaclass.com/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "138": {
       "status": "ok",
       "http": 200
     },
     "139": {
-      "status": "moved",
+      "status": "timeout",
       "http": 301,
-      "finalUrl": "https://www.amoozesh.ir/"
+      "note": "no answer in 15s"
     },
     "140": {
       "status": "moved",
@@ -716,9 +724,8 @@
       "http": 200
     },
     "156": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "157": {
       "status": "ok",
@@ -757,9 +764,9 @@
       "finalUrl": "https://www.aparatsport.ir/"
     },
     "165": {
-      "status": "moved",
+      "status": "timeout",
       "http": 301,
-      "finalUrl": "https://www.anten.ir/"
+      "note": "no answer in 15s"
     },
     "166": {
       "status": "ok",
@@ -793,9 +800,9 @@
       "finalUrl": "https://www.okala.com/"
     },
     "173": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.tosantechno.com/fa/"
     },
     "174": {
       "status": "ok",
@@ -859,8 +866,9 @@
       "http": 200
     },
     "187": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "188": {
       "status": "moved",
@@ -868,17 +876,17 @@
       "finalUrl": "https://www.sabavision.com/fa"
     },
     "189": {
-      "status": "blocked",
-      "http": 418,
-      "note": "HTTP 418"
+      "status": "ok",
+      "http": 200
     },
     "190": {
       "status": "ok",
       "http": 200
     },
     "191": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "192": {
       "status": "blocked",
@@ -992,16 +1000,18 @@
       "http": 200
     },
     "218": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "219": {
       "status": "ok",
       "http": 200
     },
     "220": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "221": {
       "status": "moved",
@@ -1021,8 +1031,9 @@
       "http": 200
     },
     "225": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "226": {
       "status": "ok",
@@ -1038,8 +1049,9 @@
       "finalUrl": "https://www.limoonad.com/"
     },
     "229": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "230": {
       "status": "ok",
@@ -1051,20 +1063,23 @@
       "finalUrl": "https://www.daneshjooyar.com/"
     },
     "232": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "233": {
       "status": "ok",
       "http": 200
     },
     "234": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "235": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "236": {
       "status": "timeout",
@@ -1080,8 +1095,9 @@
       "http": 200
     },
     "239": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "240": {
       "status": "ok",
@@ -1243,9 +1259,9 @@
       "finalUrl": "https://www.paziresh24.com/"
     },
     "277": {
-      "status": "timeout",
+      "status": "moved",
       "http": 301,
-      "note": "no answer in 15s"
+      "finalUrl": "https://www.alodoctor.com/"
     },
     "278": {
       "status": "ok",
@@ -1270,9 +1286,8 @@
       "finalUrl": "https://www.citna.ir/"
     },
     "283": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "284": {
       "status": "ok",
@@ -1368,9 +1383,8 @@
       "http": 200
     },
     "305": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.delgarm.com/"
+      "status": "ok",
+      "http": 200
     },
     "306": {
       "status": "ok",
@@ -1381,8 +1395,9 @@
       "http": 200
     },
     "308": {
-      "status": "ok",
-      "http": 200
+      "status": "dead",
+      "http": 502,
+      "note": "HTTP 502"
     },
     "309": {
       "status": "blocked",
@@ -1394,9 +1409,8 @@
       "http": 200
     },
     "311": {
-      "status": "blocked",
-      "http": 403,
-      "note": "HTTP 403"
+      "status": "ok",
+      "http": 200
     },
     "312": {
       "status": "ok",
@@ -1792,8 +1806,9 @@
       "finalUrl": "https://inn.ir/news"
     },
     "401": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "402": {
       "status": "ok",
@@ -2455,8 +2470,9 @@
       "http": 200
     },
     "544": {
-      "status": "ok",
-      "http": 200
+      "status": "dead",
+      "http": 502,
+      "note": "HTTP 502"
     },
     "545": {
       "status": "ok",
