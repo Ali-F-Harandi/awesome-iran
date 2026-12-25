@@ -218,5 +218,17 @@
       "https://delgarm.ir",
       "https://www.delgarm.com/"
     ]
+  },
+  {
+    "siteId": 139,
+    "name": "آکادمی کانون",
+    "oldUrl": "https://amoozesh.ir",
+    "newUrl": "https://class.kanoon.ir/",
+    "kind": "cross_domain_move",
+    "detectedAt": "2026-12-25",
+    "chain": [
+      "https://amoozesh.ir",
+      "https://class.kanoon.ir/"
+    ]
   }
 ]

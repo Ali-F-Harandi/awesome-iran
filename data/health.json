@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T09:03:53Z",
+  "generatedAt": "2026-12-25T09:14:09Z",
   "total": 556,
   "summary": {
-    "ok": 273,
-    "timeout": 102,
-    "www_normalized": 78,
-    "blocked": 29,
-    "dns": 27,
+    "ok": 292,
+    "www_normalized": 80,
+    "timeout": 78,
+    "blocked": 31,
+    "dns": 28,
     "dead": 20,
     "path_move": 11,
     "tls": 11,
@@ -54,9 +54,8 @@
       "http": 200
     },
     "9": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "10": {
       "status": "ok",
@@ -98,9 +97,9 @@
       "note": "domain does not resolve"
     },
     "19": {
-      "status": "moved",
+      "status": "blocked",
       "http": 301,
-      "finalUrl": "https://donyayeserial-new1.top/"
+      "note": "HTTP 418"
     },
     "20": {
       "status": "ok",
@@ -119,14 +118,12 @@
       "http": 200
     },
     "24": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "25": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "26": {
       "status": "dns",
@@ -233,14 +230,12 @@
       "http": 200
     },
     "50": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "51": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "52": {
       "status": "ok",
@@ -252,9 +247,8 @@
       "finalUrl": "https://pastehub.ir/"
     },
     "54": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "55": {
       "status": "timeout",
@@ -275,8 +269,9 @@
       "note": "HTTP 404"
     },
     "59": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 439,
+      "note": "HTTP 439"
     },
     "60": {
       "status": "ok",
@@ -448,9 +443,8 @@
       "http": 200
     },
     "97": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "98": {
       "status": "timeout",
@@ -489,9 +483,8 @@
       "http": 200
     },
     "106": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "107": {
       "status": "tls",
@@ -545,9 +538,8 @@
       "finalUrl": "https://open.musilon.com/"
     },
     "118": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "119": {
       "status": "ok",
@@ -618,9 +610,8 @@
       "note": "domain does not resolve"
     },
     "134": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "135": {
       "status": "ok",
@@ -631,18 +622,18 @@
       "http": 200
     },
     "137": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.bamaclass.com/"
     },
     "138": {
       "status": "ok",
       "http": 200
     },
     "139": {
-      "status": "timeout",
+      "status": "moved",
       "http": 301,
-      "note": "no answer in 15s"
+      "finalUrl": "https://class.kanoon.ir/"
     },
     "140": {
       "status": "moved",
@@ -764,9 +755,9 @@
       "finalUrl": "https://www.aparatsport.ir/"
     },
     "165": {
-      "status": "timeout",
+      "status": "moved",
       "http": 301,
-      "note": "no answer in 15s"
+      "finalUrl": "https://www.anten.ir/"
     },
     "166": {
       "status": "ok",
@@ -866,9 +857,8 @@
       "http": 200
     },
     "187": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "188": {
       "status": "moved",
@@ -884,9 +874,8 @@
       "http": 200
     },
     "191": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "192": {
       "status": "blocked",
@@ -953,9 +942,9 @@
       "http": 200
     },
     "207": {
-      "status": "moved",
+      "status": "dead",
       "http": 301,
-      "finalUrl": "https://www.netafraz.com/"
+      "note": "RemoteDisconnected: Remote end closed connection without response"
     },
     "208": {
       "status": "ok",
@@ -1000,18 +989,16 @@
       "http": 200
     },
     "218": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "219": {
       "status": "ok",
       "http": 200
     },
     "220": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "221": {
       "status": "moved",
@@ -1031,9 +1018,8 @@
       "http": 200
     },
     "225": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "226": {
       "status": "ok",
@@ -1049,9 +1035,8 @@
       "finalUrl": "https://www.limoonad.com/"
     },
     "229": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "230": {
       "status": "ok",
@@ -1063,23 +1048,20 @@
       "finalUrl": "https://www.daneshjooyar.com/"
     },
     "232": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "233": {
       "status": "ok",
       "http": 200
     },
     "234": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "235": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "236": {
       "status": "timeout",
@@ -1095,9 +1077,8 @@
       "http": 200
     },
     "239": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "240": {
       "status": "ok",
@@ -1286,8 +1267,9 @@
       "finalUrl": "https://www.citna.ir/"
     },
     "283": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "284": {
       "status": "ok",
@@ -1340,8 +1322,9 @@
       "finalUrl": "https://www.khanoumi.com/"
     },
     "295": {
-      "status": "ok",
-      "http": 200
+      "status": "dead",
+      "http": null,
+      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)"
     },
     "296": {
       "status": "ok",
@@ -1379,8 +1362,9 @@
       "finalUrl": "https://www.bahesab.ir/"
     },
     "304": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "305": {
       "status": "ok",
@@ -1395,9 +1379,8 @@
       "http": 200
     },
     "308": {
-      "status": "dead",
-      "http": 502,
-      "note": "HTTP 502"
+      "status": "ok",
+      "http": 200
     },
     "309": {
       "status": "blocked",
@@ -1451,9 +1434,9 @@
       "finalUrl": "https://iotneo.net/neocloud/"
     },
     "321": {
-      "status": "blocked",
-      "http": 403,
-      "note": "HTTP 403"
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.persianscript.ir/"
     },
     "322": {
       "status": "ok",
@@ -1806,9 +1789,8 @@
       "finalUrl": "https://inn.ir/news"
     },
     "401": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "402": {
       "status": "ok",
@@ -2143,9 +2125,8 @@
       "note": "no answer in 15s"
     },
     "472": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "473": {
       "status": "timeout",
@@ -2341,9 +2322,9 @@
       "finalUrl": "https://motahari.ac.ir/fa"
     },
     "516": {
-      "status": "timeout",
+      "status": "dns",
       "http": null,
-      "note": "no answer in 15s"
+      "note": "domain does not resolve"
     },
     "517": {
       "status": "ok",
@@ -2470,9 +2451,8 @@
       "http": 200
     },
     "544": {
-      "status": "dead",
-      "http": 502,
-      "note": "HTTP 502"
+      "status": "ok",
+      "http": 200
     },
     "545": {
       "status": "ok",
@@ -2491,8 +2471,9 @@
       "http": 200
     },
     "549": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 403,
+      "note": "HTTP 403"
     },
     "550": {
       "status": "ok",
