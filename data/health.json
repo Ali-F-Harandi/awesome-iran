@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-25T09:14:09Z",
+  "generatedAt": "2026-12-26T08:49:47Z",
   "total": 556,
   "summary": {
-    "ok": 292,
-    "www_normalized": 80,
-    "timeout": 78,
+    "ok": 293,
+    "www_normalized": 81,
+    "timeout": 77,
     "blocked": 31,
     "dns": 28,
     "dead": 20,
     "path_move": 11,
     "tls": 11,
-    "cross_domain_move": 3,
+    "cross_domain_move": 2,
     "scheme_upgrade": 1,
     "subdomain_move": 1
   },
@@ -50,8 +50,9 @@
       "note": "domain does not resolve"
     },
     "8": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 403,
+      "note": "HTTP 403"
     },
     "9": {
       "status": "ok",
@@ -179,7 +180,7 @@
     },
     "38": {
       "status": "timeout",
-      "http": null,
+      "http": 301,
       "note": "no answer in 15s"
     },
     "39": {
@@ -269,9 +270,8 @@
       "note": "HTTP 404"
     },
     "59": {
-      "status": "blocked",
-      "http": 439,
-      "note": "HTTP 439"
+      "status": "ok",
+      "http": 200
     },
     "60": {
       "status": "ok",
@@ -631,9 +631,8 @@
       "http": 200
     },
     "139": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://class.kanoon.ir/"
+      "status": "ok",
+      "http": 200
     },
     "140": {
       "status": "moved",
@@ -942,9 +941,9 @@
       "http": 200
     },
     "207": {
-      "status": "dead",
+      "status": "moved",
       "http": 301,
-      "note": "RemoteDisconnected: Remote end closed connection without response"
+      "finalUrl": "https://www.netafraz.com/"
     },
     "208": {
       "status": "ok",
@@ -1056,8 +1055,9 @@
       "http": 200
     },
     "234": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "235": {
       "status": "ok",
@@ -1077,8 +1077,9 @@
       "http": 200
     },
     "239": {
-      "status": "ok",
-      "http": 200
+      "status": "dead",
+      "http": 302,
+      "note": "connection failed: [Errno 111] Connection refused"
     },
     "240": {
       "status": "ok",
@@ -1267,9 +1268,8 @@
       "finalUrl": "https://www.citna.ir/"
     },
     "283": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "284": {
       "status": "ok",
@@ -1322,9 +1322,8 @@
       "finalUrl": "https://www.khanoumi.com/"
     },
     "295": {
-      "status": "dead",
-      "http": null,
-      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)"
+      "status": "ok",
+      "http": 200
     },
     "296": {
       "status": "ok",
@@ -1348,8 +1347,9 @@
       "http": 200
     },
     "301": {
-      "status": "ok",
-      "http": 200
+      "status": "dead",
+      "http": null,
+      "note": "connection failed: [Errno 101] Network is unreachable"
     },
     "302": {
       "status": "moved",
@@ -1362,9 +1362,8 @@
       "finalUrl": "https://www.bahesab.ir/"
     },
     "304": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "305": {
       "status": "ok",
@@ -2443,8 +2442,9 @@
       "http": 200
     },
     "542": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 403,
+      "note": "HTTP 403"
     },
     "543": {
       "status": "ok",
@@ -2471,9 +2471,8 @@
       "http": 200
     },
     "549": {
-      "status": "blocked",
-      "http": 403,
-      "note": "HTTP 403"
+      "status": "ok",
+      "http": 200
     },
     "550": {
       "status": "ok",
