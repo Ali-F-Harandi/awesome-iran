@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-26T08:49:47Z",
+  "generatedAt": "2026-12-27T09:01:39Z",
   "total": 556,
   "summary": {
-    "ok": 293,
-    "www_normalized": 81,
-    "timeout": 77,
+    "ok": 295,
+    "www_normalized": 86,
+    "timeout": 72,
     "blocked": 31,
-    "dns": 28,
+    "dns": 26,
     "dead": 20,
     "path_move": 11,
     "tls": 11,
@@ -50,9 +50,8 @@
       "note": "domain does not resolve"
     },
     "8": {
-      "status": "blocked",
-      "http": 403,
-      "note": "HTTP 403"
+      "status": "ok",
+      "http": 200
     },
     "9": {
       "status": "ok",
@@ -252,9 +251,8 @@
       "http": 200
     },
     "55": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "56": {
       "status": "ok",
@@ -322,9 +320,9 @@
       "note": "domain does not resolve"
     },
     "70": {
-      "status": "dns",
+      "status": "dead",
       "http": null,
-      "note": "domain does not resolve"
+      "note": "connection failed: [Errno 101] Network is unreachable"
     },
     "71": {
       "status": "blocked",
@@ -685,14 +683,14 @@
       "finalUrl": "https://www.khabaronline.ir/"
     },
     "150": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.asriran.com/"
     },
     "151": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.yjc.ir/"
     },
     "152": {
       "status": "moved",
@@ -705,9 +703,9 @@
       "finalUrl": "https://www.alibaba.ir/"
     },
     "154": {
-      "status": "dead",
+      "status": "timeout",
       "http": null,
-      "note": "connection failed: [Errno 111] Connection refused"
+      "note": "no answer in 15s"
     },
     "155": {
       "status": "ok",
@@ -865,8 +863,9 @@
       "finalUrl": "https://www.sabavision.com/fa"
     },
     "189": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 418,
+      "note": "HTTP 418"
     },
     "190": {
       "status": "ok",
@@ -1055,9 +1054,8 @@
       "http": 200
     },
     "234": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "235": {
       "status": "ok",
@@ -1077,9 +1075,8 @@
       "http": 200
     },
     "239": {
-      "status": "dead",
-      "http": 302,
-      "note": "connection failed: [Errno 111] Connection refused"
+      "status": "ok",
+      "http": 200
     },
     "240": {
       "status": "ok",
@@ -1232,8 +1229,9 @@
       "http": 200
     },
     "275": {
-      "status": "ok",
-      "http": 200
+      "status": "dead",
+      "http": 500,
+      "note": "HTTP 500"
     },
     "276": {
       "status": "moved",
@@ -1313,8 +1311,9 @@
       "note": "HTTP 403"
     },
     "293": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 429,
+      "note": "HTTP 429"
     },
     "294": {
       "status": "moved",
@@ -1527,8 +1526,9 @@
       "finalUrl": "https://www.alldriver.ir/"
     },
     "342": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "343": {
       "status": "ok",
@@ -1761,14 +1761,14 @@
       "http": 200
     },
     "395": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.entekhab.ir/"
     },
     "396": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.eghtesadonline.com/"
     },
     "397": {
       "status": "ok",
@@ -2321,9 +2321,9 @@
       "finalUrl": "https://motahari.ac.ir/fa"
     },
     "516": {
-      "status": "dns",
+      "status": "timeout",
       "http": null,
-      "note": "domain does not resolve"
+      "note": "no answer in 15s"
     },
     "517": {
       "status": "ok",
@@ -2403,14 +2403,13 @@
       "note": "no answer in 15s"
     },
     "533": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "534": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.azki.com/"
     },
     "535": {
       "status": "ok",
@@ -2442,9 +2441,8 @@
       "http": 200
     },
     "542": {
-      "status": "blocked",
-      "http": 403,
-      "note": "HTTP 403"
+      "status": "ok",
+      "http": 200
     },
     "543": {
       "status": "ok",
