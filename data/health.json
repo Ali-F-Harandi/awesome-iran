@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-27T09:01:39Z",
+  "generatedAt": "2026-12-28T09:58:57Z",
   "total": 556,
   "summary": {
-    "ok": 295,
+    "ok": 298,
     "www_normalized": 86,
-    "timeout": 72,
+    "timeout": 71,
     "blocked": 31,
-    "dns": 26,
-    "dead": 20,
+    "dns": 27,
+    "dead": 15,
     "path_move": 11,
     "tls": 11,
-    "cross_domain_move": 2,
-    "scheme_upgrade": 1,
-    "subdomain_move": 1
+    "cross_domain_move": 3,
+    "subdomain_move": 2,
+    "scheme_upgrade": 1
   },
   "sites": {
     "1": {
@@ -178,9 +178,9 @@
       "note": "domain does not resolve"
     },
     "38": {
-      "status": "timeout",
+      "status": "moved",
       "http": 301,
-      "note": "no answer in 15s"
+      "finalUrl": "https://www.namasha.com/"
     },
     "39": {
       "status": "moved",
@@ -320,9 +320,9 @@
       "note": "domain does not resolve"
     },
     "70": {
-      "status": "dead",
+      "status": "dns",
       "http": null,
-      "note": "connection failed: [Errno 101] Network is unreachable"
+      "note": "domain does not resolve"
     },
     "71": {
       "status": "blocked",
@@ -413,14 +413,13 @@
       "http": 200
     },
     "91": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.pirategames.ir/"
     },
     "92": {
-      "status": "dead",
-      "http": null,
-      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)"
+      "status": "ok",
+      "http": 200
     },
     "93": {
       "status": "blocked",
@@ -576,8 +575,9 @@
       "finalUrl": "https://www.p30day.ir/"
     },
     "127": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "128": {
       "status": "moved",
@@ -788,9 +788,9 @@
       "finalUrl": "https://www.okala.com/"
     },
     "173": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.tosantechno.com/fa/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "174": {
       "status": "ok",
@@ -802,9 +802,8 @@
       "note": "no answer in 15s"
     },
     "176": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "177": {
       "status": "ok",
@@ -835,9 +834,8 @@
       "note": "domain does not resolve"
     },
     "183": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.zarinpal.com/"
+      "status": "ok",
+      "http": 200
     },
     "184": {
       "status": "tls",
@@ -863,9 +861,8 @@
       "finalUrl": "https://www.sabavision.com/fa"
     },
     "189": {
-      "status": "blocked",
-      "http": 418,
-      "note": "HTTP 418"
+      "status": "ok",
+      "http": 200
     },
     "190": {
       "status": "ok",
@@ -1112,9 +1109,8 @@
       "http": 200
     },
     "248": {
-      "status": "dead",
-      "http": null,
-      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)"
+      "status": "ok",
+      "http": 200
     },
     "249": {
       "status": "ok",
@@ -1225,13 +1221,13 @@
       "http": 200
     },
     "274": {
-      "status": "ok",
-      "http": 200
+      "status": "moved",
+      "http": 302,
+      "finalUrl": "https://pwa.snapp.doctor/restricted-access"
     },
     "275": {
-      "status": "dead",
-      "http": 500,
-      "note": "HTTP 500"
+      "status": "ok",
+      "http": 200
     },
     "276": {
       "status": "moved",
@@ -1334,7 +1330,7 @@
     },
     "298": {
       "status": "moved",
-      "http": 302,
+      "http": 301,
       "finalUrl": "https://www.banimode.com/"
     },
     "299": {
@@ -1346,9 +1342,8 @@
       "http": 200
     },
     "301": {
-      "status": "dead",
-      "http": null,
-      "note": "connection failed: [Errno 101] Network is unreachable"
+      "status": "ok",
+      "http": 200
     },
     "302": {
       "status": "moved",
@@ -1526,9 +1521,8 @@
       "finalUrl": "https://www.alldriver.ir/"
     },
     "342": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "343": {
       "status": "ok",
@@ -1575,8 +1569,9 @@
       "http": 200
     },
     "353": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 403,
+      "note": "HTTP 403"
     },
     "354": {
       "status": "moved",
@@ -2326,8 +2321,9 @@
       "note": "no answer in 15s"
     },
     "517": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "518": {
       "status": "dead",
@@ -2489,8 +2485,9 @@
       "http": 200
     },
     "554": {
-      "status": "ok",
-      "http": 200
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://fgbaz.com/"
     },
     "555": {
       "status": "ok",

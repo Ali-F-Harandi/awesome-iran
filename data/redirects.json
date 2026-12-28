@@ -230,5 +230,17 @@
       "https://amoozesh.ir",
       "https://class.kanoon.ir/"
     ]
+  },
+  {
+    "siteId": 554,
+    "name": "فارسی گیم باز",
+    "oldUrl": "https://farsizitbaz.ir/",
+    "newUrl": "https://fgbaz.com/",
+    "kind": "cross_domain_move",
+    "detectedAt": "2026-12-28",
+    "chain": [
+      "https://farsizitbaz.ir/",
+      "https://fgbaz.com/"
+    ]
   }
 ]
