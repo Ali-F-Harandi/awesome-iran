@@ -1,18 +1,17 @@
 {
-  "generatedAt": "2026-12-29T09:47:36Z",
+  "generatedAt": "2026-12-30T09:32:42Z",
   "total": 556,
   "summary": {
-    "ok": 296,
+    "ok": 297,
     "www_normalized": 85,
-    "timeout": 74,
-    "blocked": 30,
+    "timeout": 68,
+    "blocked": 32,
     "dns": 28,
-    "dead": 15,
+    "dead": 18,
     "path_move": 12,
-    "tls": 11,
+    "tls": 12,
     "cross_domain_move": 3,
-    "scheme_upgrade": 1,
-    "subdomain_move": 1
+    "scheme_upgrade": 1
   },
   "sites": {
     "1": {
@@ -320,9 +319,9 @@
       "note": "domain does not resolve"
     },
     "70": {
-      "status": "dns",
+      "status": "timeout",
       "http": null,
-      "note": "domain does not resolve"
+      "note": "no answer in 15s"
     },
     "71": {
       "status": "blocked",
@@ -383,9 +382,9 @@
       "finalUrl": "https://www.yasdl.com/"
     },
     "84": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.farsroid.com/"
+      "status": "blocked",
+      "http": 403,
+      "note": "HTTP 403"
     },
     "85": {
       "status": "ok",
@@ -530,9 +529,9 @@
       "note": "HTTP 418"
     },
     "117": {
-      "status": "moved",
+      "status": "dns",
       "http": 301,
-      "finalUrl": "https://open.musilon.com/"
+      "note": "domain does not resolve"
     },
     "118": {
       "status": "ok",
@@ -575,9 +574,8 @@
       "finalUrl": "https://www.p30day.ir/"
     },
     "127": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "128": {
       "status": "moved",
@@ -789,9 +787,9 @@
       "finalUrl": "https://www.okala.com/"
     },
     "173": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.tosantechno.com/fa/"
     },
     "174": {
       "status": "ok",
@@ -1081,8 +1079,9 @@
       "http": 200
     },
     "241": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 418,
+      "note": "HTTP 418"
     },
     "242": {
       "status": "ok",
@@ -1222,8 +1221,9 @@
       "http": 200
     },
     "274": {
-      "status": "ok",
-      "http": 200
+      "status": "dead",
+      "http": 307,
+      "note": "redirect loop"
     },
     "275": {
       "status": "ok",
@@ -1235,9 +1235,9 @@
       "finalUrl": "https://www.paziresh24.com/"
     },
     "277": {
-      "status": "timeout",
+      "status": "moved",
       "http": 301,
-      "note": "no answer in 15s"
+      "finalUrl": "https://www.alodoctor.com/"
     },
     "278": {
       "status": "ok",
@@ -1814,9 +1814,9 @@
       "note": "no answer in 15s"
     },
     "408": {
-      "status": "moved",
-      "http": 302,
-      "finalUrl": "https://www.hiweb.ir/"
+      "status": "dead",
+      "http": null,
+      "note": "connection failed: [Errno 104] Connection reset by peer"
     },
     "409": {
       "status": "moved",
@@ -2030,9 +2030,9 @@
       "note": "no answer in 15s"
     },
     "454": {
-      "status": "timeout",
+      "status": "tls",
       "http": null,
-      "note": "no answer in 15s"
+      "note": "certificate: unable to get local issuer certificate"
     },
     "455": {
       "status": "blocked",
@@ -2045,9 +2045,9 @@
       "note": "no answer in 15s"
     },
     "457": {
-      "status": "timeout",
+      "status": "dns",
       "http": null,
-      "note": "no answer in 15s"
+      "note": "domain does not resolve"
     },
     "458": {
       "status": "dead",
@@ -2111,7 +2111,7 @@
     "470": {
       "status": "dead",
       "http": null,
-      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)"
+      "note": "connection failed: [Errno 104] Connection reset by peer"
     },
     "471": {
       "status": "timeout",
@@ -2229,9 +2229,8 @@
       "http": 200
     },
     "497": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "498": {
       "status": "ok",
@@ -2261,9 +2260,8 @@
       "finalUrl": "https://www.modiseh.com/"
     },
     "504": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "505": {
       "status": "moved",
@@ -2318,9 +2316,9 @@
       "finalUrl": "https://motahari.ac.ir/fa"
     },
     "516": {
-      "status": "dns",
+      "status": "timeout",
       "http": null,
-      "note": "domain does not resolve"
+      "note": "no answer in 15s"
     },
     "517": {
       "status": "ok",
@@ -2409,8 +2407,9 @@
       "finalUrl": "https://www.azki.com/"
     },
     "535": {
-      "status": "ok",
-      "http": 200
+      "status": "dead",
+      "http": 307,
+      "note": "redirect loop"
     },
     "536": {
       "status": "ok",
@@ -2442,9 +2441,8 @@
       "http": 200
     },
     "543": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "544": {
       "status": "ok",
