@@ -1,17 +1,18 @@
 {
-  "generatedAt": "2026-12-30T09:32:42Z",
+  "generatedAt": "2026-12-31T09:37:07Z",
   "total": 556,
   "summary": {
-    "ok": 297,
+    "ok": 295,
     "www_normalized": 85,
-    "timeout": 68,
-    "blocked": 32,
-    "dns": 28,
-    "dead": 18,
+    "timeout": 70,
+    "blocked": 34,
+    "dns": 29,
+    "dead": 16,
     "path_move": 12,
-    "tls": 12,
-    "cross_domain_move": 3,
-    "scheme_upgrade": 1
+    "tls": 11,
+    "cross_domain_move": 2,
+    "scheme_upgrade": 1,
+    "subdomain_move": 1
   },
   "sites": {
     "1": {
@@ -96,9 +97,9 @@
       "note": "domain does not resolve"
     },
     "19": {
-      "status": "moved",
+      "status": "blocked",
       "http": 301,
-      "finalUrl": "https://donyayeserial-new1.top/"
+      "note": "HTTP 418"
     },
     "20": {
       "status": "ok",
@@ -191,9 +192,9 @@
       "http": 200
     },
     "41": {
-      "status": "timeout",
+      "status": "dns",
       "http": null,
-      "note": "no answer in 15s"
+      "note": "domain does not resolve"
     },
     "42": {
       "status": "ok",
@@ -285,9 +286,9 @@
       "note": "domain does not resolve"
     },
     "63": {
-      "status": "dead",
+      "status": "timeout",
       "http": null,
-      "note": "connection failed: [Errno 104] Connection reset by peer"
+      "note": "no answer in 15s"
     },
     "64": {
       "status": "dead",
@@ -319,9 +320,9 @@
       "note": "domain does not resolve"
     },
     "70": {
-      "status": "timeout",
+      "status": "dns",
       "http": null,
-      "note": "no answer in 15s"
+      "note": "domain does not resolve"
     },
     "71": {
       "status": "blocked",
@@ -382,9 +383,9 @@
       "finalUrl": "https://www.yasdl.com/"
     },
     "84": {
-      "status": "blocked",
-      "http": 403,
-      "note": "HTTP 403"
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.farsroid.com/"
     },
     "85": {
       "status": "ok",
@@ -506,9 +507,9 @@
       "note": "domain does not resolve"
     },
     "112": {
-      "status": "dns",
+      "status": "timeout",
       "http": null,
-      "note": "domain does not resolve"
+      "note": "no answer in 15s"
     },
     "113": {
       "status": "ok",
@@ -529,9 +530,9 @@
       "note": "HTTP 418"
     },
     "117": {
-      "status": "dns",
+      "status": "moved",
       "http": 301,
-      "note": "domain does not resolve"
+      "finalUrl": "https://open.musilon.com/"
     },
     "118": {
       "status": "ok",
@@ -787,9 +788,9 @@
       "finalUrl": "https://www.okala.com/"
     },
     "173": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.tosantechno.com/fa/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "174": {
       "status": "ok",
@@ -903,8 +904,9 @@
       "note": "no answer in 15s"
     },
     "199": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 403,
+      "note": "HTTP 403"
     },
     "200": {
       "status": "ok",
@@ -1079,9 +1081,8 @@
       "http": 200
     },
     "241": {
-      "status": "blocked",
-      "http": 418,
-      "note": "HTTP 418"
+      "status": "ok",
+      "http": 200
     },
     "242": {
       "status": "ok",
@@ -1543,9 +1544,9 @@
       "http": 200
     },
     "347": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.moderndls.com/"
+      "status": "blocked",
+      "http": 418,
+      "note": "HTTP 418"
     },
     "348": {
       "status": "ok",
@@ -1716,8 +1717,9 @@
       "finalUrl": "https://www.mizito.ir/"
     },
     "386": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "387": {
       "status": "moved",
@@ -1814,9 +1816,9 @@
       "note": "no answer in 15s"
     },
     "408": {
-      "status": "dead",
-      "http": null,
-      "note": "connection failed: [Errno 104] Connection reset by peer"
+      "status": "moved",
+      "http": 302,
+      "finalUrl": "https://www.hiweb.ir/"
     },
     "409": {
       "status": "moved",
@@ -1946,9 +1948,9 @@
       "note": "no answer in 15s"
     },
     "436": {
-      "status": "timeout",
+      "status": "dns",
       "http": null,
-      "note": "no answer in 15s"
+      "note": "domain does not resolve"
     },
     "437": {
       "status": "timeout",
@@ -1970,8 +1972,9 @@
       "note": "no answer in 15s"
     },
     "441": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 429,
+      "note": "HTTP 429"
     },
     "442": {
       "status": "ok",
@@ -2030,9 +2033,9 @@
       "note": "no answer in 15s"
     },
     "454": {
-      "status": "tls",
+      "status": "timeout",
       "http": null,
-      "note": "certificate: unable to get local issuer certificate"
+      "note": "no answer in 15s"
     },
     "455": {
       "status": "blocked",
@@ -2111,7 +2114,7 @@
     "470": {
       "status": "dead",
       "http": null,
-      "note": "connection failed: [Errno 104] Connection reset by peer"
+      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)"
     },
     "471": {
       "status": "timeout",
