@@ -1,18 +1,17 @@
 {
-  "generatedAt": "2026-12-31T09:37:07Z",
+  "generatedAt": "2027-01-01T09:57:57Z",
   "total": 556,
   "summary": {
-    "ok": 295,
+    "ok": 290,
     "www_normalized": 85,
-    "timeout": 70,
-    "blocked": 34,
-    "dns": 29,
-    "dead": 16,
-    "path_move": 12,
+    "timeout": 79,
+    "blocked": 32,
+    "dns": 27,
+    "dead": 18,
+    "path_move": 11,
     "tls": 11,
     "cross_domain_move": 2,
-    "scheme_upgrade": 1,
-    "subdomain_move": 1
+    "scheme_upgrade": 1
   },
   "sites": {
     "1": {
@@ -192,9 +191,9 @@
       "http": 200
     },
     "41": {
-      "status": "dns",
+      "status": "timeout",
       "http": null,
-      "note": "domain does not resolve"
+      "note": "no answer in 15s"
     },
     "42": {
       "status": "ok",
@@ -286,9 +285,9 @@
       "note": "domain does not resolve"
     },
     "63": {
-      "status": "timeout",
+      "status": "dead",
       "http": null,
-      "note": "no answer in 15s"
+      "note": "connection failed: [Errno 104] Connection reset by peer"
     },
     "64": {
       "status": "dead",
@@ -507,9 +506,9 @@
       "note": "domain does not resolve"
     },
     "112": {
-      "status": "timeout",
+      "status": "dns",
       "http": null,
-      "note": "no answer in 15s"
+      "note": "domain does not resolve"
     },
     "113": {
       "status": "ok",
@@ -530,9 +529,9 @@
       "note": "HTTP 418"
     },
     "117": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://open.musilon.com/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "118": {
       "status": "ok",
@@ -588,8 +587,9 @@
       "http": 200
     },
     "130": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "131": {
       "status": "moved",
@@ -687,9 +687,9 @@
       "finalUrl": "https://www.asriran.com/"
     },
     "151": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.yjc.ir/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "152": {
       "status": "moved",
@@ -886,13 +886,14 @@
       "http": 200
     },
     "195": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "196": {
-      "status": "moved",
-      "http": 307,
-      "finalUrl": "https://sanjagh.pro/cities/%D8%AA%D9%87%D8%B1%D8%A7%D9%86"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "197": {
       "status": "ok",
@@ -904,9 +905,8 @@
       "note": "no answer in 15s"
     },
     "199": {
-      "status": "blocked",
-      "http": 403,
-      "note": "HTTP 403"
+      "status": "ok",
+      "http": 200
     },
     "200": {
       "status": "ok",
@@ -1014,16 +1014,18 @@
       "http": 200
     },
     "225": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "226": {
       "status": "ok",
       "http": 200
     },
     "227": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "228": {
       "status": "moved",
@@ -1128,8 +1130,9 @@
       "finalUrl": "https://www.heyvagroup.com/"
     },
     "252": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "253": {
       "status": "ok",
@@ -1544,9 +1547,9 @@
       "http": 200
     },
     "347": {
-      "status": "blocked",
-      "http": 418,
-      "note": "HTTP 418"
+      "status": "moved",
+      "http": 301,
+      "finalUrl": "https://www.moderndls.com/"
     },
     "348": {
       "status": "ok",
@@ -1655,8 +1658,9 @@
       "http": 200
     },
     "372": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 429,
+      "note": "HTTP 429"
     },
     "373": {
       "status": "ok",
@@ -1717,9 +1721,8 @@
       "finalUrl": "https://www.mizito.ir/"
     },
     "386": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "ok",
+      "http": 200
     },
     "387": {
       "status": "moved",
@@ -1948,9 +1951,9 @@
       "note": "no answer in 15s"
     },
     "436": {
-      "status": "dns",
+      "status": "timeout",
       "http": null,
-      "note": "domain does not resolve"
+      "note": "no answer in 15s"
     },
     "437": {
       "status": "timeout",
@@ -1972,9 +1975,8 @@
       "note": "no answer in 15s"
     },
     "441": {
-      "status": "blocked",
-      "http": 429,
-      "note": "HTTP 429"
+      "status": "ok",
+      "http": 200
     },
     "442": {
       "status": "ok",
@@ -2048,9 +2050,9 @@
       "note": "no answer in 15s"
     },
     "457": {
-      "status": "dns",
+      "status": "timeout",
       "http": null,
-      "note": "domain does not resolve"
+      "note": "no answer in 15s"
     },
     "458": {
       "status": "dead",
@@ -2122,8 +2124,9 @@
       "note": "no answer in 15s"
     },
     "472": {
-      "status": "ok",
-      "http": 200
+      "status": "dead",
+      "http": 500,
+      "note": "HTTP 500"
     },
     "473": {
       "status": "timeout",
@@ -2194,8 +2197,9 @@
       "note": "no answer in 15s"
     },
     "488": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "489": {
       "status": "ok",
