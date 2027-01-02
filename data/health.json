@@ -1,47 +1,47 @@
 {
-  "generatedAt": "2027-01-01T09:57:57Z",
+  "generatedAt": "2027-01-02T09:29:49Z",
   "total": 556,
   "summary": {
-    "ok": 290,
-    "www_normalized": 85,
-    "timeout": 79,
-    "blocked": 32,
-    "dns": 27,
-    "dead": 18,
-    "path_move": 11,
-    "tls": 11,
-    "cross_domain_move": 2,
-    "scheme_upgrade": 1
+    "timeout": 234,
+    "ok": 116,
+    "dns": 112,
+    "blocked": 38,
+    "www_normalized": 37,
+    "dead": 12,
+    "path_move": 3,
+    "tls": 3,
+    "cross_domain_move": 1
   },
   "sites": {
     "1": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.downloadha.com/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "2": {
-      "status": "moved",
-      "http": 302,
-      "finalUrl": "https://www.aparat.com/home"
+      "status": "dead",
+      "http": 504,
+      "note": "HTTP 504"
     },
     "3": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.filimo.com/"
+      "status": "dead",
+      "http": 504,
+      "note": "HTTP 504"
     },
     "4": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.namava.ir/main"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "5": {
-      "status": "moved",
+      "status": "blocked",
       "http": 301,
-      "finalUrl": "https://www.digikala.com/"
+      "note": "HTTP 403"
     },
     "6": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "7": {
       "status": "dns",
@@ -49,16 +49,18 @@
       "note": "domain does not resolve"
     },
     "8": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "9": {
       "status": "ok",
       "http": 200
     },
     "10": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 503,
+      "note": "HTTP 503"
     },
     "11": {
       "status": "ok",
@@ -73,22 +75,23 @@
       "http": 200
     },
     "14": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.sheypoor.com/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "15": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 503,
+      "note": "HTTP 503"
     },
     "16": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://neshan.org/maps"
-    },
-    "17": {
       "status": "ok",
       "http": 200
+    },
+    "17": {
+      "status": "blocked",
+      "http": 503,
+      "note": "HTTP 503"
     },
     "18": {
       "status": "dns",
@@ -101,24 +104,29 @@
       "note": "HTTP 418"
     },
     "20": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "21": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "22": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "23": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "24": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "25": {
       "status": "ok",
@@ -142,17 +150,19 @@
       "http": 200
     },
     "30": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "31": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.rismoon.com/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "32": {
-      "status": "ok",
-      "http": 200
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "33": {
       "status": "dns",
@@ -160,16 +170,19 @@
       "note": "domain does not resolve"
     },
     "34": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "35": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 503,
+      "note": "HTTP 503"
     },
     "36": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "37": {
       "status": "dns",
@@ -177,14 +190,14 @@
       "note": "domain does not resolve"
     },
     "38": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.namasha.com/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "39": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.time.ir/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "40": {
       "status": "ok",
@@ -196,25 +209,28 @@
       "note": "no answer in 15s"
     },
     "42": {
-      "status": "ok",
-      "http": 200
-    },
-    "43": {
       "status": "timeout",
       "http": null,
       "note": "no answer in 15s"
+    },
+    "43": {
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "44": {
       "status": "ok",
       "http": 200
     },
     "45": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "46": {
-      "status": "ok",
-      "http": 200
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "47": {
       "status": "ok",
@@ -233,51 +249,57 @@
       "http": 200
     },
     "51": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "52": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "53": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://pastehub.ir/"
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "54": {
       "status": "ok",
       "http": 200
     },
     "55": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "56": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "57": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "58": {
-      "status": "dead",
-      "http": 404,
-      "note": "HTTP 404"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "59": {
       "status": "ok",
       "http": 200
     },
     "60": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "61": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://nixfile.com/fa/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "62": {
       "status": "dns",
@@ -285,33 +307,34 @@
       "note": "domain does not resolve"
     },
     "63": {
-      "status": "dead",
+      "status": "timeout",
       "http": null,
-      "note": "connection failed: [Errno 104] Connection reset by peer"
+      "note": "no answer in 15s"
     },
     "64": {
-      "status": "dead",
+      "status": "timeout",
       "http": null,
-      "note": "connection failed: [Errno 104] Connection reset by peer"
+      "note": "no answer in 15s"
     },
     "65": {
-      "status": "blocked",
-      "http": 503,
-      "note": "HTTP 503"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "66": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "67": {
-      "status": "blocked",
-      "http": 403,
-      "note": "HTTP 403"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "68": {
-      "status": "blocked",
-      "http": 403,
-      "note": "HTTP 403"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "69": {
       "status": "dns",
@@ -324,9 +347,9 @@
       "note": "domain does not resolve"
     },
     "71": {
-      "status": "blocked",
-      "http": 403,
-      "note": "HTTP 403"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "72": {
       "status": "dns",
@@ -334,29 +357,34 @@
       "note": "domain does not resolve"
     },
     "73": {
-      "status": "blocked",
-      "http": 403,
-      "note": "HTTP 403"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "74": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "75": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "76": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "77": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "78": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "79": {
       "status": "ok",
@@ -368,27 +396,29 @@
       "note": "HTTP 403"
     },
     "81": {
-      "status": "ok",
-      "http": 200
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "82": {
-      "status": "blocked",
-      "http": 403,
-      "note": "HTTP 403"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "83": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.yasdl.com/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "84": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.farsroid.com/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "85": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 503,
+      "note": "HTTP 503"
     },
     "86": {
       "status": "dead",
@@ -400,30 +430,34 @@
       "http": 200
     },
     "88": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "89": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "90": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "91": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.pirategames.ir/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "92": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "93": {
-      "status": "blocked",
-      "http": 403,
-      "note": "HTTP 403"
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "94": {
       "status": "timeout",
@@ -435,8 +469,9 @@
       "http": 200
     },
     "96": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "97": {
       "status": "ok",
@@ -448,17 +483,18 @@
       "note": "no answer in 15s"
     },
     "99": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.leader.ir/"
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "100": {
       "status": "ok",
       "http": 200
     },
     "101": {
-      "status": "ok",
-      "http": 200
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "102": {
       "status": "blocked",
@@ -466,30 +502,33 @@
       "note": "HTTP 403"
     },
     "103": {
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
+    },
+    "104": {
       "status": "timeout",
       "http": null,
       "note": "no answer in 15s"
     },
-    "104": {
-      "status": "ok",
-      "http": 200
-    },
     "105": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "106": {
       "status": "ok",
       "http": 200
     },
     "107": {
-      "status": "tls",
+      "status": "timeout",
       "http": null,
-      "note": "certificate: certificate has expired"
+      "note": "no answer in 15s"
     },
     "108": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "109": {
       "status": "moved",
@@ -497,8 +536,9 @@
       "finalUrl": "https://zardfilm.in/home/"
     },
     "110": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "111": {
       "status": "dns",
@@ -511,8 +551,9 @@
       "note": "domain does not resolve"
     },
     "113": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "114": {
       "status": "timeout",
@@ -520,13 +561,14 @@
       "note": "no answer in 15s"
     },
     "115": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "116": {
-      "status": "blocked",
-      "http": 418,
-      "note": "HTTP 418"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "117": {
       "status": "timeout",
@@ -561,30 +603,33 @@
       "finalUrl": "https://www.androidha.com/"
     },
     "124": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "125": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "126": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.p30day.ir/"
+      "status": "ok",
+      "http": 200
     },
     "127": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "128": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.gapfilm.ir/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "129": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 503,
+      "note": "HTTP 503"
     },
     "130": {
       "status": "timeout",
@@ -592,14 +637,14 @@
       "note": "no answer in 15s"
     },
     "131": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.digitoon.tv/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "132": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.irancartoon.com/site/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "133": {
       "status": "dns",
@@ -615,8 +660,9 @@
       "http": 200
     },
     "136": {
-      "status": "ok",
-      "http": 200
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "137": {
       "status": "moved",
@@ -652,9 +698,9 @@
       "finalUrl": "https://www.filmzi.com/"
     },
     "144": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.mehrnews.com/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "145": {
       "status": "moved",
@@ -672,9 +718,9 @@
       "finalUrl": "https://www.ilna.ir/"
     },
     "148": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.shana.ir/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "149": {
       "status": "moved",
@@ -711,16 +757,19 @@
       "http": 200
     },
     "156": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "157": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "158": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "159": {
       "status": "blocked",
@@ -728,8 +777,9 @@
       "note": "HTTP 403"
     },
     "160": {
-      "status": "ok",
-      "http": 200
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "161": {
       "status": "moved",
@@ -742,18 +792,19 @@
       "note": "redirect loop"
     },
     "163": {
-      "status": "ok",
-      "http": 200
+      "status": "dead",
+      "http": 504,
+      "note": "HTTP 504"
     },
     "164": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.aparatsport.ir/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "165": {
-      "status": "moved",
+      "status": "timeout",
       "http": 301,
-      "finalUrl": "https://www.anten.ir/"
+      "note": "no answer in 15s"
     },
     "166": {
       "status": "timeout",
@@ -761,21 +812,23 @@
       "note": "no answer in 15s"
     },
     "167": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "168": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "169": {
       "status": "ok",
       "http": 200
     },
     "170": {
-      "status": "moved",
-      "http": 302,
-      "finalUrl": "https://www.zoomit.ir/product/"
+      "status": "blocked",
+      "http": 503,
+      "note": "HTTP 503"
     },
     "171": {
       "status": "moved",
@@ -802,17 +855,19 @@
       "note": "no answer in 15s"
     },
     "176": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "177": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 403,
+      "note": "HTTP 403"
     },
     "178": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.mydigipay.com/"
+      "status": "blocked",
+      "http": 503,
+      "note": "HTTP 503"
     },
     "179": {
       "status": "ok",
@@ -838,9 +893,9 @@
       "http": 200
     },
     "184": {
-      "status": "tls",
+      "status": "timeout",
       "http": null,
-      "note": "certificate: certificate has expired"
+      "note": "no answer in 15s"
     },
     "185": {
       "status": "dead",
@@ -856,17 +911,18 @@
       "http": 200
     },
     "188": {
-      "status": "moved",
-      "http": 302,
-      "finalUrl": "https://www.sabavision.com/fa"
+      "status": "dead",
+      "http": 504,
+      "note": "HTTP 504"
     },
     "189": {
       "status": "ok",
       "http": 200
     },
     "190": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 503,
+      "note": "HTTP 503"
     },
     "191": {
       "status": "ok",
@@ -878,22 +934,24 @@
       "note": "HTTP 403"
     },
     "193": {
-      "status": "ok",
-      "http": 200
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "194": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "195": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "blocked",
+      "http": 503,
+      "note": "HTTP 503"
     },
     "196": {
-      "status": "timeout",
-      "http": null,
-      "note": "no answer in 15s"
+      "status": "moved",
+      "http": 307,
+      "finalUrl": "https://sanjagh.pro/cities/%D8%AA%D9%87%D8%B1%D8%A7%D9%86"
     },
     "197": {
       "status": "ok",
@@ -905,12 +963,14 @@
       "note": "no answer in 15s"
     },
     "199": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "200": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "201": {
       "status": "blocked",
@@ -922,8 +982,9 @@
       "http": 200
     },
     "203": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "204": {
       "status": "ok",
@@ -943,12 +1004,14 @@
       "finalUrl": "https://www.netafraz.com/"
     },
     "208": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "209": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "210": {
       "status": "moved",
@@ -956,16 +1019,18 @@
       "finalUrl": "https://www.arvancloud.ir/en"
     },
     "211": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "212": {
       "status": "ok",
       "http": 200
     },
     "213": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "214": {
       "status": "ok",
@@ -976,13 +1041,14 @@
       "http": 200
     },
     "216": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.e-estekhdam.com/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "217": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "218": {
       "status": "ok",
@@ -1002,16 +1068,19 @@
       "finalUrl": "https://www.tarafdari.com/"
     },
     "222": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "223": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "224": {
-      "status": "ok",
-      "http": 200
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "225": {
       "status": "timeout",
@@ -1019,39 +1088,43 @@
       "note": "no answer in 15s"
     },
     "226": {
-      "status": "ok",
-      "http": 200
-    },
-    "227": {
       "status": "timeout",
       "http": null,
       "note": "no answer in 15s"
     },
+    "227": {
+      "status": "dead",
+      "http": 500,
+      "note": "HTTP 500"
+    },
     "228": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.limoonad.com/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "229": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "230": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "231": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.daneshjooyar.com/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "232": {
       "status": "ok",
       "http": 200
     },
     "233": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "234": {
       "status": "ok",
@@ -1067,8 +1140,9 @@
       "note": "no answer in 15s"
     },
     "237": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "238": {
       "status": "ok",
@@ -1079,20 +1153,24 @@
       "http": 200
     },
     "240": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "241": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "242": {
-      "status": "ok",
-      "http": 200
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "243": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "244": {
       "status": "moved",
@@ -1108,16 +1186,19 @@
       "http": 200
     },
     "247": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "248": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "249": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "250": {
       "status": "dns",
@@ -1125,9 +1206,9 @@
       "note": "domain does not resolve"
     },
     "251": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.heyvagroup.com/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "252": {
       "status": "timeout",
@@ -1139,30 +1220,34 @@
       "http": 200
     },
     "254": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "255": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "256": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.mp4.ir/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "257": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "258": {
-      "status": "moved",
-      "http": 308,
-      "finalUrl": "https://enama.ir/home/latest"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "259": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "260": {
       "status": "tls",
@@ -1179,12 +1264,14 @@
       "http": 200
     },
     "263": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "264": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "265": {
       "status": "dns",
@@ -1204,30 +1291,33 @@
       "http": 200
     },
     "269": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "270": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.drsaina.com/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "271": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "272": {
       "status": "ok",
       "http": 200
     },
     "273": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "274": {
-      "status": "dead",
-      "http": 307,
-      "note": "redirect loop"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "275": {
       "status": "ok",
@@ -1266,16 +1356,18 @@
       "finalUrl": "https://www.citna.ir/"
     },
     "283": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "284": {
       "status": "ok",
       "http": 200
     },
     "285": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "286": {
       "status": "blocked",
@@ -1283,27 +1375,29 @@
       "note": "HTTP 403"
     },
     "287": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.delino.com/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "288": {
-      "status": "moved",
+      "status": "blocked",
       "http": 301,
-      "finalUrl": "https://www.digikalajet.com/"
+      "note": "HTTP 403"
     },
     "289": {
-      "status": "dead",
-      "http": 307,
-      "note": "redirect loop"
+      "status": "blocked",
+      "http": 403,
+      "note": "HTTP 403"
     },
     "290": {
-      "status": "ok",
-      "http": 200
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "291": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "292": {
       "status": "blocked",
@@ -1311,26 +1405,28 @@
       "note": "HTTP 403"
     },
     "293": {
-      "status": "blocked",
-      "http": 429,
-      "note": "HTTP 429"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "294": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.khanoumi.com/"
+      "status": "blocked",
+      "http": 503,
+      "note": "HTTP 503"
     },
     "295": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "296": {
       "status": "ok",
       "http": 200
     },
     "297": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "298": {
       "status": "moved",
@@ -1338,21 +1434,24 @@
       "finalUrl": "https://www.banimode.com/"
     },
     "299": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "300": {
-      "status": "ok",
-      "http": 200
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "301": {
-      "status": "ok",
-      "http": 200
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "302": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.eboo.ir/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "303": {
       "status": "moved",
@@ -1364,29 +1463,34 @@
       "http": 200
     },
     "305": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "306": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "307": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "308": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "309": {
-      "status": "blocked",
-      "http": 418,
-      "note": "HTTP 418"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "310": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "311": {
       "status": "blocked",
@@ -1394,8 +1498,9 @@
       "note": "HTTP 403"
     },
     "312": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "313": {
       "status": "moved",
@@ -1411,12 +1516,14 @@
       "http": 200
     },
     "316": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "317": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "318": {
       "status": "ok",
@@ -1432,13 +1539,14 @@
       "finalUrl": "https://iotneo.net/neocloud/"
     },
     "321": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.persianscript.ir/"
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "322": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "323": {
       "status": "dns",
@@ -1451,27 +1559,29 @@
       "note": "domain does not resolve"
     },
     "325": {
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
+    },
+    "326": {
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
+    },
+    "327": {
       "status": "timeout",
       "http": null,
       "note": "no answer in 15s"
     },
-    "326": {
-      "status": "blocked",
-      "http": 302,
-      "note": "HTTP 400"
-    },
-    "327": {
-      "status": "ok",
-      "http": 200
-    },
     "328": {
-      "status": "moved",
-      "http": 302,
-      "finalUrl": "https://bertinamail.com/login"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "329": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "330": {
       "status": "blocked",
@@ -1479,16 +1589,18 @@
       "note": "HTTP 409"
     },
     "331": {
-      "status": "ok",
-      "http": 200
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "332": {
       "status": "ok",
       "http": 200
     },
     "333": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "334": {
       "status": "ok",
@@ -1499,12 +1611,14 @@
       "http": 200
     },
     "336": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 503,
+      "note": "HTTP 503"
     },
     "337": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "338": {
       "status": "dns",
@@ -1521,48 +1635,53 @@
       "http": 200
     },
     "341": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.alldriver.ir/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "342": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "343": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "344": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.magbaazi.ir/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "345": {
       "status": "ok",
       "http": 200
     },
     "346": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "347": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.moderndls.com/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "348": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "349": {
-      "status": "blocked",
-      "http": 403,
-      "note": "HTTP 403"
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "350": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "351": {
       "status": "moved",
@@ -1570,8 +1689,9 @@
       "finalUrl": "https://www.ravkadeh.ir/"
     },
     "352": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "353": {
       "status": "ok",
@@ -1588,32 +1708,38 @@
       "note": "domain does not resolve"
     },
     "356": {
-      "status": "ok",
-      "http": 200
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "357": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "358": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "359": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "360": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "361": {
       "status": "ok",
       "http": 200
     },
     "362": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "363": {
       "status": "dns",
@@ -1621,9 +1747,9 @@
       "note": "domain does not resolve"
     },
     "364": {
-      "status": "moved",
-      "http": 302,
-      "finalUrl": "https://tdmmo.xyz/login"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "365": {
       "status": "dns",
@@ -1631,8 +1757,9 @@
       "note": "domain does not resolve"
     },
     "366": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "367": {
       "status": "blocked",
@@ -1640,13 +1767,14 @@
       "note": "HTTP 521"
     },
     "368": {
-      "status": "tls",
+      "status": "timeout",
       "http": null,
-      "note": "certificate: Hostname mismatch, certificate is not valid for 'uploadgirl.ir'."
+      "note": "no answer in 15s"
     },
     "369": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "370": {
       "status": "dns",
@@ -1658,13 +1786,14 @@
       "http": 200
     },
     "372": {
-      "status": "blocked",
-      "http": 429,
-      "note": "HTTP 429"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "373": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "374": {
       "status": "ok",
@@ -1676,8 +1805,9 @@
       "note": "no answer in 15s"
     },
     "376": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "377": {
       "status": "ok",
@@ -1688,9 +1818,9 @@
       "http": 200
     },
     "379": {
-      "status": "tls",
+      "status": "dns",
       "http": null,
-      "note": "certificate: Hostname mismatch, certificate is not valid for 'chap.sch.ir'."
+      "note": "domain does not resolve"
     },
     "380": {
       "status": "moved",
@@ -1702,18 +1832,19 @@
       "http": 200
     },
     "382": {
-      "status": "tls",
+      "status": "timeout",
       "http": null,
-      "note": "certificate: certificate has expired"
+      "note": "no answer in 15s"
     },
     "383": {
-      "status": "ok",
-      "http": 200
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "384": {
-      "status": "moved",
+      "status": "timeout",
       "http": 301,
-      "finalUrl": "https://www.ostadcar.ir/"
+      "note": "no answer in 15s"
     },
     "385": {
       "status": "moved",
@@ -1725,31 +1856,33 @@
       "http": 200
     },
     "387": {
-      "status": "moved",
+      "status": "dns",
       "http": 302,
-      "finalUrl": "https://www.skyroom.online/"
+      "note": "domain does not resolve"
     },
     "388": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.owj.io/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "389": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 503,
+      "note": "HTTP 503"
     },
     "390": {
       "status": "ok",
       "http": 200
     },
     "391": {
-      "status": "blocked",
-      "http": 403,
-      "note": "HTTP 403"
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "392": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "393": {
       "status": "moved",
@@ -1779,8 +1912,9 @@
       "http": 200
     },
     "399": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "400": {
       "status": "moved",
@@ -1788,25 +1922,28 @@
       "finalUrl": "https://inn.ir/news"
     },
     "401": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "402": {
       "status": "ok",
       "http": 200
     },
     "403": {
-      "status": "ok",
-      "http": 200
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "404": {
-      "status": "ok",
-      "http": 200
-    },
-    "405": {
       "status": "timeout",
       "http": null,
       "note": "no answer in 15s"
+    },
+    "405": {
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "406": {
       "status": "dead",
@@ -1819,39 +1956,44 @@
       "note": "no answer in 15s"
     },
     "408": {
-      "status": "moved",
-      "http": 302,
-      "finalUrl": "https://www.hiweb.ir/"
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "409": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.parsonline.com/"
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "410": {
-      "status": "ok",
-      "http": 200
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "411": {
-      "status": "ok",
-      "http": 200
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "412": {
-      "status": "timeout",
+      "status": "dns",
       "http": null,
-      "note": "no answer in 15s"
+      "note": "domain does not resolve"
     },
     "413": {
-      "status": "ok",
-      "http": 200
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "414": {
-      "status": "ok",
-      "http": 200
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "415": {
-      "status": "ok",
-      "http": 200
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "416": {
       "status": "tls",
@@ -1859,9 +2001,9 @@
       "note": "certificate: self-signed certificate in certificate chain"
     },
     "417": {
-      "status": "timeout",
+      "status": "dns",
       "http": null,
-      "note": "no answer in 15s"
+      "note": "domain does not resolve"
     },
     "418": {
       "status": "timeout",
@@ -1869,19 +2011,19 @@
       "note": "no answer in 15s"
     },
     "419": {
-      "status": "timeout",
+      "status": "dns",
       "http": null,
-      "note": "no answer in 15s"
+      "note": "domain does not resolve"
     },
     "420": {
-      "status": "timeout",
+      "status": "dns",
       "http": null,
-      "note": "no answer in 15s"
+      "note": "domain does not resolve"
     },
     "421": {
-      "status": "timeout",
+      "status": "dns",
       "http": null,
-      "note": "no answer in 15s"
+      "note": "domain does not resolve"
     },
     "422": {
       "status": "timeout",
@@ -1889,22 +2031,24 @@
       "note": "no answer in 15s"
     },
     "423": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "424": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 403,
+      "note": "HTTP 403"
     },
     "425": {
-      "status": "timeout",
+      "status": "dns",
       "http": null,
-      "note": "no answer in 15s"
+      "note": "domain does not resolve"
     },
     "426": {
-      "status": "timeout",
+      "status": "dns",
       "http": null,
-      "note": "no answer in 15s"
+      "note": "domain does not resolve"
     },
     "427": {
       "status": "timeout",
@@ -1912,24 +2056,24 @@
       "note": "no answer in 15s"
     },
     "428": {
-      "status": "timeout",
+      "status": "dns",
       "http": null,
-      "note": "no answer in 15s"
+      "note": "domain does not resolve"
     },
     "429": {
-      "status": "timeout",
+      "status": "dns",
       "http": null,
-      "note": "no answer in 15s"
+      "note": "domain does not resolve"
     },
     "430": {
-      "status": "timeout",
+      "status": "dns",
       "http": null,
-      "note": "no answer in 15s"
+      "note": "domain does not resolve"
     },
     "431": {
-      "status": "timeout",
+      "status": "dns",
       "http": null,
-      "note": "no answer in 15s"
+      "note": "domain does not resolve"
     },
     "432": {
       "status": "timeout",
@@ -1937,13 +2081,14 @@
       "note": "no answer in 15s"
     },
     "433": {
-      "status": "ok",
-      "http": 200
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "434": {
-      "status": "timeout",
+      "status": "dns",
       "http": null,
-      "note": "no answer in 15s"
+      "note": "domain does not resolve"
     },
     "435": {
       "status": "timeout",
@@ -1951,18 +2096,19 @@
       "note": "no answer in 15s"
     },
     "436": {
-      "status": "timeout",
+      "status": "dns",
       "http": null,
-      "note": "no answer in 15s"
+      "note": "domain does not resolve"
     },
     "437": {
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
+    },
+    "438": {
       "status": "timeout",
       "http": null,
       "note": "no answer in 15s"
-    },
-    "438": {
-      "status": "ok",
-      "http": 200
     },
     "439": {
       "status": "timeout",
@@ -1970,17 +2116,19 @@
       "note": "no answer in 15s"
     },
     "440": {
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
+    },
+    "441": {
       "status": "timeout",
       "http": null,
       "note": "no answer in 15s"
     },
-    "441": {
-      "status": "ok",
-      "http": 200
-    },
     "442": {
-      "status": "ok",
-      "http": 200
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "443": {
       "status": "dns",
@@ -1988,31 +2136,34 @@
       "note": "domain does not resolve"
     },
     "444": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.plan.ir/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "445": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "446": {
-      "status": "tls",
+      "status": "timeout",
       "http": null,
-      "note": "certificate: certificate has expired"
+      "note": "no answer in 15s"
     },
     "447": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "448": {
-      "status": "ok",
-      "http": 200
+      "status": "dead",
+      "http": 504,
+      "note": "HTTP 504"
     },
     "449": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://avapedia.com/discover/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "450": {
       "status": "timeout",
@@ -2025,14 +2176,14 @@
       "note": "no answer in 15s"
     },
     "452": {
-      "status": "timeout",
+      "status": "dns",
       "http": null,
-      "note": "no answer in 15s"
+      "note": "domain does not resolve"
     },
     "453": {
-      "status": "timeout",
+      "status": "dns",
       "http": null,
-      "note": "no answer in 15s"
+      "note": "domain does not resolve"
     },
     "454": {
       "status": "timeout",
@@ -2045,9 +2196,9 @@
       "note": "HTTP 403"
     },
     "456": {
-      "status": "timeout",
+      "status": "dns",
       "http": null,
-      "note": "no answer in 15s"
+      "note": "domain does not resolve"
     },
     "457": {
       "status": "timeout",
@@ -2055,14 +2206,14 @@
       "note": "no answer in 15s"
     },
     "458": {
-      "status": "dead",
+      "status": "dns",
       "http": null,
-      "note": "connection failed: [Errno 101] Network is unreachable"
+      "note": "domain does not resolve"
     },
     "459": {
-      "status": "timeout",
+      "status": "dns",
       "http": null,
-      "note": "no answer in 15s"
+      "note": "domain does not resolve"
     },
     "460": {
       "status": "ok",
@@ -2074,19 +2225,19 @@
       "note": "domain does not resolve"
     },
     "462": {
-      "status": "timeout",
+      "status": "dns",
       "http": null,
-      "note": "no answer in 15s"
+      "note": "domain does not resolve"
     },
     "463": {
-      "status": "tls",
+      "status": "dns",
       "http": null,
-      "note": "certificate: unable to get local issuer certificate"
+      "note": "domain does not resolve"
     },
     "464": {
-      "status": "dead",
+      "status": "dns",
       "http": null,
-      "note": "connection failed: [Errno 101] Network is unreachable"
+      "note": "domain does not resolve"
     },
     "465": {
       "status": "timeout",
@@ -2104,9 +2255,9 @@
       "note": "no answer in 15s"
     },
     "468": {
-      "status": "timeout",
+      "status": "dns",
       "http": null,
-      "note": "no answer in 15s"
+      "note": "domain does not resolve"
     },
     "469": {
       "status": "timeout",
@@ -2114,19 +2265,19 @@
       "note": "no answer in 15s"
     },
     "470": {
-      "status": "dead",
-      "http": null,
-      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)"
-    },
-    "471": {
       "status": "timeout",
       "http": null,
       "note": "no answer in 15s"
     },
+    "471": {
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
+    },
     "472": {
-      "status": "dead",
-      "http": 500,
-      "note": "HTTP 500"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "473": {
       "status": "timeout",
@@ -2139,17 +2290,19 @@
       "note": "domain does not resolve"
     },
     "475": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "476": {
-      "status": "ok",
-      "http": 200
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "477": {
-      "status": "blocked",
-      "http": 403,
-      "note": "HTTP 403"
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "478": {
       "status": "blocked",
@@ -2170,13 +2323,14 @@
       "finalUrl": "https://www.pateh.com/"
     },
     "482": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "483": {
-      "status": "moved",
+      "status": "timeout",
       "http": 301,
-      "finalUrl": "https://www.booking.ir/"
+      "note": "no answer in 15s"
     },
     "484": {
       "status": "moved",
@@ -2184,8 +2338,9 @@
       "finalUrl": "https://www.jajiga.com/"
     },
     "485": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "486": {
       "status": "ok",
@@ -2206,26 +2361,26 @@
       "http": 200
     },
     "490": {
-      "status": "moved",
-      "http": 307,
-      "finalUrl": "https://takhfifan.com/tehran"
+      "status": "ok",
+      "http": 200
     },
     "491": {
       "status": "ok",
       "http": 200
     },
     "492": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.salamati24.com/fa"
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "493": {
       "status": "ok",
       "http": 200
     },
     "494": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 503,
+      "note": "HTTP 503"
     },
     "495": {
       "status": "ok",
@@ -2240,12 +2395,14 @@
       "http": 200
     },
     "498": {
-      "status": "ok",
-      "http": 200
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "499": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "500": {
       "status": "blocked",
@@ -2258,8 +2415,9 @@
       "note": "no answer in 15s"
     },
     "502": {
-      "status": "ok",
-      "http": 200
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "503": {
       "status": "moved",
@@ -2267,31 +2425,33 @@
       "finalUrl": "https://www.modiseh.com/"
     },
     "504": {
-      "status": "ok",
-      "http": 200
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "505": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.noormags.ir/view/en/default"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "506": {
-      "status": "dead",
+      "status": "timeout",
       "http": null,
-      "note": "connection failed: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)"
+      "note": "no answer in 15s"
     },
     "507": {
-      "status": "ok",
-      "http": 200
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "508": {
       "status": "ok",
       "http": 200
     },
     "509": {
-      "status": "dead",
-      "http": 301,
-      "note": "redirect loop"
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "510": {
       "status": "blocked",
@@ -2299,13 +2459,14 @@
       "note": "HTTP 403"
     },
     "511": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 403,
+      "note": "HTTP 403"
     },
     "512": {
-      "status": "timeout",
+      "status": "dns",
       "http": null,
-      "note": "no answer in 15s"
+      "note": "domain does not resolve"
     },
     "513": {
       "status": "timeout",
@@ -2313,23 +2474,24 @@
       "note": "no answer in 15s"
     },
     "514": {
-      "status": "timeout",
+      "status": "dns",
       "http": null,
-      "note": "no answer in 15s"
+      "note": "domain does not resolve"
     },
     "515": {
-      "status": "moved",
-      "http": 302,
-      "finalUrl": "https://motahari.ac.ir/fa"
-    },
-    "516": {
       "status": "timeout",
       "http": null,
       "note": "no answer in 15s"
     },
+    "516": {
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
+    },
     "517": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "518": {
       "status": "dead",
@@ -2337,18 +2499,19 @@
       "note": "redirect loop"
     },
     "519": {
-      "status": "dead",
+      "status": "dns",
       "http": null,
-      "note": "connection failed: [Errno 111] Connection refused"
+      "note": "domain does not resolve"
     },
     "520": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "521": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.ui.ac.ir"
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "522": {
       "status": "timeout",
@@ -2356,19 +2519,19 @@
       "note": "no answer in 15s"
     },
     "523": {
-      "status": "timeout",
+      "status": "dns",
       "http": null,
-      "note": "no answer in 15s"
+      "note": "domain does not resolve"
     },
     "524": {
-      "status": "timeout",
+      "status": "dns",
       "http": null,
-      "note": "no answer in 15s"
+      "note": "domain does not resolve"
     },
     "525": {
-      "status": "timeout",
+      "status": "dns",
       "http": null,
-      "note": "no answer in 15s"
+      "note": "domain does not resolve"
     },
     "526": {
       "status": "timeout",
@@ -2381,14 +2544,14 @@
       "note": "no answer in 15s"
     },
     "528": {
-      "status": "timeout",
+      "status": "dns",
       "http": null,
-      "note": "no answer in 15s"
+      "note": "domain does not resolve"
     },
     "529": {
-      "status": "timeout",
+      "status": "dns",
       "http": null,
-      "note": "no answer in 15s"
+      "note": "domain does not resolve"
     },
     "530": {
       "status": "timeout",
@@ -2396,8 +2559,9 @@
       "note": "no answer in 15s"
     },
     "531": {
-      "status": "ok",
-      "http": 200
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "532": {
       "status": "timeout",
@@ -2405,35 +2569,38 @@
       "note": "no answer in 15s"
     },
     "533": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "534": {
-      "status": "moved",
-      "http": 301,
-      "finalUrl": "https://www.azki.com/"
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "535": {
-      "status": "dead",
+      "status": "timeout",
       "http": 307,
-      "note": "redirect loop"
+      "note": "no answer in 15s"
     },
     "536": {
       "status": "ok",
       "http": 200
     },
     "537": {
-      "status": "ok",
-      "http": 200
+      "status": "dead",
+      "http": 502,
+      "note": "HTTP 502"
     },
     "538": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "539": {
-      "status": "tls",
+      "status": "timeout",
       "http": null,
-      "note": "certificate: certificate has expired"
+      "note": "no answer in 15s"
     },
     "540": {
       "status": "ok",
@@ -2452,45 +2619,51 @@
       "http": 200
     },
     "544": {
-      "status": "ok",
-      "http": 200
+      "status": "blocked",
+      "http": 503,
+      "note": "HTTP 503"
     },
     "545": {
       "status": "ok",
       "http": 200
     },
     "546": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "547": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "548": {
       "status": "ok",
       "http": 200
     },
     "549": {
-      "status": "ok",
-      "http": 200
+      "status": "timeout",
+      "http": null,
+      "note": "no answer in 15s"
     },
     "550": {
-      "status": "ok",
-      "http": 200
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "551": {
-      "status": "moved",
-      "http": 302,
-      "finalUrl": "https://farsgaming.com/cgi-sys/suspendedpage.cgi"
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "552": {
       "status": "ok",
       "http": 200
     },
     "553": {
-      "status": "ok",
-      "http": 200
+      "status": "dns",
+      "http": null,
+      "note": "domain does not resolve"
     },
     "554": {
       "status": "ok",
